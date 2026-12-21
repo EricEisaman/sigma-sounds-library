@@ -77,7 +77,7 @@ for name in sorted(folders):
     (sheets / f"{slug(name)}.md").write_text(docs[f"{name}/README.md"])
     subs = " · ".join(sorted({s["subcategory"] for s in folders[name]} - {"Other"}))
     rows.append(f"| **[{name.split(' - ', 1)[-1]}](categories/{slug(name)}.md)** | {len(folders[name]):,} | {subs} "
-                f"| [ZIP, {max(1, round(sizes[name] / 1e6))} MB]({RELEASE}/{slug(name)}.zip) |")
+                f"| [ZIP,&nbsp;{max(1, round(sizes[name] / 1e6))}&nbsp;MB]({RELEASE}/{slug(name)}.zip) |")
 for name in ("catalog.csv", "catalog.json"):
     (ROOT / name).write_text(docs[name])
 sounds = f"{len(catalog['sounds']):,}"
