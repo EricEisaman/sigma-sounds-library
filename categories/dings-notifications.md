@@ -1,6 +1,6 @@
 # Dings & Notifications
 
-216 sounds.
+214 sounds.
 
 ## Alarms & Errors
 
@@ -105,7 +105,6 @@
 | Glass Toy Chime Tap.mp3 | 3.0 s | A bright toy chime is tapped once on glass, leaving a brief shimmer |
 | Glass Wind Chime Sparkle.mp3 | 3.0 s | Bright glass wind chimes tinkling in a random airy rhythm |
 | Glass Wind Chime Tinkle.mp3 | 4.0 s | Delicate wind chime tinkle with glass like highs and warm low mid resonance |
-| Glassy Minimal UI Ping.mp3 | 1.5 s | A single glassy sine ping with a faint brushed click and short tail |
 | Glassy Text Chime.mp3 | 1.4 s | A bright glassy chime with a warm fundamental and smooth release |
 | Glassy Wooden Chime Ding.mp3 | 1.2 s | A bright short glassy chime with a light wooden body and tiny decay |
 | Glittery Bell Reveal Hit.mp3 | 3.0 s | Bright toy-like chime with sparkling shimmer and a twinkling decay |
@@ -163,7 +162,6 @@
 | Warm Wooden Chime Tones.mp3 | 3.0 s | Two soft wooden chime tones with a gentle shimmering tail in a cozy room |
 | Wooden Glassy Chime.mp3 | 2.5 s | Bright friendly chime of wooden and glassy tones with a tiny reverb tail |
 | Wooden Marimba Greeting Tone.mp3 | 2.0 s | A single wooden marimba-like tone sounds with a soft felt attack and gentle decay |
-| Wooden Marimba Tap Chime.mp3 | 1.3 s | Single wooden marimba-like tap with a soft warm tone and short tail |
 
 ## Coins & Cash
 

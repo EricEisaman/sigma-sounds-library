@@ -1,6 +1,6 @@
 # Tools & Machines
 
-445 sounds.
+444 sounds.
 
 ## Gears & Clocks
 
@@ -90,7 +90,6 @@
 | Construction Hammer Roof Taps.mp3 | 3.0 s | Measured hammer taps strike masonry with hard clicks, a woody-metallic body, and short resonance |
 | Distant Roof Hammering.mp3 | 6.0 s | Repeated wooden mallet knocks on timber from a construction roof with outdoor reverb |
 | Double Scissor Snip Cotton.mp3 | 2.0 s | Two crisp metal scissor cuts through grey cotton fabric beside a sewing machine |
-| Felted Hammer Wood Impact.mp3 | 3.0 s | Felted hammer striking warm wood with a round, gentle low thud and short tail |
 | Filler Spreader Scrape.mp3 | 3.0 s | Plastic spreader smearing body filler with dense soft scraping ticks |
 | Firm Axe Wood Chop.mp3 | 3.0 s | Two firm axe strikes splitting fibrous timber with a short crack |
 | Garden Hoe Scrape.mp3 | 4.0 s | A long wooden-handled hoe dragged slowly across a rough wooden floor |
@@ -384,7 +383,6 @@
 | Damped Spring Suspension Click.mp3 | 3.0 s | A damped spring compresses and releases with a metallic click and rubbery thump |
 | Dental Tray Metal Swish.mp3 | 3.5 s | A metal instrument tray slides across a white ceramic surface with an airy swish |
 | Distant Rolling Trolley Squeak.mp3 | 4.0 s | Faint metal trolley rolling across a large hall with one soft wheel squeak |
-| Dock And Lock Connector.mp3 | 2.0 s | A precision connector sliding into a socket with a firm low click |
 | Fine Sieve Whisper.mp3 | 2.5 s | Dry fine particles whisper over a metal sieve with faint metallic ticks |
 | Fishing Line Unspooling.mp3 | 2.5 s | Soft fishing line unspooling from a reel with a light friction texture |
 | Foam Guard Muffled Thud.mp3 | 2.0 s | Stiff foam guard presses against a leather pad with a muffled thud |
@@ -444,6 +442,7 @@
 | Coffee Bean Grinder Motor.mp3 | 3.0 s | Coffee beans grinding with granular texture and steady motor hum |
 | Construction Hammer Drill Riser.mp3 | 8.0 s | Hammer strikes and concrete drilling accelerate into a tight resonant masonry peak outdoors |
 | Deep Chainsaw Log Groove.mp3 | 5.0 s | Sustained chainsaw engine growl cutting through a log with dense splitting wood |
+| Dental Handpiece Spin Up.mp3 | 4.0 s | A small metal dental drill spinning up with a steady mechanical whine |
 | Dusty Sander Grind.mp3 | 3.0 s | Gritty sander grinding with faint fine dust particles falling nearby |
 | Electric Drill Motor Rev.mp3 | 3.0 s | Brushed electric motor whirring with gritty mechanical texture and quick spin-up |
 | Electric Hair Clippers Buzz.mp3 | 4.0 s | Electric hair clippers buzz and hum while metal comb teeth click |

@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-485 sounds.
+471 sounds.
 
 ## Deep Booms
 
@@ -31,8 +31,6 @@
 | Deep Punchy Cinematic Impact.mp3 | 4.0 s | A deep punchy cinematic impact with a short clean fading tail |
 | Deep Resonant Boom.mp3 | 4.0 s | A deep boom with a sharp attack and long decay in a large hall |
 | Deep Resonant Impact.mp3 | 3.5 s | Deep resonant hit with a heavy low body and a lingering stone room tail |
-| Deep Restrained Cinematic Boom.mp3 | 4.0 s | A deep woven low-mid boom with soft attack and warm hall tail |
-| Deep Soft Leather Boom.mp3 | 4.0 s | A deep soft boom with rounded leather-covered attack and warm hall tail |
 | Deep Sub Boom Impact.mp3 | 4.0 s | A cinematic low impact with deep sub boom and a wide hall tail |
 | Deep Sub Boom.mp3 | 3.5 s | A tight rubber and metal impact with a booming low body and outdoor tail |
 | Deep Sub Cinematic Drop.mp3 | 3.5 s | Heavy low sinking boom with a soft rounded attack and long dark tail |
@@ -59,11 +57,9 @@
 | Muffled Low Beat Thump.mp3 | 2.5 s | A subdued muffled thump with a warm low body and very short tail |
 | Muffled Padded Bass Boom.mp3 | 3.0 s | Deep muffled boom with a soft padded attack in a small dry room |
 | Muffled Sub Bass Thump.mp3 | 3.0 s | A muffled deep bass thump sounds through a grille in a small cabin |
-| Padded Soft Whomp Thump.mp3 | 3.0 s | A muted padded thump with soft sub bloom and a smooth short tail |
 | Polished Soft Low Boom.mp3 | 3.0 s | A polished soft low boom with a crisp single attack and a warm tonal edge |
 | Premium Bass Tonal Bloom.mp3 | 3.5 s | A soft bass-focused tonal bloom pulses from a grille with warm body |
 | Punchy Logo Impact Boom.mp3 | 3.0 s | Clean metallic click leading into a deep controlled sub boom with short tail |
-| Soft Deep Boom.mp3 | 2.5 s | A soft low impact with a gentle, rounded boom and quick fade |
 | Soft Low Sub Thud.mp3 | 3.0 s | Single soft rounded sub thud with dense low-mid body and long dry tail |
 | Soft Meme Boom Thump.mp3 | 3.0 s | A muted, warm sub thump hits fast with a short rounded tail in a small room |
 | Soft Muted Warm Thump.mp3 | 3.0 s | A soft muted low thump with a delicate warm tonal edge and controlled decay |
@@ -95,7 +91,6 @@
 | Deep Bronze Gong Hit.mp3 | 6.0 s | A dark bronze gong strike with a long shimmering tail in a wide hall |
 | Deep Canvas Drum Thud.mp3 | 4.0 s | Thick canvas drum head struck softly with a mallet, ringing into a large space |
 | Deep Ceremonial Drum Hit.mp3 | 3.0 s | Taut hide drum struck once with a deep, dry, grounded boom |
-| Deep Felt Mallet Thud.mp3 | 3.5 s | A deep felt mallet thud with controlled sub weight and smooth decay |
 | Deep Leather Drum Boom.mp3 | 4.0 s | A struck taut leather drum booms with a short metal edge and warehouse tail |
 | Deep Leather Temple Drum.mp3 | 4.0 s | A muted leather drum strikes with warm low body and a reverberant stone tail |
 | Deep Taiko Drum Boom.mp3 | 4.0 s | Large taiko drum struck once, with a sharp attack and a long hall echo |
@@ -108,7 +103,6 @@
 | Felt Mallet Double Hit.mp3 | 3.0 s | Two tight felt mallet hits land in quick succession with a warm wooden attack |
 | Felt Mallet Tension Impact.mp3 | 4.5 s | A soft felt mallet hit resolves into a long dark airy tail |
 | Felt Piano Sledge Impact.mp3 | 3.0 s | A muted felt-covered piano hammer strike with a short dark tail |
-| Felted Mallet Cinematic Impact.mp3 | 3.0 s | A deep impact struck with a felted mallet, dense body and studio tail |
 | Funky Drum Kick Loop.mp3 | 2.0 s | A playful funky drum kick with rhythmic bounce and light groove in a short loop |
 | Hand Drum Powerful Impact.mp3 | 3.6 s | Taut hand drum strike with dense warm body and a short dark resonant tail |
 | Handclap Drum Impact.mp3 | 3.5 s | Soft handclap front layered over a deep warm drum body with short tail |
@@ -134,7 +128,6 @@
 | Soft Mallet Barrel Drum.mp3 | 4.0 s | Deep wooden barrel drum struck by a soft mallet, resonant hollow natural tail |
 | Soft Mallet Timpani Hit.mp3 | 4.0 s | Deep tuned timpani struck with a soft mallet, clean and resonant |
 | Soft Snare Drum Hit.mp3 | 1.0 s | A slightly softer snare drum strike with a crisp attack and short tail |
-| Soft Timpani Membrane Hit.mp3 | 3.2 s | Soft timpani-like hit on taut membrane with a warm, rounded resonant bloom |
 | Soft Wooden Mallet Bonk.mp3 | 2.0 s | A rounded wooden mallet lands with a warm, hollow bonk and brief resonance |
 | Soft Wooden Marimba Hit.mp3 | 3.0 s | A soft wooden marimba-like tone is struck with a round mallet, ringing briefly |
 | Solid Cinematic Hit.mp3 | 2.5 s | A solid deep hit with bright crisp top end and tight decay |
@@ -142,7 +135,6 @@
 | Temple Gong Sub Boom.mp3 | 5.0 s | A massive deep gong blended with a sub boom and long stone hall tail |
 | Tight Live Drum Fill.mp3 | 3.0 s | Stage drum kit plays a tight kick and snare fill |
 | Timpani Hit With Bell.mp3 | 4.0 s | Heavy timpani skin struck with a soft metal bell for a dramatic hit |
-| Warm Felt Hammer Impact.mp3 | 3.0 s | A muted felt hammer thud with dense body, sub bloom and dark tail |
 | Warm Hollow Drum Thump.mp3 | 3.2 s | Firm hollow drum and wood thump with rounded low-mid body and light sub |
 | Warm Xylophone Punch.mp3 | 3.0 s | Warm rounded punch with wooden xylophone-like body and a tidy tail |
 | Wooden Mallet Drum Tap.mp3 | 2.5 s | A wooden mallet tapping once on a straw-wrapped drum head |
@@ -157,7 +149,6 @@
 | Bright Metallic Comedy Stinger.mp3 | 3.0 s | A single bright metallic hit with woody thump and short airy decay |
 | Bright Metallic Ping Stinger.mp3 | 2.5 s | A bright metallic ping rings with a short resonant tail and firm low weight |
 | Bright Metallic Ring Stinger.mp3 | 2.5 s | A bright metallic ring with short sustain and punchy, crisp attack |
-| Bronze Mid Stinger Hit.mp3 | 3.0 s | A sharp hammered bronze stinger hit with focused body and studio tail |
 | Brushed Gold Deep Impact.mp3 | 5.0 s | A deep metal hit rings with heavy low weight and a long tail |
 | Brushed Metal Reveal Impact.mp3 | 2.5 s | A restrained metallic impact with a sharp onset and short warm tail |
 | Cast Iron Cinematic Hit.mp3 | 3.5 s | A struck cast-iron block gives a sharp metallic hit with echo |
@@ -367,7 +358,6 @@
 | Felt Beater Desk Thud 02.mp3 | 3.0 s | A felt beater taps thick wood with a very soft, warm, damped low thud |
 | Felt Beater Desk Thud.mp3 | 3.0 s | Soft felt beater striking a thick wooden desk, one close isolated hit |
 | Felt Heart Thud Impact.mp3 | 3.0 s | Soft felt-like low thump with a dense rounded body and gentle tail |
-| Felt Mallet Wood Impact.mp3 | 3.0 s | Felt mallet striking warm wood with a soft, rounded low thud and dry tail |
 | Felt Wood Low Thud.mp3 | 3.5 s | A single muted low thud with a felt and wood attack and rounded body |
 | Firewood Bundle Drop.mp3 | 4.0 s | A heavy bundle of firewood dropped onto packed earth with a dry woody impact |
 | Foam Pad Slam.mp3 | 2.5 s | A rigid foam pad slams against a stiff leather target with a crisp impact |
@@ -403,7 +393,6 @@
 | Leather Wrapped Beam Thud.mp3 | 4.0 s | A thick leather-wrapped wooden beam is struck once, producing a muffled deep impact with a short dark tail |
 | Log Sawhorse Drop.mp3 | 3.0 s | A heavy timber log drops onto a wooden sawhorse with a dense hollow knock |
 | Low Tonal Drop Accent.mp3 | 3.0 s | A short low tonal drop with soft wooden body and a quick decay fades |
-| Low Woody Oak Thump.mp3 | 2.8 s | Mallet-struck oak with a dense, tight, dry thump and minimal low weight |
 | Macabre Crypt Stone Slam.mp3 | 5.0 s | A deep stone slam rumbles through a vast underground vault |
 | Mic Stand Padded Thump.mp3 | 3.0 s | Microphone stand thumping onto a padded floor with a dense short tail |
 | Muffled Chest Impact Thud.mp3 | 3.0 s | A dense muffled body thud lands with a damped tail in a small wooden cabin |
@@ -414,7 +403,6 @@
 | Muted Felt Mallet Thud.mp3 | 2.5 s | Soft muted felt mallet lands on a small damp wooden body |
 | Muted Foam Block Thud.mp3 | 2.5 s | A padded foam block drops onto thick carpet with a soft, dampened thud |
 | Muted Guitar Dead Thud.mp3 | 1.5 s | Palm-muted guitar string giving a dull low thud with fast dry decay |
-| Muted Leather Pad Thud.mp3 | 2.8 s | A muted leather pad thud with gentle sub weight and short dark tail |
 | Muted Thud Metallic Shimmer.mp3 | 3.0 s | A muted dull thud carries a faint dissonant metallic shimmer in a cold room |
 | Muted Wood Cloth Thump.mp3 | 3.0 s | A soft wooden and cloth impact with warm low-mid body and short tail |
 | Muted Wood Desk Thump.mp3 | 2.0 s | A muted wooden thump as a desk microphone stand is lightly touched |
@@ -461,7 +449,6 @@
 | Snare Stick Crack Rattle.mp3 | 1.0 s | A woody snare stick crack followed by a tight rattle in a dry room |
 | Soft Cell Thump.mp3 | 3.0 s | A muted organic membrane thump with a subtle glassy tonal edge and rounded body |
 | Soft Dense Wood Thud.mp3 | 3.0 s | A soft beater strikes dense wood with a warm low thud and gentle sub weight |
-| Soft Felt Archive Thump.mp3 | 3.0 s | A single muted felt thump with a faint decaying room resonance |
 | Soft Felt Mallet Impact.mp3 | 3.0 s | Round wooden mallet striking felt with a gentle warm thud and short dry tail |
 | Soft Low Mid Thump.mp3 | 3.0 s | A soft-edged low-mid thump with a compact resonant body and gentle fade |
 | Soft Mattress Heavy Landing.mp3 | 4.0 s | Heavy soft landing sinks into a mattress with compressing springs and fabric thump |
@@ -503,7 +490,6 @@
 | Warm Wooden Decision Thump.mp3 | 2.5 s | Compact warm wooden-metallic thump with crisp attack and dense low-mid body |
 | Wax Seal Slam.mp3 | 3.0 s | Heavy wax seal stamped down with a thuddy impact and short room tail |
 | Whoosh Into Padded Slam.mp3 | 4.0 s | Air rising quickly into one tight padded slam with a deep warm tail |
-| Wide Sub Heavy Impact.mp3 | 5.0 s | A dark granitic impact with chest body, deep sub and cavernous tail |
 | Wooden Block Counting Ticks.mp3 | 4.0 s | Rapid evenly spaced wooden block strikes with dry percussive attacks |
 | Wooden Block Placing.mp3 | 2.0 s | A dry wooden thock with soft stone grain as a block is placed |
 | Wooden Block Strike.mp3 | 3.0 s | Dense wooden block struck once on a rubber mat with a tight dry attack |

@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="catalog.csv"><img src="https://img.shields.io/badge/sounds-7%2C075-00c97b" alt="7,075 sounds"></a>
+  <a href="catalog.csv"><img src="https://img.shields.io/badge/sounds-6%2C991-00c97b" alt="6,991 sounds"></a>
   <a href="#categories"><img src="https://img.shields.io/badge/categories-22-0080ff" alt="22 categories"></a>
   <img src="https://img.shields.io/badge/updated-2026--12--21-D97757" alt="Updated 2026-12-21">
   <a href="AGENTS.md"><img src="https://img.shields.io/badge/AI%20agents-ready-000000" alt="Ready for AI agents"></a>
@@ -18,7 +18,7 @@
 
 <h3 align="center">The free sound effects library for video editors and AI agents.</h3>
 
-<p align="center">7,075 sounds, each with a text description, so Claude, ChatGPT, Codex, Cursor or Gemini can pick the right one without listening.</p>
+<p align="center">6,991 sounds, each with a text description, so Claude, ChatGPT, Codex, Cursor or Gemini can pick the right one without listening.</p>
 
 <p align="center">
   <a href="https://github.com/premierecopilot/sound-effects-library/releases/download/latest/sound-library.zip">Download all</a> ·
@@ -38,7 +38,7 @@
 
 | | |
 |---|---|
-| **Everything** | [Download the full pack](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/sound-library.zip) (ZIP, 405 MB) |
+| **Everything** | [Download the full pack](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/sound-library.zip) (ZIP, 402 MB) |
 | **One category** | Pick its ZIP in the [table below](#categories) |
 | **A few sounds** | `python3 get.py "camera shutter"`, then `python3 get.py --save "Mechanical Camera Shutter Click"` |
 | **In your editor** | [PremiereCopilot](https://www.premierecopilot.com/en/download?utm_source=github&utm_medium=sfx), the free panel for Premiere Pro and DaVinci Resolve: listen, search by meaning, add at the playhead in one click |
@@ -61,20 +61,20 @@ To place the sounds on a real Premiere Pro or DaVinci Resolve timeline, add the 
 
 | Category | Sounds | What you will find | Download |
 |---|---|---|---|
-| **[Whooshes & Swishes](categories/whooshes-swishes.md)** | 567 | Cloth & Paper · Deep & Heavy · Fast & Sharp · Metallic & Digital · Rising & Reverse · Soft & Airy | [ZIP,&nbsp;33&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/whooshes-swishes.zip) |
-| **[Risers & Tension](categories/risers-tension.md)** | 213 | Build-Ups · Creaks & Strain · Downers · Reverse Swells · Tension & Drones | [ZIP,&nbsp;16&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/risers-tension.zip) |
-| **[Impacts & Booms](categories/impacts-booms.md)** | 485 | Deep Booms · Drums & Taiko · Metal Hits · Stingers · Thuds & Slams | [ZIP,&nbsp;27&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/impacts-booms.zip) |
-| **[Clicks & UI](categories/clicks-ui.md)** | 529 | Cameras & Devices · Digital Interface · Keyboard & Typing · Mouse & Buttons · Pops & Ticks | [ZIP,&nbsp;17&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/clicks-ui.zip) |
-| **[Dings & Notifications](categories/dings-notifications.md)** | 216 | Alarms & Errors · Bells & Chimes · Coins & Cash · Notifications | [ZIP,&nbsp;10&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/dings-notifications.zip) |
+| **[Whooshes & Swishes](categories/whooshes-swishes.md)** | 554 | Cloth & Paper · Deep & Heavy · Fast & Sharp · Metallic & Digital · Rising & Reverse · Soft & Airy | [ZIP,&nbsp;32&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/whooshes-swishes.zip) |
+| **[Risers & Tension](categories/risers-tension.md)** | 205 | Build-Ups · Creaks & Strain · Downers · Reverse Swells · Tension & Drones | [ZIP,&nbsp;15&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/risers-tension.zip) |
+| **[Impacts & Booms](categories/impacts-booms.md)** | 471 | Deep Booms · Drums & Taiko · Metal Hits · Stingers · Thuds & Slams | [ZIP,&nbsp;26&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/impacts-booms.zip) |
+| **[Clicks & UI](categories/clicks-ui.md)** | 501 | Cameras & Devices · Digital Interface · Keyboard & Typing · Mouse & Buttons · Pops & Ticks | [ZIP,&nbsp;16&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/clicks-ui.zip) |
+| **[Dings & Notifications](categories/dings-notifications.md)** | 214 | Alarms & Errors · Bells & Chimes · Coins & Cash · Notifications | [ZIP,&nbsp;10&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/dings-notifications.zip) |
 | **[Glitches & Tech](categories/glitches-tech.md)** | 122 | Electricity · Glitches & Bits · Lasers & Scans · Robots & Sci-Fi · Static & Noise | [ZIP,&nbsp;6&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/glitches-tech.zip) |
 | **[Magic & Sparkles](categories/magic-sparkles.md)** | 62 | Energy & Power-Ups · Sparkles & Shimmer · Spells & Teleports | [ZIP,&nbsp;3&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/magic-sparkles.zip) |
-| **[Cartoon & Comedy](categories/cartoon-comedy.md)** | 107 | Boings & Bonks · Fails & Reactions · Pops & Plops · Squeaks & Rubber · Whistles & Horns | [ZIP,&nbsp;4&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/cartoon-comedy.zip) |
+| **[Cartoon & Comedy](categories/cartoon-comedy.md)** | 106 | Boings & Bonks · Fails & Reactions · Pops & Plops · Squeaks & Rubber · Whistles & Horns | [ZIP,&nbsp;4&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/cartoon-comedy.zip) |
 | **[Voices & Crowds](categories/voices-crowds.md)** | 109 | Applause & Cheers · Breaths & Sighs · Gasps & Reactions · Heartbeats · Laughs | [ZIP,&nbsp;7&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/voices-crowds.zip) |
 | **[Footsteps](categories/footsteps.md)** | 338 | Grass, Leaves & Snow · Gravel, Sand & Dirt · Runs & Jumps · Stone & Concrete · Wet Steps · Wood & Stairs | [ZIP,&nbsp;19&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/footsteps.zip) |
 | **[Cloth & Body Moves](categories/cloth-body-moves.md)** | 578 | Fabric Rustles · Hair & Beauty · Hands & Skin · Leather · Straps & Jewelry | [ZIP,&nbsp;23&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/cloth-body-moves.zip) |
-| **[Paper & Writing](categories/paper-writing.md)** | 451 | Cardboard & Boxes · Cards, Tape & Stamps · Pages & Books · Pens & Writing · Sheets, Folds & Tears | [ZIP,&nbsp;18&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/paper-writing.zip) |
-| **[Objects & Doors](categories/objects-doors.md)** | 1,016 | Bags & Zippers · Doors & Locks · Drops & Breaks · Glass & Ceramic · Metal Objects · Plastic & Packaging · Wood & Furniture | [ZIP,&nbsp;42&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/objects-doors.zip) |
-| **[Tools & Machines](categories/tools-machines.md)** | 445 | Gears & Clocks · Hand Tools · Heavy Metalwork · Motors & Machines · Power Tools | [ZIP,&nbsp;22&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/tools-machines.zip) |
+| **[Paper & Writing](categories/paper-writing.md)** | 438 | Cardboard & Boxes · Cards, Tape & Stamps · Pages & Books · Pens & Writing · Sheets, Folds & Tears | [ZIP,&nbsp;17&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/paper-writing.zip) |
+| **[Objects & Doors](categories/objects-doors.md)** | 1,013 | Bags & Zippers · Doors & Locks · Drops & Breaks · Glass & Ceramic · Metal Objects · Plastic & Packaging · Wood & Furniture | [ZIP,&nbsp;42&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/objects-doors.zip) |
+| **[Tools & Machines](categories/tools-machines.md)** | 444 | Gears & Clocks · Hand Tools · Heavy Metalwork · Motors & Machines · Power Tools | [ZIP,&nbsp;22&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/tools-machines.zip) |
 | **[Vehicles](categories/vehicles.md)** | 185 | Bikes & Motorbikes · Cars & Engines · Doors, Keys & Parts · Pass-Bys · Planes & Drones · Tires & Skids · Trains, Boats & Horns | [ZIP,&nbsp;13&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/vehicles.zip) |
 | **[Weapons & Fights](categories/weapons-fights.md)** | 120 | Blades & Arrows · Explosions & Fireworks · Gunshots · Punches & Slaps · Weapon Handling | [ZIP,&nbsp;6&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/weapons-fights.zip) |
 | **[Food & Drinks](categories/food-drinks.md)** | 342 | Bites & Crunches · Cooking & Sizzling · Cutting & Chopping · Dishes & Cutlery · Drinks & Pouring · Ingredients & Mixing | [ZIP,&nbsp;16&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/food-drinks.zip) |
@@ -82,7 +82,7 @@ To place the sounds on a real Premiere Pro or DaVinci Resolve timeline, add the 
 | **[Water & Liquids](categories/water-liquids.md)** | 188 | Bubbles & Underwater · Drips & Drops · Mud & Thick Liquids · Pours & Taps · Splashes · Streams & Waves | [ZIP,&nbsp;11&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/water-liquids.zip) |
 | **[Nature & Weather](categories/nature-weather.md)** | 156 | Fire · Leaves & Branches · Rain & Thunder · Rocks & Earth · Snow & Ice · Wind | [ZIP,&nbsp;8&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/nature-weather.zip) |
 | **[Animals](categories/animals.md)** | 78 | Birds & Wings · Dogs & Cats · Horses & Farm · Insects · Wild & Monsters | [ZIP,&nbsp;4&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/animals.zip) |
-| **[Ambiences](categories/ambiences.md)** | 647 | Crowds & Venues · Dark & Cinematic · Hums & Machines · Nature · Rooms & Offices · Streets & Cities · Water & Rain | [ZIP,&nbsp;96&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/ambiences.zip) |
+| **[Ambiences](categories/ambiences.md)** | 646 | Crowds & Venues · Dark & Cinematic · Hums & Machines · Nature · Rooms & Offices · Streets & Cities · Water & Rain | [ZIP,&nbsp;96&nbsp;MB](https://github.com/premierecopilot/sound-effects-library/releases/download/latest/ambiences.zip) |
 
 Click a category to read every sound in it.
 
@@ -102,7 +102,7 @@ The library grows every day. This repository checks for new sounds each morning,
 
 ## License
 
-The scripts are MIT licensed. The license of the sounds will be written here before the first public release.
+The scripts are MIT licensed. The MIT license does not cover the sounds.
 
 ## Links
 

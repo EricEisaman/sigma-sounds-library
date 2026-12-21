@@ -1,6 +1,6 @@
 # Objects & Doors
 
-1,016 sounds.
+1,013 sounds.
 
 ## Bags & Zippers
 
@@ -928,7 +928,6 @@
 | Leather Chair Scrape Floor.mp3 | 2.5 s | Leather chair pushed back over wooden floor, gentle scrape ending in low creak |
 | Leather Office Chair Creak.mp3 | 2.0 s | A padded leather office chair compresses slowly, creaking from its wooden swivel base |
 | Leather Shoe Shelf Scuff.mp3 | 2.0 s | Soft leather shoe lifted from wooden shelf, brief sole scuff and cardboard rustle |
-| Light Wooden Knock Tap.mp3 | 1.5 s | A single dry wooden tap with firm low-mid thump in a small room |
 | Lounge Chair Plastic Creak.mp3 | 2.6 s | Plastic slats creak and shift against papery friction in a lounge chair |
 | Mallet Tap Cardboard Box.mp3 | 3.0 s | Soft padded wooden mallet tapping a thick cardboard box lid with a muted thud |
 | Matchstick Snap.mp3 | 2.5 s | Wooden matchstick snapping with a tiny crack and faint airy flick |
@@ -938,7 +937,6 @@
 | Metal Drawer Slide Shut.mp3 | 2.0 s | Kitchen drawer slid shut on metal runners, wooden front bumping its frame |
 | Metal Drawer Slide Stop.mp3 | 2.0 s | Smooth steel runners gliding along then stopping softly against wood |
 | Muted Wood Drawer Slam.mp3 | 2.5 s | Heavy wooden drawer thud with muted attack and dead short tail |
-| Muted Wooden Knock Impact.mp3 | 2.8 s | A quiet muted wooden knock on a warm surface with brief dry decay |
 | Muted Wooden Table Tap.mp3 | 1.2 s | A low muted tap on a wooden table, warm and hollow with a fast decay |
 | Oak Chest Lid Slam.mp3 | 3.5 s | Oak chest lid slammed shut on stone, booming through a large hall |
 | Oak Table Decisive Knock.mp3 | 2.5 s | Single firm knock on a wooden table with a short warm room tail |
@@ -966,7 +964,6 @@
 | Soft Wood Board Tap.mp3 | 3.0 s | A cloth-wrapped wooden board taps once on a dense oak tabletop |
 | Soft Wooden Block Knock 02.mp3 | 3.0 s | A soft wooden block struck once against a hollow teak box |
 | Soft Wooden Block Knock.mp3 | 3.0 s | A single soft wooden block knocks with a clean, dense, short tone |
-| Soft Wooden Drawer Thump.mp3 | 2.5 s | A muted felt thump of a wooden drawer closing with a very short tail |
 | Soft Wooden Object Knock.mp3 | 3.0 s | A muted wooden knock lands with a small low-mid body and fast decay |
 | Stool Soft Knock.mp3 | 2.0 s | Small wooden stool lowered gently onto a hardwood floor with a soft knock |
 | Styling Chair Lever Release.mp3 | 3.5 s | Hydraulic chair lever released with pneumatic hiss and settling thud onto cushioned vinyl |

@@ -1,6 +1,6 @@
 # Paper & Writing
 
-451 sounds.
+438 sounds.
 
 ## Cardboard & Boxes
 
@@ -87,14 +87,11 @@
 | File | Duration | Description |
 |---|---|---|
 | Brass Seal Paper Stamp.mp3 | 2.8 s | A brass seal presses onto thick paper over a hardwood desk with a crisp, dense stamp |
-| Card Placed On Desk.mp3 | 2.0 s | A soft card laid onto a wooden desk with a matte paper thud |
 | Card Slides Leather Wallet.mp3 | 2.0 s | A thin card slides into a leather wallet with quiet papery friction |
 | Card Swish Glass Breath.mp3 | 1.8 s | A thin paper card slides quickly over smooth glass, breathy and airy |
 | Cardboard Box Tape Rip.mp3 | 2.5 s | Cardboard box sealed by pulling and pressing a long strip of tape |
-| Cardstock Drag Rustle.mp3 | 2.5 s | A soft cardstock drag across a surface with light papery rustle and quick settle |
 | Cardstock Paper Flutter.mp3 | 4.0 s | Layered cardstock whispers flutter softly as tied notes sway and settle |
 | Coated Card Slap.mp3 | 2.0 s | Coated paper card slapped firmly onto a pile with a sharp dry impact |
-| Dry Cardstock Paper Flick.mp3 | 1.5 s | Dry cardstock flicked with fibrous texture, crisp attack and short airy tail |
 | Exam Paper Stamp.mp3 | 2.0 s | Single firm stamp on a desk pad with a dry paper flick |
 | Fingertip Sticker Cardboard Pass.mp3 | 1.2 s | Fingertip sliding over paperboard with light sticker friction and a small edge tap |
 | Framed Card Tap.mp3 | 2.0 s | Framed paper card tapped on a wooden table with a short knock and vibration |
@@ -121,7 +118,6 @@
 | Rubber Stamp Impact.mp3 | 2.5 s | Rubber stamp pressed down with a soft thump and papery edge |
 | Rubber Stamp Press.mp3 | 2.0 s | A firm rubber stamp pressed onto paper, punchy thock with papery residue |
 | Rubber Stamp Slam.mp3 | 3.0 s | Deep rubber stamp slammed onto thick paper with a dry office tail |
-| Single Felt Document Stamp.mp3 | 2.5 s | A dense felt-on-paper stamp thud with a short muted room tail |
 | Soft Card Flick.mp3 | 2.0 s | Cards gently shuffled in a hand with one light coated paper flick |
 | Soft Desk Tap Flick.mp3 | 2.5 s | Soft wooden desk tap followed by a muted paper card flick |
 | Stacked Cards Papery Shuffle.mp3 | 1.5 s | Cardstock cards settle onto a wooden surface with a faint papery shuffle |
@@ -183,7 +179,6 @@
 | Fingertip Paper Taps.mp3 | 2.0 s | Dry papery taps on a wooden table with light wood resonance and crisp attack |
 | Gentle Book Page Flick.mp3 | 2.0 s | Light paper flick of a book page in a dry room |
 | Gentle Paper Page Turn.mp3 | 2.0 s | A crisp paper page flicked over with light rustling and a fast dry tail |
-| Gentle Paper Shuffle Rustle.mp3 | 2.0 s | A gentle handling of printed paper with soft dry rustle and quick decay |
 | Hardback Book Cover Opening.mp3 | 3.0 s | An old hardback book cover opens slowly on a wooden desk, spine creaking and pages fanning |
 | Hardbound Book Set Down.mp3 | 2.0 s | A thick hardbound book set on wood, with a cover flap and page flutter |
 | Hardbound Book Snap Shut.mp3 | 3.0 s | Hardbound book snapped shut on a wooden desk with a sharp papery snap |
@@ -235,13 +230,10 @@
 | Paper Page Turn Gentle.mp3 | 2.0 s | Soft paper page turning and settling on a wooden stand |
 | Paper Page Turn.mp3 | 1.2 s | A thin paper page flips over with a light rustling flutter |
 | Paper Pages Flipping Shuffle.mp3 | 3.0 s | Paper pages flip and shuffle with soft irregular attacks in a dry room |
-| Paper Slide And Confirm Click.mp3 | 2.5 s | A soft document slide that ends in a quiet confirming click on paper |
 | Paper Stack Cloth Press.mp3 | 2.0 s | Heavy paper stack pressed flat onto a wooden desk, muffled papery thud |
 | Paper Stack Slide.mp3 | 2.5 s | Stack of printed pages squared and slid across a wooden desk, light flicking |
 | Paper Stack Thump.mp3 | 3.0 s | Folded stack of heavy paper dropped onto a wooden table with a tight thump |
 | Paperback Notebook Table Thud.mp3 | 2.0 s | Paperback notebook lands on a wooden table with a soft flap and thud |
-| Papers And Keyboard Gathering.mp3 | 3.0 s | Documents gathered across a desk with soft cloth movement and light thumps |
-| Papers Stacked On Desk.mp3 | 3.0 s | A small pile of papers placed on a desk with light papery rustle |
 | Parchment Page Turn.mp3 | 1.5 s | A crisp parchment page is turned by hand, with a quick snap and dry short paper flutter |
 | Parchment Page Unfolding.mp3 | 2.0 s | Thick parchment page unfolding with crisp paper crackle and soft rustle |
 | Parchment Pages Riffling Fast.mp3 | 4.0 s | Dry parchment pages riffling quickly, then a dusty old book thumped shut |
@@ -252,9 +244,7 @@
 | Quick Paper Page Flip.mp3 | 3.0 s | Crisp paper pages riffling quickly under a thumb on a desk |
 | Quick Paper Shuffle Riffle.mp3 | 3.0 s | Thin documents quickly riffled on a wooden desk with crisp papery attack |
 | Script Pages Flipping.mp3 | 4.0 s | Two or three crisp paper flips with light rustle settle onto a wooden desk |
-| Scrolling Paper Document Slide.mp3 | 3.0 s | A continuous soft paper slide with faint fabric texture across a desk |
 | Sharp Paper Page Turn.mp3 | 2.5 s | A paper page turns with a crisp snap and quick decay from a book spine |
-| Single Book Page Turn.mp3 | 2.0 s | A crisp paper flick of one book page with a brief fluttering tail |
 | Soft Book Closing.mp3 | 1.5 s | A hardcover book closing softly with a muffled thud and slight page compression |
 | Soft Paper File Folder Shuffle.mp3 | 3.0 s | Case folder pages shuffle and settle on a desk in a close dry room |
 | Thick Book Floor Drop.mp3 | 3.5 s | A thick leather-bound book drops flat onto a wooden floor |
@@ -285,7 +275,6 @@
 | Cinematic Chalk Scratch Impact.mp3 | 4.0 s | A sharp chalk scratch on slate carries woody body, solid sub, and a dusty tail |
 | Confident Felt Marker Line.mp3 | 2.0 s | Felt marker draws one confident line on smooth paper with soft squeak |
 | Connecting Marker Line Paper.mp3 | 2.0 s | Felt marker draws a connecting line on smooth paper with faint squeak |
-| Continuous Pen Writing Paper.mp3 | 4.0 s | Steady fine nib scratching across paper with a gentle rhythm up close |
 | Controlled Felt Marker Scratch.mp3 | 2.0 s | Felt marker scratches a controlled line on notepad paper with faint squeak |
 | Controlled Marker Stroke Squeak.mp3 | 2.0 s | Felt marker draws a controlled stroke on paper with faint squeak |
 | Crisp Ballpoint Pen Click.mp3 | 1.5 s | Close ballpoint pen click with plastic snap and light metal spring texture |
@@ -314,7 +303,6 @@
 | Match Strike Flick.mp3 | 2.0 s | A brief scratchy wooden match-strike flick with a soft attack and quick decay |
 | Metal Stapler Press Click.mp3 | 1.5 s | A steel stapler is pressed and released on a hardwood desk |
 | Metallic Pen Click.mp3 | 1.5 s | Pen clicking sharply on a notepad with a tight, dry, resonant body |
-| Metallic Pen Unscrewing Creak.mp3 | 3.0 s | A pen cap unscrewing with a thin metallic creak and small hand movement |
 | Paper Marker Friction.mp3 | 3.0 s | Dry marker and paper friction with a light passing air movement |
 | Paper Marker Ink Swipe.mp3 | 3.0 s | Marker sliding across paper with dry friction and slight ink flow |
 | Pen Cap Click.mp3 | 1.5 s | Metal ballpoint pen cap snaps onto a glass tabletop with a crisp click |
@@ -441,7 +429,6 @@
 | Paper Sheet Desk Slap.mp3 | 3.0 s | Paper sheet slapped down on a wooden desk with a soft dry warm body |
 | Paper Sheet Flick.mp3 | 1.5 s | A thin stiff paper sheet snaps open over a wooden table |
 | Paper Sheet Tabletop Placement.mp3 | 2.6 s | A single sheet of paper settles onto a wooden table with a dry rustle |
-| Paper Sheets Fanned Whoosh.mp3 | 1.8 s | Paper sheets fanned in one fluid motion with a papery flick and soft air |
 | Paper Sheets Flutter.mp3 | 2.5 s | Paper sheets fanned and set down on a wooden table with a flutter |
 | Paper Sheets Squared Tapping.mp3 | 2.0 s | Paper sheets are squared and tapped together on a desk with crisp rustle |
 | Paper Sleeve Slide.mp3 | 2.0 s | Paper sleeve sliding out of an empty box with dry rustling friction |

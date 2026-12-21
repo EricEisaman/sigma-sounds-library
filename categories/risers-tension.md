@@ -1,6 +1,6 @@
 # Risers & Tension
 
-213 sounds.
+205 sounds.
 
 ## Build-Ups
 
@@ -10,7 +10,6 @@
 | Airy Build Swell.mp3 | 4.0 s | Soft airy swell builds with warm tonal body to a clean peak |
 | Airy Dry Ticks Rising.mp3 | 3.0 s | Layered dry clicks and airy ticks speed up into a single sharp peak |
 | Airy Glassy Riser Build.mp3 | 4.0 s | A breathy glassy air texture builds with rising shimmer toward a sharp peak |
-| Airy Rising Breath Riser.mp3 | 4.0 s | A soft airy breath-like riser accelerating toward one sharp climax point |
 | Airy Rising Sweep.mp3 | 4.0 s | Subtle airy sweep rising gently in pitch with a soft low gain |
 | Airy Suspense Riser.mp3 | 4.0 s | Airy riser gradually ascends and stops abruptly into silence with controlled peak |
 | Ascending Electronic Power Up.mp3 | 3.5 s | Steady rising electronic tone with warm harmonics and smooth build |
@@ -128,7 +127,6 @@
 | Turbo Supercar Engine Riser.mp3 | 6.0 s | A turbocharged supercar engine winding upward to one sharp metallic peak |
 | Vinyl Crackle Upward Riser.mp3 | 5.0 s | A rising pitch sweep with warm vinyl crackle, accelerating toward an unresolved peak |
 | Violet Energy Riser Boom.mp3 | 5.0 s | A glowing energy swell crackles with glass texture and ends in a padded boom |
-| Warm Cello Rising Swell.mp3 | 3.5 s | Airy cello-like swell accelerating upward to one climax with a warm, soft bloom |
 | Warm Low Sub Swell.mp3 | 10.0 s | A slow warm low sub swell rising softly with felt tonal body and gentle resolve |
 | Warm Rising Power Swell.mp3 | 3.0 s | Rising tonal swell with warm saturation and a positive progression feel |
 | Warm Rising Riser.mp3 | 5.5 s | A warm swelling tone rises and accelerates into a bright arrival |
@@ -173,7 +171,6 @@
 | Descending Cello Downer.mp3 | 4.0 s | Bowed cello drone slides downward in pitch with a dark fading tail |
 | Descending Downer Sweep.mp3 | 8.0 s | A soft filtered tone sinking slowly in pitch and fading into silence |
 | Double Bass Descending Swell.mp3 | 5.5 s | Bowed double bass swelling downward with soft brass breath, resolving gently to rest |
-| Slow Downward Analog Pitch.mp3 | 3.0 s | A warm analog-toned pitch sinking gently into a settled low point |
 
 ## Other
 
@@ -209,17 +206,12 @@
 | Reverse Metallic Swell.mp3 | 4.1 s | Quiet reverse swell with soft metallic sheen rising to a gentle peak |
 | Reverse Paper Swell.mp3 | 5.0 s | Slow backward swell with airy paper texture and a low drone |
 | Reverse Riser Peak.mp3 | 5.0 s | A rising reverse swell climbs into one soft airy peak with glassy texture |
-| Reverse Slide Soft Arrival.mp3 | 3.0 s | Reverse swell rising to a soft puff of air with a thin, warm finish |
 | Reverse Swell Soft Thump.mp3 | 4.0 s | A muted tape-like swell rises gently into one warm low thump |
 | Reverse Swell Transition.mp3 | 4.0 s | A reverse swell with warm filtered texture that resolves quietly and softly |
 | Reverse Tape Riser.mp3 | 6.0 s | A soft filtered tape swell rises with warm grain and dissolves into air |
-| Reverse Tape Swell Arrival.mp3 | 3.0 s | A warm filtered tape reverse swell rising into a soft resolved peak |
 | Reversed Glass Bowl Swell.mp3 | 5.0 s | A mallet-struck glass bowl swells backward and collapses inward into silence |
-| Reversed Glassy Micro Click.mp3 | 3.0 s | A faint reversed glassy shimmer pulling back into a soft micro-click |
-| Soft Airy Reverse Gather.mp3 | 3.5 s | Gentle filtered air swelling inward and stopping cleanly with warm weight |
 | Soft Airy Reverse Swell.mp3 | 3.0 s | Delicate reverse swell of breath and felt rising softly then fading into warm air |
 | Soft Reverse Air Swell.mp3 | 3.0 s | Warm breathy air swells gently to one soft peak and cuts cleanly |
-| Soft Reverse Cymbal Swell.mp3 | 3.0 s | Smooth tonal pull upward peaking at arrival with restrained body and no hit |
 | Soft Reverse Tape Swell.mp3 | 3.0 s | A soft tape-like swell recedes backward with decelerating airy movement and warmth |
 | Warm Reverse Swell Descent.mp3 | 4.0 s | A warm reverse swell easing downward into a soft felt-piano resolution |
 

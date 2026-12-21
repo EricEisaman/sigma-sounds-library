@@ -1,6 +1,6 @@
 # Ambiences
 
-647 sounds.
+646 sounds.
 
 ## Crowds & Venues
 
@@ -530,7 +530,6 @@
 | Night Room Tone Ambience.mp3 | 10.0 s | Quiet night room with a warm air conditioner hum and distant urban air |
 | Night Village Room Tone.mp3 | 10.0 s | Warm night room tone with faint distant dog bark and soft insect hum |
 | Office Air Ambience Bed.mp3 | 6.0 s | Soft distant office air with faint ventilation hum and stable low-mid energy |
-| Office Ambience Bed Loop.mp3 | 6.0 s | A low office ambience with faint HVAC hum, distant keyboard murmur and air |
 | Office Corridor Room Tone.mp3 | 10.0 s | Muffled distant activity in an office corridor with stable low-mid air |
 | Old Study Hall Ambience.mp3 | 6.0 s | Faint wind through old stone windows with distant birdcalls in a quiet hall |
 | Open Air Room Tone.mp3 | 6.0 s | A steady soft air bed with faint open-air outdoor texture |

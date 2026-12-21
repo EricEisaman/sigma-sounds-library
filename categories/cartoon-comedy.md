@@ -1,6 +1,6 @@
 # Cartoon & Comedy
 
-107 sounds.
+106 sounds.
 
 ## Boings & Bonks
 
@@ -65,7 +65,6 @@
 | Distorted Baby Crying Wail.mp3 | 3.5 s | Sustained distorted infant wail with fading volume and raw vocal texture |
 | Gumball Machine Coin Drop.mp3 | 1.5 s | A coin drops into a gumball machine with metallic clatter and glass jar resonance |
 | Metallic Sine Ping Reaction.mp3 | 1.2 s | A small bright metallic ping with a soft attack and short ringing tail |
-| Muted Wooden Dud Tick.mp3 | 1.0 s | A single muted dull wooden click with no resonance and very short tail |
 | Short Puffy Air Burst.mp3 | 2.5 s | A tight, puffy low-mid air burst with a brief wobble and clean stop |
 | Vine Boom Sub Impact.mp3 | 3.0 s | Rounded sub heavy punch with a warm low body and brief decaying tail |
 | Wooden Kalimba Pluck.mp3 | 1.5 s | Single dry kalimba-like pluck with a wooden attack and quick decay |
