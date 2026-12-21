@@ -1,0 +1,11 @@
+# Free sound effects library
+
+> Thousands of MP3 sound effects for video editing, sorted into categories, each with a text description so an AI agent can choose without listening. Updated every day. No account, no API key.
+
+- [How to find, download and use the sounds](AGENTS.md)
+- [Catalog, one line per sound](catalog.csv)
+- [Search and download script](get.py)
+- [Categories and ZIP files](README.md)
+- [Listen on the website](https://www.premierecopilot.com/en/sound-library)
+- [MCP server for Premiere Pro and DaVinci Resolve](https://github.com/premierecopilot/premiere-pro-mcp)
+- [Video editing skill](https://github.com/premierecopilot/video-editing-skill)
