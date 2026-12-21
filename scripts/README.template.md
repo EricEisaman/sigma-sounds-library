@@ -79,7 +79,7 @@ The library grows every day. This repository checks for new sounds each morning,
 
 ## License
 
-The scripts are MIT licensed. The license of the sounds will be written here before the first public release.
+The scripts are MIT licensed. The MIT license does not cover the sounds.
 
 ## Links
 
