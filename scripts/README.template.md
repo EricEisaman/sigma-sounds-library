@@ -91,7 +91,7 @@ The scripts are MIT licensed. The MIT license does not cover the sounds.
 | Video editing skill | [premierecopilot/video-editing-skill](https://github.com/premierecopilot/video-editing-skill) |
 | Panel installer | [premierecopilot/premierecopilot](https://github.com/premierecopilot/premierecopilot) |
 | YouTube | [@PremiereGPT](https://www.youtube.com/@PremiereGPT) |
-| Instagram | [@premierecopilot](https://www.instagram.com/premierecopilot) |
+| Instagram | [@premieregpt](https://www.instagram.com/premieregpt/) |
 | X | [@premierecopilot](https://x.com/premierecopilot) |
 | Discord | [Join the community](https://discord.gg/WyBNCbZhBD) |
 | Support | admin@premierecopilot.com |
