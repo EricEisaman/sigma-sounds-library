@@ -1,6 +1,8 @@
 # Clicks & UI
 
-501 sounds.
+505 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Cameras & Devices
 
@@ -146,6 +148,7 @@
 | Crisp Synthetic Keyboard Clicks.mp3 | 1.5 s | Bright digital keyboard tones and crisp clicks with a fast attack |
 | Digital Keypad Clicks.mp3 | 2.0 s | Rapid clean digital keypad clicks with a quick mechanical decay |
 | Dry Keyboard Ticks Mix.mp3 | 2.5 s | Close dry keyboard clicks blend with rapid tiny data ticking sounds |
+| Fingertip Laptop Edge Tap.mp3 | 2.5 s | A fingertip taps the plastic edge of a laptop keyboard with a short dry attack |
 | Hand Brush Plastic Keyboard.mp3 | 2.0 s | A bare hand brushes lightly across a rough plastic keyboard, scratchy and dry |
 | Harpsichord Key Click Pluck.mp3 | 2.0 s | Wooden lever click followed by a quill plucking a taut string |
 | Keyboard Key Confirmation Pop.mp3 | 1.0 s | Plastic keyboard key press followed by a soft rounded confirmation pop |
@@ -197,6 +200,7 @@
 | Brass Button Aluminium Click.mp3 | 1.2 s | Clean brass push button clicked on a polished aluminium control panel |
 | Brass Buttons Fastening Clicks.mp3 | 2.0 s | Three heavy brass buttons fastened in turn on a thick jacket, metallic clicks |
 | Brass Clasp Snap Tick.mp3 | 1.2 s | Small brass clasp snapping shut with crisp muted metallic tick |
+| Brass Stud Pin Click.mp3 | 2.5 s | A small brass stud pin is placed onto a velvet pad with a crisp metallic click |
 | Brass Tap Handle Click.mp3 | 2.0 s | Brass tap handle turned and released on a concrete station |
 | Bright Plastic Dial Pop.mp3 | 2.5 s | A bright plastic click and pop with crisp attack and tiny dry tail |
 | Brushed Glass Button Tap.mp3 | 1.5 s | A tactile tap on a brushed glass button with a soft ceramic click |
@@ -263,6 +267,7 @@
 | Metal Focus Ring Turning.mp3 | 3.0 s | Smooth damped metal and rubber friction with fine click detents turning slowly |
 | Metal Grille Soft Click.mp3 | 2.0 s | Fingers reposition on a metal grille with a soft click and faint resonance |
 | Metal Kitchen Scale Click.mp3 | 1.5 s | Metallic kitchen scale button pressed with a crisp mechanical snap |
+| Metal Latch Plastic Click.mp3 | 1.5 s | A tiny metal latch clicks shut on a hollow plastic case with a precise snap |
 | Metal Spring Toggle Click.mp3 | 1.4 s | A small metal mechanism clicks with a spring-loaded toggle snap |
 | Metal Watch Lid Snap.mp3 | 1.5 s | A metal watch lid snaps shut on a wooden surface with a click |
 | Microchip Socket Click.mp3 | 1.5 s | Microchip slotted into a socket, crisp plastic click with faint metallic ring |
@@ -414,6 +419,7 @@
 | Glass Aluminum Reveal Hit.mp3 | 3.0 s | Soft glass and aluminum hit with crisp metallic attack and short tail |
 | Glass And Brass Tick.mp3 | 2.0 s | A single soft glass and brass tick with rounded attack and brief warm body |
 | Glass Bead Pop.mp3 | 2.0 s | Small glass bead dropped onto a polished steel plate with a bright tonal ping |
+| Glass Bead Wood Pop.mp3 | 2.5 s | A small glass bead taps against a wooden block with a clean bright attack |
 | Glass Lens Metal Tick.mp3 | 2.0 s | A small glass lens clicks into a metal ring holder with a bright tick |
 | Glass Marble Wood Tap.mp3 | 2.5 s | A small glass marble taps polished wood with a bright clean attack |
 | Glass Notification Tap.mp3 | 1.5 s | Small wooden tap on tempered glass with a bright, short, clean ring |

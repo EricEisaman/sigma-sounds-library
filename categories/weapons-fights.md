@@ -1,6 +1,8 @@
 # Weapons & Fights
 
-120 sounds.
+121 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Blades & Arrows
 
@@ -141,6 +143,7 @@
 | Antique Musket Handling.mp3 | 4.0 s | A long iron barrel and wooden stock rotate in gloved hands with a faint metal ring |
 | Metal Slide Rack Clicks.mp3 | 2.0 s | A metal slide racks back with two crisp, clean detent clicks in close space |
 | Musket Raise Cock Click.mp3 | 2.0 s | Precise metal mechanism click followed by a short wooden stock movement |
+| Pistol Magazine Metal Click.mp3 | 2.0 s | A metal magazine seated into a steel receiver with a crisp click and spring rattle |
 | Polymer Gun Grip Slide Ratchet.mp3 | 2.0 s | A polymer gun grip clicks and a metal slide ratchets with a tight, dry attack |
 | Rifle Against Wood.mp3 | 4.0 s | Rifle eased against a wooden strut with soft metal creak and strap settle |
 | Rifle Magazine Lock Click.mp3 | 3.0 s | Metal magazine removed and replaced in a steel receiver with a firm click |

@@ -1,6 +1,8 @@
 # Water & Liquids
 
-188 sounds.
+191 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Bubbles & Underwater
 
@@ -13,9 +15,12 @@
 | Dense Water Pressure Rumble.mp3 | 6.0 s | Steady dense low rumble of pressurized water without sudden transients |
 | Murky Underwater Drift Stop.mp3 | 4.0 s | Murky water motion slows and settles into stillness with a gentle fade |
 | Narrow Underwater Cave Entry.mp3 | 5.0 s | A descending watery whoosh narrows inward into an enclosed reverberant stone space |
+| Playful Glass Bubble Pops.mp3 | 1.5 s | Three soft wet bubble pops tapping quickly against a glass surface in a playful cluster |
 | Playful Soft Bubble Pop.mp3 | 2.5 s | Soft rounded bubble pop with a light airy finish |
+| Quick Glass Bubble Pops.mp3 | 1.5 s | Three soft wet bubble pops tapping quickly against a glass surface in a playful cluster |
 | Rising Bubble Squeak Chirp.mp3 | 1.8 s | A small liquid chirp rises in pitch and trails off into rounded watery bubbles |
 | Rising Glassy Bubble Trails.mp3 | 4.0 s | Continuous glassy bubble trails rise past with wet blub attacks and drifting movement |
+| Soft Glass Bubble Pops.mp3 | 1.5 s | Three soft wet bubble pops tapping quickly against a glass surface in a playful cluster |
 | Steeping Leaves Bubbling Water.mp3 | 2.0 s | Leaves steeping in hot water with gentle bubbling and soft liquid movement |
 | Submerged Water Whoosh.mp3 | 4.0 s | A gentle underwater whoosh with bubbly texture and a long wet tail |
 | Sustained Underwater Pressure Rumble.mp3 | 5.0 s | Deep low rumble with dense fluid texture, sustained and underwater |

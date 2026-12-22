@@ -1,6 +1,8 @@
 # Cloth & Body Moves
 
-578 sounds.
+589 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Fabric Rustles
 
@@ -143,6 +145,7 @@
 | Folded Towel Cloth Rustle.mp3 | 2.0 s | A soft towel is folded and set down on a canvas mat |
 | Fur Cloth Brushing Rustle.mp3 | 3.0 s | Fur and thick cloth shift slowly across a wooden floor with rustling |
 | Furniture Cover Stretch.mp3 | 4.0 s | Two people pull a large cloth cover over furniture, fabric creaking and settling softly |
+| Furry Cloth Taut Rustle.mp3 | 2.0 s | Thick synthetic furry cloth is pulled taut over a wooden board with a soft rustle |
 | Gesturing Cloth Sleeve Swish.mp3 | 1.5 s | Soft fabric slides with a subtle air brush as a hand gestures |
 | Gloved Hands Fabric Settle.mp3 | 2.5 s | Padded nylon rubbing as gloved hands settle, with a small buckle click |
 | Greenhouse Plastic Flex.mp3 | 3.5 s | Plastic sheeting on a greenhouse frame flexing in a breeze with taut crinkling |
@@ -237,6 +240,8 @@
 | Silk Dress Stone Rustle.mp3 | 2.0 s | Light silk fabric shifts over a cool stone surface with a soft airy rustle |
 | Silk Fabric Rising Swell.mp3 | 6.0 s | Silk fabric drags slowly across a polished wooden floor, building to a peak |
 | Silk Garland Petal Rustle.mp3 | 3.0 s | Soft silk garland gathered in folds over wood, with light petal rustle |
+| Silk Gown Floor Rustle.mp3 | 3.0 s | Silk fabric is lifted and settled onto a smooth wooden floor with soft rustling |
+| Silk Ribbon Glass Drag.mp3 | 3.0 s | A long silk ribbon slides slowly across a smooth glass tabletop with a soft whisper |
 | Silk Robe Rustle.mp3 | 2.5 s | Light silk fabric slides slowly across skin in a soft rustle |
 | Silk Scarf Table Drag.mp3 | 3.5 s | A thin silk scarf is drawn slowly across a wooden tabletop with a soft rustle |
 | Silk Tie Sliding Knot.mp3 | 2.0 s | Silk fabric slides through a knot with soft woven friction and gentle shuffling |
@@ -245,6 +250,8 @@
 | Single Cloth Swish Rise.mp3 | 2.0 s | Soft cloth swish with fabric tension, light airy edge and clean tail |
 | Sleeve Cloth Barbell Rotation.mp3 | 1.5 s | Cloth sleeve friction with a brief barbell handle turn and light iron contact |
 | Sleeve Movement Fingertip Brush.mp3 | 1.8 s | A sleeve moving softly with a faint fingertip brush on fabric above a surface |
+| Slow Canvas Stage Drop.mp3 | 5.0 s | A taut canvas sheet slowly lowers and settles across a wooden stage floor |
+| Slow Heavy Curtain Swish.mp3 | 3.5 s | A heavy fabric curtain slides along a wooden rail, accelerating then settling softly |
 | Soft Cloth Chest Press.mp3 | 2.0 s | Gentle fabric press against chest with muted low-mid warmth and dry tail |
 | Soft Cloth Hand Rustle.mp3 | 2.0 s | Quick cloth rustle and hand movement with soft fabric friction and short tail |
 | Soft Cloth Low Rumble.mp3 | 1.0 s | Cloth brushing a dark surface with a short low rumble |
@@ -260,6 +267,7 @@
 | Soft Fabric Swish Motion.mp3 | 2.0 s | A gentle fabric swish of a hand moving through the air |
 | Soft Fabric Swish Pass.mp3 | 4.0 s | A single smooth fabric swish with soft rustling texture and presence |
 | Soft Fabric Weight Shift.mp3 | 3.0 s | Fabric shifts as weight settles, with a gentle rustle and warm body |
+| Soft Hand Cushion Brush.mp3 | 2.0 s | A hand brushes slowly across a padded fabric cushion with muffled friction |
 | Spandex Snap Back.mp3 | 1.5 s | Stretchy spandex snaps back with a rubbery latex twang |
 | Starched Collar Pop.mp3 | 2.0 s | Stiff cotton collar snapped back with a crisp fabric pop and starch crackle |
 | Starched Cuff Rustle Click.mp3 | 2.0 s | Starched cotton cuff rustles, then a small plastic button clicks |
@@ -271,6 +279,7 @@
 | Suit Sleeve Fabric Rustle.mp3 | 2.0 s | Dry fabric rustles softly with muted low-mid body and quick decay |
 | Swaying Paper Lanterns Creak.mp3 | 3.0 s | Cluster of paper lanterns swaying on thin cord with creaking and paper rustle |
 | Synthetic Jersey Shoulder Rustle.mp3 | 3.0 s | A person shifts shoulders in soft synthetic fabric with a light zipper tick |
+| Synthetic Wig Doll Settle.mp3 | 2.5 s | A soft synthetic wig is placed onto a plastic doll head with a gentle rustle |
 | Taut Cotton Fabric Snap.mp3 | 2.0 s | Cotton fabric pulled taut over a wooden rack, sharp tensioned snap |
 | Taut Fabric Creak Hold.mp3 | 2.0 s | Fabric stays stretched taut while minor creaks sound during a steady hold |
 | Taut Fabric Lift Scuff.mp3 | 2.0 s | Stretched synthetic fabric with a soft shoe scuff leaving the ground |
@@ -308,6 +317,7 @@
 | Wool Mat Drag Rustle.mp3 | 2.5 s | Thick woven wool mat dragged a short distance over a rough wooden floor |
 | Wool Sleeve Brush Bottle.mp3 | 2.5 s | Soft wool fabric sleeve brushing slowly as a bottle is presented |
 | Wool Sock Lifted Softly.mp3 | 2.0 s | A single wool sock lifted from a hard surface, soft airy fabric friction |
+| Wool Yarn Rolling Friction.mp3 | 3.0 s | A wool yarn ball rolls gently across a wooden table, ending with a faint wooden tick |
 | Woolen Flag Fluttering.mp3 | 4.0 s | Soft knitted woolen fabric fluttering gently on a wooden frame outdoors |
 | Woven Cloth Air Drift.mp3 | 3.5 s | Soft woven cloth air moving with matte warm tone and gradual onset |
 | Woven Fabric Folding.mp3 | 3.0 s | Patterned woven fabric folded with soft textile friction and fibers settling |
@@ -317,6 +327,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Bristle Brush Fiber Stroke.mp3 | 4.0 s | A stiff bristle brush smooths synthetic fibre tufts with a soft crackle and settle |
 | Comb Through Wet Hair.mp3 | 2.0 s | A wide-toothed comb drags through wet hair with tacky strand release and soft friction |
 | Comb Wet Hair Drag.mp3 | 2.0 s | A comb drags again through wet hair with soft fibrous friction and tacky strands |
 | Curly Hair Comb Lift.mp3 | 2.5 s | Wet curly hair lifts with a squelchy release and a plastic comb click |
@@ -563,6 +574,7 @@
 | Foam Pad Frame Thud.mp3 | 2.0 s | Dense foam padding presses against metal with a muted soft fibrous thud |
 | Hemp Rope Cut Falling.mp3 | 2.5 s | Thick hemp rope cut and falling slack onto dusty ground |
 | Light Head Turn Whoosh.mp3 | 1.0 s | A brief air whoosh with faint cloth rustle as a head turns |
+| Metal Railing Rattle.mp3 | 2.0 s | A hand runs along a metal mesh railing, producing a light metallic rattle |
 | Mic Stand Metal Flex.mp3 | 2.0 s | Light metal stand flexes with a tiny click and dry metallic midrange |
 | Monofilament Line Ping.mp3 | 1.8 s | A thin nylon thread pulled taut and released, giving a bright short ping |
 | Player Diving Floor Slap.mp3 | 2.5 s | Cloth slapping and a padded body thudding onto a wooden court floor |
@@ -604,6 +616,7 @@
 | Rolling Wooden Mala Beads.mp3 | 3.0 s | Small lacquered wooden beads click softly between fingers in irregular gentle rhythm |
 | Sequin Beads Rustling.mp3 | 3.0 s | Tiny glassy sequin beads rustle over soft fabric as someone adjusts |
 | Sequin Robe Repositioning.mp3 | 3.0 s | Tiny glassy beads scrape softly as cloth slides and a small clasp clicks |
+| Silk Thread Bead Pull.mp3 | 1.5 s | Fine silk thread is pulled through a small wooden bead, creating a soft friction whisper |
 | Silk Tie Brass Clip.mp3 | 1.5 s | Smooth silk drawn through a brass clip, light metallic tick and soft fabric |
 | Silver Chains On Leather Strap.mp3 | 3.0 s | Delicate silver chains shifting softly on a leather strap with a gentle creak |
 | Sneaker Laces Tied Tight.mp3 | 3.0 s | Canvas sneaker laces pulled tight and tied with a small plastic tick |

@@ -1,6 +1,8 @@
 # Risers & Tension
 
-205 sounds.
+208 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Build-Ups
 
@@ -23,6 +25,7 @@
 | Bowed Drone Rising Swell.mp3 | 5.0 s | Filtered wooden bowed drone rises steadily upward to a single peak |
 | Bowed Metal Riser.mp3 | 6.0 s | Deep bowed metal swells upward from low rumble into a thin strained high tone |
 | Bowed Wire Board Riser.mp3 | 6.0 s | Bowed metal wire drawn over a taut wooden board, rising steadily to one peak |
+| Brass Bowl Rising Riser.mp3 | 8.0 s | A struck brass bowl glides steadily upward in pitch, ending in a wide hall tail |
 | Brass Swell Breath Riser.mp3 | 4.0 s | A rising breathy whistle and brushed brass swell over a glass bowl |
 | Brass Wire Felt Riser.mp3 | 5.0 s | A fine brass wire drawn across a felt pad rises to a single clean peak |
 | Breathy Whisper Riser.mp3 | 8.0 s | Layered breathy whispers and low airy tones gradually swelling toward a soft peak |
@@ -86,6 +89,7 @@
 | Reverse Digital Static Riser.mp3 | 4.0 s | Filtered air and digital static accelerate and peak at a sharp cut |
 | Reverse Riser Pull Up.mp3 | 3.0 s | Filtered air swelling upward with tonal body, tightening to a sharp peak |
 | Reverse Riser Scene Change.mp3 | 4.0 s | A rising pitch sweep with filtered noise bed, accelerating into a broad, wide transition peak |
+| Reverse Wind Metal Swell.mp3 | 5.0 s | Distant wind and a muffled metal drone swelling gradually toward a warning peak |
 | Reversed Air Metallic Riser.mp3 | 3.0 s | A reversed air swish accelerating into a tight thin metallic tension peak |
 | Reversed Felt Piano Riser.mp3 | 5.0 s | A reversed piano-like riser climbs with warm felt body and granular air to a peak |
 | Rising Bowed Wood Sweep.mp3 | 4.0 s | A bowed wooden block and soft air tone rise steadily to one sharp peak |
@@ -104,6 +108,7 @@
 | Rising Scaffold Ratchet Riser.mp3 | 6.0 s | Steel scaffolding tension and ratchet clicks climb in pitch to one peak |
 | Rising Synth Pad Tone.mp3 | 3.0 s | A soft synthesizer pad bends upward in pitch for a brief moment |
 | Rising Wind Mountain Sweep.mp3 | 6.2 s | Smooth wind layer rising over a grounded tonal low mid body |
+| Rising Wire Air Riser.mp3 | 6.0 s | A metal wire wound tight and rushing air rising steadily to a single peak |
 | Sand Riser Canvas Pour.mp3 | 4.0 s | Fine sand poured steadily across a taut canvas sheet, accelerating to a peak |
 | Shimmer Riser Low Impact.mp3 | 3.5 s | Bright filtered air riser with metallic shimmer ends in a tight low impact |
 | Silk Air Resolving Sweep.mp3 | 4.0 s | An airy riser sweeps down into a settled glassy silk peak with a smooth decay |

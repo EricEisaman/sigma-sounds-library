@@ -1,6 +1,8 @@
 # Impacts & Booms
 
-471 sounds.
+475 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Deep Booms
 
@@ -187,6 +189,7 @@
 | Heavy Forged Steel Slam.mp3 | 4.5 s | A decisive forged steel slam with thick low-mid punch and tight tail |
 | Heavy Steel Beam Drop.mp3 | 4.0 s | Heavy steel beam dropped onto concrete, a sharp metallic impact and hollow tail |
 | Industrial Copper Steel Slam.mp3 | 4.0 s | A heavy copper and steel slam hits with a bright metallic attack and deep warehouse tail |
+| Iron Bell Crate Slam.mp3 | 4.0 s | A heavy iron bell and a timber crate strike together in a deep, sharp cinematic impact |
 | Iron Cage Clang Impact.mp3 | 3.0 s | A single hollow iron clang rings out with a thin rattling tail in a narrow room |
 | Iron Chain Snap.mp3 | 3.5 s | Heavy iron chain snapping taut and breaking apart with a sharp metallic crack |
 | Iron Chain Steel Floor Drop.mp3 | 3.0 s | A heavy iron chain drops onto a steel floor plate with a sharp metallic clang |
@@ -198,6 +201,7 @@
 | Metal Car Ramp Hit.mp3 | 3.0 s | A large metal car ramp lowered onto asphalt with a sharp steel hit |
 | Metal Glass Impact Hit.mp3 | 3.0 s | A polished metal and glass impact with a resonant, warm, compact sustain |
 | Metal Hatch Steel Clunk.mp3 | 3.5 s | Heavy metal hatch sealing shut with a dense steel clunk |
+| Metal Plate Wood Tap.mp3 | 3.0 s | A soft metal plate taps once on a dark wooden block in a small room |
 | Metallic Block Thud.mp3 | 3.5 s | Heavy mechanical block knocks with a dense metallic thud and short resonant tail |
 | Metallic Braam Impact Hit.mp3 | 2.5 s | A punchy metallic impact with dense low-mid body and tight tail |
 | Metallic Checkbox Impact Stinger.mp3 | 3.0 s | Tight metallic impact with sharp attack, solid low-mid body and clean short tail |
@@ -363,6 +367,7 @@
 | Foam Pad Slam.mp3 | 2.5 s | A rigid foam pad slams against a stiff leather target with a crisp impact |
 | Fruit Drop Wooden Deck.mp3 | 2.0 s | Single ripe fruit dropping softly onto a wooden deck with a muted thud |
 | Gentle Soft Thud.mp3 | 3.0 s | A gentle soft thud with warm low-mid resonance and brief tail |
+| Glass Dome Soft Set.mp3 | 2.5 s | A brass-rimmed glass dome is set down softly onto a padded wooden board |
 | Glassy Membrane Thump.mp3 | 3.0 s | A muted organic membrane thump with a subtle glassy tonal edge and rounded body |
 | Glassy Thump Accent.mp3 | 2.5 s | Soft low-mid thump edged with a crisp glassy tick and short controlled decay |
 | Glazed Stone Reveal Tap.mp3 | 3.5 s | A bright glazed stone tap with a dense resonant body and warm tail |
@@ -417,6 +422,7 @@
 | Packed Sand Thud.mp3 | 3.4 s | A dull thud hits packed sand with a short low rumble |
 | Padded Cushion Thump.mp3 | 3.0 s | Soft padded cushion pressed down onto a wooden floor with a muffled thump |
 | Padded Felt Low Impact.mp3 | 2.5 s | Soft padded felt impact with rounded low body and short controlled tail |
+| Padded Foam Knock.mp3 | 2.6 s | A padded foam block knocks softly against a wooden stand in a dry space |
 | Padded Guard Rubber Mat Thud.mp3 | 3.0 s | Rigid padded guard drops onto thick rubber mat with dull thud |
 | Padded Leather Floor Thud.mp3 | 3.0 s | Dense leather cushion dropped onto a wooden floor with a heavy padded thud |
 | Padded Mallet Oak Hit.mp3 | 3.0 s | Dense oak block struck by padded mallet with sharp wooden attack and solid body |

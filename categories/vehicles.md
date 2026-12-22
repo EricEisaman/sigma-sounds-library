@@ -1,6 +1,8 @@
 # Vehicles
 
-185 sounds.
+188 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Bikes & Motorbikes
 
@@ -88,6 +90,7 @@
 | Car Keys Ignition Turn.mp3 | 2.5 s | Metal key teeth turning in an ignition with a firm woody plastic click |
 | Car Unlock Chirp Relay.mp3 | 3.0 s | Rising electronic chirp mixed with a small metallic indicator relay click |
 | Car Window Glide Down.mp3 | 3.0 s | Glass slides down rubber channel with soft motor whir and a stop thunk |
+| Carriage Door Sliding Open.mp3 | 4.0 s | A heavy steel carriage door slides open with rubber squeak and pneumatic hiss |
 | Heavy Car Door Creak.mp3 | 3.5 s | Heavy car door opens slowly with rubber seal peeling and a creaking hinge |
 | Heavy Car Door Slam.mp3 | 3.0 s | A heavy insulated car door slam with deep thunk and quick damped tail |
 | Heavy Metal Car Door Slam.mp3 | 3.0 s | Thick metal door slam with sharp latch attack and dense low-mid body |
@@ -170,6 +173,7 @@
 | Deep Rubber Tire Thump.mp3 | 4.0 s | A heavy rubber tire thumps onto tarmac with a brief strut squeal and runway tail |
 | Metal Brake Screech Impact.mp3 | 4.0 s | High-friction steel squeal over dense low thud with long decaying tail |
 | Muddy Tire Splash Impact.mp3 | 3.0 s | Single wet mud splash with rounded earthy weight and a brief textured tail |
+| Pneumatic Brake Release Hiss.mp3 | 3.0 s | Compressed air hisses sharply with a metallic clunk from brake shoes |
 | Rubber Tire Blowout Burst.mp3 | 3.5 s | Sharp rubber tire blowout with hissing air rush and short uneven tail |
 | Rubber Wheel Skid Brake.mp3 | 3.0 s | Short rubber wheel skidding on smooth concrete and stopping abruptly outdoors |
 | Second Rubber Tire Pop.mp3 | 3.0 s | Taut rubber bang with breathy air hiss and fast fade |
@@ -221,6 +225,7 @@
 | Small Car Horn Double Tap.mp3 | 2.5 s | Two quick thin brassy horn honks from a small car on a street |
 | Speedboat Engine Roar Whoosh.mp3 | 6.0 s | Speedboat engine accelerating past with rising roar and splashing water spray trailing behind |
 | Speedboat Engine Roar.mp3 | 3.0 s | A powerful speedboat engine roars with an aggressive exhaust bark and short spray |
+| Steam Train Passing Platform.mp3 | 7.0 s | A vintage steam locomotive chuffs and its wheels clatter as it sweeps past |
 | Train Doors Close Clunk.mp3 | 3.0 s | Train doors sliding shut on steel runners with a final metallic clunk |
 | Wooden Boat Hull Bump.mp3 | 2.0 s | Heavy wooden boat hull bumping softly against a timber dock with creaking fenders |
 | Wooden Boat Hull Creak.mp3 | 2.0 s | Small wooden boat rocking against water with restrained hull creaks and rope tension |

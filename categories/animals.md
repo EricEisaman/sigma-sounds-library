@@ -2,6 +2,8 @@
 
 78 sounds.
 
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
+
 ## Birds & Wings
 
 | File | Duration | Description |

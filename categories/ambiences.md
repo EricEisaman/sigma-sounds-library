@@ -1,6 +1,8 @@
 # Ambiences
 
-646 sounds.
+652 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Crowds & Venues
 
@@ -48,6 +50,8 @@
 | Mosque Hall Crowd Murmur.mp3 | 10.0 s | Distant crowd murmur and shuffling carpet inside a vast stone hall |
 | Muffled Distant Concert Wash.mp3 | 10.0 s | Muffled band playing far away with light crowd presence outdoors |
 | Muffled Nightclub Bass Pulse.mp3 | 10.0 s | Distant nightclub bass thumping softly through thick walls with ocean air |
+| Murmuring Crowd Grassy Slope.mp3 | 10.0 s | Low indistinct murmuring of people on a grassy hillside, with a soft breeze |
+| Murmuring Crowd Waterfall.mp3 | 10.0 s | Soft layered voices murmur on a rocky ledge beside a roaring waterfall |
 | Night Celebration Crowd Bed.mp3 | 10.0 s | Distant crowd cheering, faint fireworks crackle and soft wind form a steady night loop |
 | Night Concert Crowd Ambience.mp3 | 10.0 s | Distant crowd cheering and applause over a steady open-air bed |
 | Night Event Crowd Murmur.mp3 | 10.0 s | Distant crowd murmur and faint generator hum in open-air night |
@@ -69,6 +73,7 @@
 | Students Cheering Crowd Loop.mp3 | 10.0 s | A large outdoor crowd of students cheers and claps in a bright open yard |
 | Sunny Terrace Social Chatter.mp3 | 10.0 s | Lively group conversation murmuring on an open sunny terrace |
 | Terminal Crowd Babble Bed.mp3 | 6.0 s | Layered distant voices, rolling luggage and PA murmur in a busy terminal |
+| Tourists Chatter On Terrace.mp3 | 10.0 s | A small group of tourists chatters softly with light laughter on a terrace |
 | Trade Hall Crowd Ambience.mp3 | 10.0 s | Blurred conversation and faint crowd murmur fill a steady reflective hall |
 | Trade Show Hall Ambience.mp3 | 10.0 s | Lively exhibition hall with distant chatter, footsteps and booth activity around |
 | Upbeat Party Atmosphere.mp3 | 10.0 s | Energetic party crowd with distant laughter and low overlapping chatter |
@@ -213,6 +218,7 @@
 | Outboard Motor Night Chug.mp3 | 10.0 s | Steady outboard motor chugging with water churning under a hull at night |
 | Panoramic Sunroof Air Ambience.mp3 | 10.0 s | Soft filtered outdoor breeze drifting through a quiet luxury car cabin |
 | Parked Van Ambience.mp3 | 10.0 s | Quiet roadside beside a parked van with faint wind and subdued cabin hum |
+| Passenger Murmur Train Carriage.mp3 | 10.0 s | Muffled conversation and faint seat creaks fill an enclosed upholstered carriage |
 | Pickup Bed Wind Ambience.mp3 | 10.0 s | Wind rushing over a cab, tire hum, and light body rattle |
 | Powerful Motorcycle Rev Burst.mp3 | 8.0 s | Mechanical, resonant rev of a motorcycle engine with a rapid sharp attack |
 | Powerful Scooter Engine Rumble.mp3 | 8.0 s | Sustained mechanical rumble of a scooter engine moving quickly past |
@@ -303,6 +309,7 @@
 | Distant Sheep Murmurs.mp3 | 10.0 s | Distant sheep murmuring on a hillside as soft wind moves across grass at night |
 | Distant Thunder Roll.mp3 | 10.0 s | Deep distant thunder rolls with a soft crack and long decaying bass rumble |
 | Distant Village Construction Bed.mp3 | 10.0 s | Faint distant work, soft outdoor breeze, and rural birds form a steady unobtrusive bed |
+| Distant Waterfall Through Window.mp3 | 10.0 s | Soft steady water falls onto rock while birch foliage rustles in the distance |
 | Dry Path Open Air.mp3 | 10.0 s | Calm open-air ambience on a dry dirt path with faint breeze and distant traffic |
 | Dusk Cricket Night Ambience.mp3 | 10.0 s | Sparse cricket chirps float over faint warm night air in a steady, wide bed |
 | Dusk Village Crow Bed.mp3 | 10.0 s | Distant crow calls over a low evening air tone |
@@ -673,6 +680,7 @@
 | Rainy Room Ambience Bed.mp3 | 10.0 s | Soft rain patter on distant glass with faint room tone and steady air |
 | River And Park Ambience.mp3 | 10.0 s | Soft flowing river water over a calm outdoor bed with distant birds and breeze |
 | River Shore Ambience Bed.mp3 | 10.0 s | Distant river with water lapping a shore, light breeze and sparse birdsong |
+| Rushing Forest Stream Loop.mp3 | 10.0 s | Broad turbulent water rushes over rocks and leaves down a wooded cliff |
 | Seaside Parking Lot Ambience.mp3 | 10.0 s | Distant gulls, faint waves, soft breeze and far off car doors |
 | Settling Glass Liquid Bed.mp3 | 10.0 s | Glass settling in water with faint gentle bubbling in a calm continuous texture |
 | Shallow Water Lapping Bed.mp3 | 6.0 s | Gentle lapping ripples and distant drips echo across a tiled pool area |

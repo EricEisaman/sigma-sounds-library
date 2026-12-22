@@ -1,6 +1,8 @@
 # Nature & Weather
 
-156 sounds.
+159 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Fire
 
@@ -37,6 +39,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Airy Birch Leaf Rustle.mp3 | 4.0 s | A gentle breeze moves through dense birch leaves and shrubs on a slope |
 | Airy Blossom Petal Whoosh.mp3 | 3.0 s | Delicate petals and light branch rustle drift through an open airy space |
 | Airy Branch Gust Rustle.mp3 | 4.0 s | Light gust moving through dry leafy branches, accelerating then fading into open air |
 | Airy Foliage Wind Swish.mp3 | 3.0 s | Wind rushing through dense leafy branches with a clean airy swish |
@@ -173,6 +176,8 @@
 | Cracking Ice Shards Snap.mp3 | 2.5 s | Ice shards cracking with sharp high snaps and a hollow resonance |
 | Light Crunchy Snow Squeeze.mp3 | 2.5 s | Light crisp compressed snow squeezes underfoot with a dry, crunchy texture |
 | Muffled Packed Snow Thud.mp3 | 3.0 s | A soft packed snow thud lands with a dull wooden body and short tail |
+| Packed Snowball Floor Thud.mp3 | 4.0 s | A heavy packed snowball drops onto a wooden floor with a muffled cold thud |
+| Snow Crunch Rising Swell.mp3 | 6.0 s | Compacted snow crunches underneath an airy swell that builds steadily to a peak |
 
 ## Wind
 

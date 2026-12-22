@@ -1,6 +1,8 @@
 # Tools & Machines
 
-444 sounds.
+450 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Gears & Clocks
 
@@ -45,6 +47,7 @@
 | Old Well Winch Creak.mp3 | 4.5 s | An old iron winch crank turns slowly as a rope pulls a rusted metal bucket with wooden drum resonance |
 | Old Wooden Clock Tick.mp3 | 2.0 s | A single old wooden clock ticks with a brief woody click and short decay |
 | Pec Deck Tick Shimmer.mp3 | 2.0 s | Delicate metallic tick with a bright attack and soft steel shimmer |
+| Plastic Figurine Turntable Creak.mp3 | 3.0 s | A small plastic figurine turns slowly on a wooden turntable with soft creaks and ticks |
 | Plastic Gear Rattle Box.mp3 | 3.0 s | Plastic gear parts rattle inside a cardboard box with small clicks |
 | Projector Frame Click.mp3 | 1.5 s | Old film projector clicks a single frame into place, crisp plastic and metal tick |
 | Ratchet Part Pull Click.mp3 | 2.0 s | A quick steel ratchet clicks crisply as a bicycle part is pulled free |
@@ -122,6 +125,7 @@
 | Scissor Snip Pair.mp3 | 1.5 s | Metallic shear blades snipping closed with a crisp attack and light ring |
 | Scissor Snip Thread Trim.mp3 | 1.2 s | Sharp steel scissor snip with a tiny thread snap and crisp tail |
 | Scissor Snip Through Cotton.mp3 | 1.2 s | Scissors snip cleanly through soft grey cotton fabric |
+| Scissors Cut Through Felt.mp3 | 1.8 s | Sharp scissors cut cleanly through thick felt with a crisp double snip |
 | Scissors Cutting Ribbon.mp3 | 2.0 s | Close scissors snip cleanly through taut ribbon, followed by a soft fabric release |
 | Scissors Snipping Thick Fabric.mp3 | 3.0 s | Stainless steel scissors snipping slowly through thick cotton fabric with crisp metallic attack |
 | Screwdriver Tip Tick.mp3 | 2.0 s | A small metal screwdriver tip sets down on a tabletop with a clean tick |
@@ -170,6 +174,7 @@
 | Blunt Machinery Metal Thud.mp3 | 3.0 s | A single blunt mechanical thud with subtle steel resonance and a short tail |
 | Brake Piston Clicks.mp3 | 3.0 s | Metal brake piston clicks and spring tension with crisp machined steel sound |
 | Brass Balance Beam Tick.mp3 | 3.0 s | An old brass balance beam settles with a soft metallic click and warm ring |
+| Brass Bar Metal Slide.mp3 | 1.8 s | A smooth brass bar slides a short distance along a metal track with a soft attack |
 | Brass Chain Post Clink.mp3 | 2.0 s | Brass chain swinging and tapping a metal post with a soft rope slap |
 | Brass Lever Pull Click.mp3 | 4.0 s | Brass plated mechanical lever pulled, accelerating into a metallic click |
 | Brass Telegraph Lever Clunk.mp3 | 3.5 s | A heavy brass lever clunks with a metallic clack and mechanical return in a cabin |
@@ -209,7 +214,9 @@
 | Gravel Dump Steel Impact.mp3 | 4.5 s | Massive stone cascade slamming into a steel bed with a dusty tail |
 | Gym Cable Row Pulley.mp3 | 3.0 s | Nylon strap tension with steel pulley whir and padded bench creak |
 | Harpoon Lever Click Creak.mp3 | 3.0 s | A heavy metal lever clicks with a cable tension creak in an oiled mechanism |
+| Heavy Brass Press Stamp.mp3 | 3.0 s | A heavy steel press strikes a thick brass plate with a sharp metallic impact |
 | Heavy Chain Drag Rattle.mp3 | 4.0 s | Thick rusted iron chain links scraping slowly across concrete, ending in a brief rattle |
+| Heavy Chain Gate Drop.mp3 | 3.0 s | Heavy steel chain dragged across a metal gate then dropped, links rattling |
 | Heavy Iron Chain Settle.mp3 | 2.0 s | A heavy iron chain settles once against a dark metal cleat nearby |
 | Heavy Iron Dumbbell Clang.mp3 | 3.0 s | Clanging iron plates strike rubber gym flooring with a short metallic tail |
 | Heavy Machine Padded Thunk.mp3 | 4.5 s | Padded seat contact and steel frame resonance with a dense low thunk |
@@ -398,6 +405,7 @@
 | Mic Clip Felt Clunk.mp3 | 1.8 s | A metal microphone clip rattles lightly against a padded felt stand with a soft clunk |
 | Nylon Cable Pull.mp3 | 2.0 s | Textured nylon strap tension with a faint metal guide ring |
 | Padded Roller Vinyl Creak.mp3 | 3.0 s | Padded roller contact and vinyl creaking under weight with a firm attack |
+| Paint Brush Palette Taps.mp3 | 2.0 s | A natural-bristle paint brush taps twice against a ceramic palette with a crisp sound |
 | Paint Spray Start.mp3 | 4.0 s | Compressed air attack opening into a dense even spray hiss |
 | Plastic Latch Seat Clunk.mp3 | 3.0 s | Sharp plastic latch releasing with a hard hollow clunk of a seat locking |
 | Plastic Pellets Hopper Pour.mp3 | 2.5 s | Small hard plastic pellets poured steadily into a metal hopper, clattering |

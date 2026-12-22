@@ -1,6 +1,8 @@
 # Cartoon & Comedy
 
-106 sounds.
+109 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Boings & Bonks
 
@@ -14,6 +16,7 @@
 | Cartoon Fabric Whoosh Boing.mp3 | 4.0 s | Soft fabric whoosh rises and settles with a gentle cartoon boing undertone |
 | Cartoon Metal Spring Boing.mp3 | 2.0 s | A metal coil is stretched and released, producing one bouncy overshooting boing |
 | Cartoon Rubber Bonk Bucket.mp3 | 1.5 s | A rubber mallet bonks a hollow tin bucket with a quick springy ring |
+| Cheeky Wooden Xylophone Taps.mp3 | 1.5 s | Three bright wooden xylophone mallet taps rising in a cheeky playful wobble |
 | Comic Punch Impact Swoosh.mp3 | 2.5 s | A stylized wind-up swoosh leads into a sharp punch crack with an exaggerated tail |
 | Double Rubbery Spring Boing.mp3 | 2.0 s | Two quick rubbery boings with spring wobble, midrange body and light bounce |
 | Double Spring Boing Bounce.mp3 | 2.0 s | Two quick rubbery spring bounces descending in pitch with wobbling tails |
@@ -60,11 +63,13 @@
 | File | Duration | Description |
 |---|---|---|
 | Airplane Whoosh Sizzle Pop.mp3 | 2.5 s | A zipping airplane whoosh merges into a bright sizzling pop in one event |
+| Bright Wooden Xylophone Taps.mp3 | 1.5 s | Three bright wooden xylophone mallet taps rising in a cheeky playful wobble |
 | Comedic Alarm Clock Tick.mp3 | 2.5 s | A burst of crisp mechanical clicks with a woody body and quick dry decay |
 | Comedic Trash Can Clang.mp3 | 2.5 s | A metal trash can lid slams down with a hollow, bright, ringing clang |
 | Distorted Baby Crying Wail.mp3 | 3.5 s | Sustained distorted infant wail with fading volume and raw vocal texture |
 | Gumball Machine Coin Drop.mp3 | 1.5 s | A coin drops into a gumball machine with metallic clatter and glass jar resonance |
 | Metallic Sine Ping Reaction.mp3 | 1.2 s | A small bright metallic ping with a soft attack and short ringing tail |
+| Playful Wooden Xylophone Taps.mp3 | 1.5 s | Three bright wooden xylophone mallet taps rising in a cheeky playful wobble |
 | Short Puffy Air Burst.mp3 | 2.5 s | A tight, puffy low-mid air burst with a brief wobble and clean stop |
 | Vine Boom Sub Impact.mp3 | 3.0 s | Rounded sub heavy punch with a warm low body and brief decaying tail |
 | Wooden Kalimba Pluck.mp3 | 1.5 s | Single dry kalimba-like pluck with a wooden attack and quick decay |

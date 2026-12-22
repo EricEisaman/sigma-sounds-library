@@ -1,6 +1,8 @@
 # Footsteps
 
-338 sounds.
+341 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Grass, Leaves & Snow
 
@@ -57,10 +59,12 @@
 | Fast Gravel Pass Whoosh.mp3 | 3.5 s | Running shoes on gravel with air rushing as a figure passes outdoors |
 | Footsteps on Gravel Pavement.mp3 | 5.0 s | Two relaxed walkers stepping on dry gravel and pavement with soft fabric sway |
 | Footsteps On Gravel Road.mp3 | 3.2 s | Two leather-soled footsteps cross fine gravel with a dry earthy crunch outdoors |
+| Gravel Footsteps Canvas Strap.mp3 | 3.0 s | Feet crunch on loose gravel, followed by a canvas strap rubbing a jacket |
 | Gravel Footsteps Receding.mp3 | 4.0 s | Heavy shoes crunching across loose gravel, steps fading away into the evening distance |
 | Gravel Footsteps Turning Left.mp3 | 4.0 s | Three or four crunching footsteps on gravel turning decisively to one side |
 | Gravel Leaf Footsteps.mp3 | 4.0 s | Two people walk over gravel and leaves with crisp, crunching steps |
 | Heavy Boot Stomp Impact.mp3 | 3.5 s | Massed boots strike packed dirt in one heavy impact with a dusty outdoor tail |
+| Heavy Hoof Thud Landing.mp3 | 3.5 s | A heavy hoof lands on sand, followed by a wooden pole rattling briefly |
 | Leather Boot Dirt Shuffle.mp3 | 1.5 s | A soft leather boot shuffles on packed dirt, leaving a short muted scuff |
 | Light Footstep Gravel Ground.mp3 | 1.5 s | A single light footstep lands on soft ground with faint gravel grit |
 | Light Footsteps On Dirt.mp3 | 4.5 s | Light shoe scuffs and small gravel crunches while walking on dry dusty dirt |
@@ -254,6 +258,7 @@
 | Shoe Push Off Concrete.mp3 | 2.0 s | Shoe pushing off gritty concrete with a textured scuff and quick dry decay |
 | Shoe Steps Polished Stone.mp3 | 2.5 s | Light shoe steps land softly on a polished stone floor with a faint scuff |
 | Shoes Descend Stone Stairs.mp3 | 3.0 s | Leather-soled shoes step down stone stairs with crisp heel attacks and a dry tail |
+| Shoes On Station Platform.mp3 | 5.0 s | Several pairs of shoes shuffle on concrete with a hollow reverberant slap |
 | Shuffling Tin Rooftop Dance.mp3 | 5.0 s | Dry footsteps shuffle and scrape across a thin tin rooftop |
 | Sidewalk Pass Bys.mp3 | 4.0 s | Footsteps and clothing rustle pass from left to right on a concrete sidewalk |
 | Single Sneaker Stop Gravel.mp3 | 1.0 s | A single sneaker sole stops on concrete with a small gravel bite |

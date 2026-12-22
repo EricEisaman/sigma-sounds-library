@@ -1,6 +1,8 @@
 # Dings & Notifications
 
-214 sounds.
+215 sounds.
+
+> Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
 ## Alarms & Errors
 
@@ -96,6 +98,7 @@
 | Festive Brass Sleigh Bell.mp3 | 6.0 s | A single deep sleigh bell chime of aged brass with a shimmering tail |
 | Forged Steel Bell.mp3 | 3.5 s | Forged steel bell struck once with a hard mallet, ringing into a long hall |
 | Gentle Digital Chime Tail.mp3 | 2.5 s | A gentle digital chime rings warmly and fades out with a soft tail |
+| Glass Bead Metal Tap.mp3 | 2.0 s | A single small glass bead taps a polished metal dish, ringing briefly afterward |
 | Glass Bell Chime.mp3 | 3.0 s | Delicate glass bell struck by a soft mallet with a clean airy tail |
 | Glass Bell Stick Plink.mp3 | 1.2 s | A small glass bell plinks as a wooden stick taps it, sparkle rising |
 | Glass Bell Tap Chime.mp3 | 3.0 s | A small glass bell tapped once by a fingertip, ringing softly and thinly |
