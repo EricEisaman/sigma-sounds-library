@@ -1,6 +1,6 @@
 # Risers & Tension
 
-208 sounds.
+212 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -30,6 +30,7 @@
 | Brass Wire Felt Riser.mp3 | 5.0 s | A fine brass wire drawn across a felt pad rises to a single clean peak |
 | Breathy Whisper Riser.mp3 | 8.0 s | Layered breathy whispers and low airy tones gradually swelling toward a soft peak |
 | Bright Airy Riser.mp3 | 3.0 s | Glassy shimmering airy riser rising into a bright clean peak |
+| Bright Glass Bowl Riser.mp3 | 6.0 s | A tuned glass bowl rubbed with cloth, shimmering upward in pitch with an airy tail |
 | Bright Uplifting Riser.mp3 | 6.0 s | A bright rising swell with soft layered textures reaching one clean peak |
 | Brushed Bowls Rising Swell.mp3 | 5.0 s | Brushed metal bowls and soft wind rise smoothly through a wide stone hall |
 | Brushed Cymbal Synth Riser.mp3 | 5.0 s | Soft brushed cymbal noise blending with a rising filtered synth pad |
@@ -105,6 +106,7 @@
 | Rising Military Snare Roll.mp3 | 5.0 s | A tight snare roll swells toward a single peak with a metallic rattle and rope tension |
 | Rising Paste Stir Riser.mp3 | 4.0 s | Thick paste gets stirred in a rising gritty swell that builds to a peak |
 | Rising Riser Machine Impact.mp3 | 4.0 s | Upward swelling sweep reaching a single muted machine panel impact at its peak |
+| Rising Ruler Rail Flick.mp3 | 6.0 s | A wooden ruler flicks along a metal rail, accelerating into one sharp peak |
 | Rising Scaffold Ratchet Riser.mp3 | 6.0 s | Steel scaffolding tension and ratchet clicks climb in pitch to one peak |
 | Rising Synth Pad Tone.mp3 | 3.0 s | A soft synthesizer pad bends upward in pitch for a brief moment |
 | Rising Wind Mountain Sweep.mp3 | 6.2 s | Smooth wind layer rising over a grounded tonal low mid body |
@@ -183,7 +185,9 @@
 |---|---|---|
 | Detuned Felt Piano Note.mp3 | 3.0 s | A single faint detuned piano note rings softly with a short dampened tail |
 | Granular Ceramic Bowl Scrub.mp3 | 4.0 s | Fine granular grains lightly stirred in a ceramic bowl, rising to a soft peak |
+| Slow Rubber Balloon Swell.mp3 | 5.0 s | A rubber balloon is stretched and released slowly into a rounded hollow swell |
 | Soft Swell Landing Tick.mp3 | 3.0 s | Soft rising swell lands with a clean gentle tick and short dry tail |
+| Stretched Balloon Inflate Swell.mp3 | 5.0 s | A rubber balloon stretches and releases slowly, creating a hollow bubbly swell |
 
 ## Reverse Swells
 

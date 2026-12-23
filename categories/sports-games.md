@@ -1,6 +1,6 @@
 # Sports & Games
 
-121 sounds.
+123 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -98,6 +98,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Board Game Box Clatter.mp3 | 3.5 s | A cardboard box slides across a wooden table while plastic pieces shuffle inside |
 | Carrom Coin Clack Contact.mp3 | 1.2 s | One carrom coin knocks against another on a wooden board with a bright hollow clack |
 | Carrom Coin Slide Stop.mp3 | 2.0 s | A carrom coin glides smoothly over waxed wood and stops suddenly at the pocket |
 | Carrom Coins Rolling Clicks.mp3 | 1.5 s | Light carrom coins roll across polished wood and click delicately into place |
@@ -113,6 +114,7 @@
 | Dice Tumble Felt.mp3 | 2.0 s | Two plastic dice rolling and tumbling across a felt-covered wooden table |
 | Dice Tumble Wooden Table.mp3 | 2.5 s | Two dice are rolled and tumble across a wooden gaming table with a hard resin clatter and short bounce |
 | Metal Token Wood Click.mp3 | 2.0 s | A small metal token clicks onto a wooden board |
+| Plastic Card Glass Tap.mp3 | 2.5 s | A small matte plastic card is set down with a crisp, dry tick on glass |
 | Plastic Card Light Tap.mp3 | 1.2 s | Plastic card tapped lightly onto a glossy table, with faint wooden resonance |
 | Plastic Token Stutter.mp3 | 1.5 s | Small plastic token catches and releases across a smooth tabletop |
 | Playing Card Shuffle.mp3 | 4.0 s | Plastic-coated playing cards riffled together with quick flicking details |

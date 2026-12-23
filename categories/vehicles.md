@@ -1,6 +1,6 @@
 # Vehicles
 
-188 sounds.
+189 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -94,6 +94,7 @@
 | Heavy Car Door Creak.mp3 | 3.5 s | Heavy car door opens slowly with rubber seal peeling and a creaking hinge |
 | Heavy Car Door Slam.mp3 | 3.0 s | A heavy insulated car door slam with deep thunk and quick damped tail |
 | Heavy Metal Car Door Slam.mp3 | 3.0 s | Thick metal door slam with sharp latch attack and dense low-mid body |
+| Heavy Steel Trunk Thump.mp3 | 4.0 s | A forged steel car trunk lid slams shut, echoing briefly in a large warehouse |
 | Heavy Trunk Latch Thunk.mp3 | 3.0 s | A damped electric latch closing with a deep warm thunk and short tail |
 | Leather Steering Wheel Creak.mp3 | 2.0 s | A leather-wrapped steering wheel creaking with a subtle polymer grip squeak |
 | Metal Car Door Latch.mp3 | 2.0 s | A car door closes with a solid metal latch click and a damped thud |

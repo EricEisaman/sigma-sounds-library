@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-589 sounds.
+592 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | Airplane Seat Fabric Click.mp3 | 3.0 s | Soft fabric shifts on an airplane seat with one small plastic tray click |
 | Airy Cloth Swell Rise.mp3 | 4.5 s | Soft cloth movement and gentle breath building steadily to a single soft peak |
+| Airy Fabric Ribbon Swish.mp3 | 3.5 s | A thin fabric ribbon falls and slows across a wooden surface with a soft airy swish |
 | Aluminium Foil Smoothing Counter.mp3 | 2.0 s | Aluminium foil is unfolded and smoothed over a wooden counter with bright crinkling |
 | Apron Canvas Cloth Rustle.mp3 | 2.0 s | Woven canvas rustling, a single fabric pull and a faint strap tap |
 | Apron Strings Tied Knot.mp3 | 3.0 s | Crisp cotton rustling as strings are pulled firmly and a knot snaps shut |
@@ -123,6 +124,7 @@
 | Fabric Settling Air Release.mp3 | 3.0 s | Faint fabric compression and a little air leaving as it settles |
 | Fabric Shift Cushion Creak.mp3 | 2.0 s | Soft fabric shifts on a padded chair seat with a muffled cushion creak |
 | Fabric Slap Pop.mp3 | 2.5 s | A plush textile slap with a soft low thump and quick natural tail |
+| Fabric Sleeve Brush Rustle.mp3 | 1.4 s | A cloth sleeve brushing past a wooden frame, producing a soft rustle |
 | Fabric Sleeve Laptop Brush.mp3 | 2.0 s | A soft fabric sleeve brushes across a closed laptop on a desk |
 | Fabric Sleeve Leather Brush.mp3 | 2.0 s | Soft fabric sleeve brushes across a rolled leather cushion with gentle rustle |
 | Fabric Sleeve Tablet Tap.mp3 | 2.5 s | Light fabric sleeve movement followed by a small tablet case tap outdoors |
@@ -613,6 +615,7 @@
 | Metal Rings Tapping Fabric.mp3 | 2.0 s | Metal rings tap lightly on stiff embroidered cotton with small bright clicks |
 | Metal Tag Collar Jingle.mp3 | 2.0 s | Metal dog tags jingling lightly on a nylon collar with small bright clinks |
 | Nylon Gear Strap Rustle.mp3 | 2.5 s | Short nylon fabric and strap shuffle with a quick attack and fast decay |
+| Plastic Clip Snap Fabric.mp3 | 1.2 s | A small plastic clip snapping onto thick cotton fabric with a crisp, tiny attack |
 | Rolling Wooden Mala Beads.mp3 | 3.0 s | Small lacquered wooden beads click softly between fingers in irregular gentle rhythm |
 | Sequin Beads Rustling.mp3 | 3.0 s | Tiny glassy sequin beads rustle over soft fabric as someone adjusts |
 | Sequin Robe Repositioning.mp3 | 3.0 s | Tiny glassy beads scrape softly as cloth slides and a small clasp clicks |

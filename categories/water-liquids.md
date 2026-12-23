@@ -1,6 +1,6 @@
 # Water & Liquids
 
-191 sounds.
+193 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -20,6 +20,7 @@
 | Quick Glass Bubble Pops.mp3 | 1.5 s | Three soft wet bubble pops tapping quickly against a glass surface in a playful cluster |
 | Rising Bubble Squeak Chirp.mp3 | 1.8 s | A small liquid chirp rises in pitch and trails off into rounded watery bubbles |
 | Rising Glassy Bubble Trails.mp3 | 4.0 s | Continuous glassy bubble trails rise past with wet blub attacks and drifting movement |
+| Soft Bubbles Popping Foam.mp3 | 2.5 s | Bubbles pop softly inside a thick pile of foam in a ceramic tub |
 | Soft Glass Bubble Pops.mp3 | 1.5 s | Three soft wet bubble pops tapping quickly against a glass surface in a playful cluster |
 | Steeping Leaves Bubbling Water.mp3 | 2.0 s | Leaves steeping in hot water with gentle bubbling and soft liquid movement |
 | Submerged Water Whoosh.mp3 | 4.0 s | A gentle underwater whoosh with bubbly texture and a long wet tail |
@@ -38,6 +39,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Bath Stopper Drain Gurgle.mp3 | 3.0 s | A rubber bath stopper pops out of a drain as water gurgles down a ceramic pipe |
 | Candle Wax Drip Ritual.mp3 | 5.0 s | Wax dripping onto stone, a match striking and a small flame fluttering |
 | Cenote Water Drip Echo.mp3 | 5.0 s | A single droplet falls into a still limestone pool with long cave reverb |
 | Ceramic Drip Into Basin.mp3 | 3.0 s | A water drop falling into a full porcelain basin, bright ping with rippling tail |

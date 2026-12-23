@@ -1,6 +1,6 @@
 # Cartoon & Comedy
 
-109 sounds.
+110 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -105,6 +105,7 @@
 | Glove Squeak Thump.mp3 | 1.5 s | A brief rubbery glove squeak followed by a tiny thump |
 | Plucked Wooden Skeptical Flick.mp3 | 1.8 s | A soft plucked wooden flick with a slightly stretched rubbery body |
 | Rotating Wooden Clicks Carousel.mp3 | 2.5 s | Three quick wooden clicks spin around the stereo field in a playful rhythm |
+| Rubber Duck Squeeze Set.mp3 | 2.0 s | A small hollow rubber duck squeezes once and is set down on a ceramic tub edge |
 | Rubber Vinyl Brake Squeal.mp3 | 2.0 s | Rubber squeal on vinyl with a wobbly midrange body and quick stop |
 | Rubbery Balloon Comedic Blip.mp3 | 3.0 s | A soft rubbery balloon-like blip rises quickly to a playful peak |
 | Rubbery Droplet Tick.mp3 | 2.0 s | A small rubbery droplet tick with a soft wooden knock and dry tail |

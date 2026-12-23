@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-475 sounds.
+479 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -390,6 +390,8 @@
 | Heavy Palm Press Globe.mp3 | 2.5 s | A heavy palm presses onto a globe, creating a deep thump with short decay |
 | Heavy Platform Wood Drop.mp3 | 2.5 s | A heavy metal platform dropped onto a wooden floor with a dense thud and spring rattle |
 | Heavy Stone Door Boom.mp3 | 5.0 s | Deep low boom of a heavy stone door sealed shut with long concrete echo |
+| Heavy Stone Slab Drop.mp3 | 4.0 s | A large stone slab falls and strikes a wooden stage floor with a deep thud |
+| Heavy Wooden Block Thud.mp3 | 4.0 s | A padded wooden block strikes a thick oak floor with a dense, weighty tail |
 | Horror Drone Metal Thud.mp3 | 4.0 s | A detuned metal thud with an unsettling airy tail in a vast space |
 | Hub Thud On Table.mp3 | 3.0 s | Heavy metal hub set down on a wooden table with a dense thud |
 | Inflatable Vinyl Slap Impact.mp3 | 3.5 s | A heavy impact with a soft inflatable vinyl slap echoing across an open poolside |
@@ -428,6 +430,7 @@
 | Padded Mallet Oak Hit.mp3 | 3.0 s | Dense oak block struck by padded mallet with sharp wooden attack and solid body |
 | Padded Mass Glass Impact.mp3 | 3.5 s | Padded mass strikes a thick glass car panel with a muffled carpeted thud |
 | Padded Stage Floor Boom.mp3 | 3.0 s | Soft muffled boom of a thick padded stage floor settling, warm and rounded |
+| Padded Wooden Block Thud.mp3 | 3.0 s | A wooden block is set down softly onto a thick cushion |
 | Padded Wooden Snap Impact.mp3 | 2.5 s | Small springy wooden mechanism snaps shut against a padded base |
 | Padded Wooden Tap Impact.mp3 | 2.5 s | Padded wooden tap with warm restrained tone and brief compact decay |
 | Paper Wood Cash Impact.mp3 | 3.5 s | Paper and wood hit a table with a controlled sub thump and dry tail |
@@ -461,6 +464,7 @@
 | Soft Muted Damage Tick.mp3 | 2.5 s | A subtle muted thud with a rounded attack and instant clean cutoff |
 | Soft Muted Thud.mp3 | 2.8 s | A muted rounded thud with a gentle body and no sharp initial hit |
 | Soft Rounded Low Thump.mp3 | 2.5 s | A soft rounded low-mid thump with a delicate airy edge and a controlled short tail |
+| Soft Stems Table Thud.mp3 | 3.0 s | A cushioned bundle of flower stems set down onto a padded wooden table |
 | Soft Wooden Knock.mp3 | 2.5 s | A soft dense wooden knock with a warm, compact body |
 | Soft Wooden Metallic Thump.mp3 | 2.5 s | Soft rounded wooden thump with a delicate metallic overtone and short tail |
 | Solid Mid Thump Impact.mp3 | 2.5 s | A solid mid-range thump with a short sustain and confident tone |

@@ -1,6 +1,6 @@
 # Footsteps
 
-341 sounds.
+343 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -264,6 +264,7 @@
 | Single Sneaker Stop Gravel.mp3 | 1.0 s | A single sneaker sole stops on concrete with a small gravel bite |
 | Single Soft Indoor Footstep.mp3 | 1.5 s | A single soft rubber-soled footstep presses onto a smooth indoor floor |
 | Single Step Rug Carry.mp3 | 2.0 s | One deliberate rubber sole footstep on asphalt with a subdued fabric shift |
+| Slow Sneaker Slide Whoosh.mp3 | 4.0 s | A rubber-soled sneaker slides slowly across polished concrete, slowing to a gentle falling tail |
 | Slow Tile Footsteps.mp3 | 5.0 s | Slow uneven footsteps crunch over grit scattered across a tiled floor |
 | Small Dog Paw Steps.mp3 | 1.2 s | Small dog paws click on cobblestone with soft fur friction in a dry space |
 | Sneaker Steps Damp Asphalt.mp3 | 4.0 s | Rubber-soled sneakers take four measured steps with crisp heel strikes on damp asphalt |
@@ -346,6 +347,7 @@
 | Padded Knee Wooden Thud.mp3 | 3.0 s | A padded knee landing softly on hard sprung wooden boards, close and dense |
 | Playful Duck Foot Patter.mp3 | 2.5 s | Quick light webbed feet patter with soft clacks across a wooden floor |
 | Quick Sneaker Running Steps.mp3 | 1.5 s | Two rapid sneaker footsteps striking a hardwood floor with a short dry tail |
+| Quiet Sock Tiptoe Steps.mp3 | 2.0 s | Light tiptoe steps in socks land softly on a hardwood floor |
 | Rising Wooden Stair Creaks.mp3 | 5.0 s | Creaking wooden stair steps layered into a rising airy sweep ending at a peak |
 | Rubber Sole Box Scrape.mp3 | 2.0 s | A light rubber sole scraping across a waxed wooden box top with a soft tap |
 | Shoe Pivot On Wood.mp3 | 1.3 s | A shoe sole pivoting on hardwood with a soft heel settle and light friction |

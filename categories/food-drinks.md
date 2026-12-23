@@ -1,6 +1,6 @@
 # Food & Drinks
 
-342 sounds.
+347 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -44,6 +44,7 @@
 | Tearing Flaky Pastry.mp3 | 6.0 s | Hands tear a baked flaky pastry with crackling crust and crumbs |
 | Two Crunchy Bites Gulp.mp3 | 3.0 s | Two soft crunchy bites followed by a small gulp, close and dry |
 | Two Gummy Candies Tapping.mp3 | 2.0 s | Two soft gummy candies tap together with a dense wobbly jelly texture |
+| Wet Batter Crumb Squelch.mp3 | 2.0 s | A battered food piece presses into loose breadcrumbs with a thick squelch and soft crumb rustle |
 
 ## Cooking & Sizzling
 
@@ -51,6 +52,7 @@
 |---|---|---|
 | Black Spatula Mushroom Scrape.mp3 | 3.0 s | Black spatula gently scraping mushrooms across a sizzling steel pan |
 | Black Spatula Mushroom Stir.mp3 | 3.0 s | Black spatula softly scraping mushrooms over sizzling pan texture |
+| Breaded Food Lift Shower.mp3 | 2.5 s | A battered food piece lifts from a metal pan, loose breading falling away in a granular shower |
 | Butter Sizzling Cast Iron.mp3 | 6.0 s | Butter sizzling in a hot iron skillet with wet micro-pops and steady crackle |
 | Buttered Popcorn Popping.mp3 | 4.0 s | Light kernels popping in a pan with dry, scattered ticks |
 | Comal Sizzle Ambience Bed.mp3 | 6.0 s | Steady oil crackle and faint steam hiss over a low stove hum |
@@ -77,6 +79,7 @@
 | Pasta Drop Boiling Water.mp3 | 3.0 s | Dry pasta drops into boiling water with a sharp splash and bubbling |
 | Plastic Bottle Oil Squeeze.mp3 | 3.0 s | A plastic bottle creaks as oil hits a hot pan with sharp spitting crackles |
 | Plastic Kettle Filling Water.mp3 | 5.0 s | A plastic kettle being set down and filled with water, hollow resonance rising |
+| Rising Fryer Basket Whoosh.mp3 | 3.0 s | Air rushes past a wire fryer basket as it swings down, accelerating toward a sharp splash |
 | Rising Wok Sizzle Riser.mp3 | 3.0 s | Oil crackles and steam hisses climbing steadily upward to a single sharp peak |
 | Sausage Slices Tumbling Clatter.mp3 | 3.0 s | Sliced sausages tumble from metal onto fries with warm clattering impacts |
 | Seafood Sizzle In Pan.mp3 | 2.0 s | Crisp sizzling of fresh seafood cooking in a hot pan |
@@ -194,6 +197,7 @@
 | Metal Spoon Swish.mp3 | 3.4 s | A light metal spoon flicked quickly through open air with a shimmer |
 | Metal Tongs Double Click.mp3 | 2.0 s | Metal tongs click twice against ceramic as soft food settles on the plate |
 | Metal Tongs Grill Clink.mp3 | 1.8 s | Metal tongs lifted and set down on a cast iron grill, one ringing clink |
+| Metal Utensil Foam Scrape.mp3 | 2.0 s | A perforated metal utensil slowly scrapes across a foam container rim with a soft crinkle |
 | Metal Utensil Rack Rattle.mp3 | 2.5 s | Steel spoons and ladles clinking together in a rack with bright metallic ring |
 | Mixed Nuts Shifting Bowl.mp3 | 2.0 s | Mixed nuts shift in a ceramic bowl with a dry woody rattle |
 | Muffled Pot Lid Tick.mp3 | 1.5 s | A dull metallic lid tap with a brief mid ring in a small kitchen |
@@ -277,6 +281,7 @@
 | Glass Drinking Swallow Gulps.mp3 | 3.0 s | Someone drinking from a glass, water lift, soft swallows and small ripple |
 | Glass Stopper Liquid Pour.mp3 | 4.0 s | A glass stopper lifts from a vial and liquid trickles slowly into a ceramic cup |
 | Group Plastic Bottles Drink.mp3 | 2.5 s | Several plastic bottles tilt and settle with subtle liquid sloshing and soft flexing |
+| Ice Cubes Clinking Cup.mp3 | 2.0 s | Two small ice cubes clink together inside a plastic cup with a bright shimmer |
 | Lighter Flick Cork Pop.mp3 | 2.0 s | A small metal lighter scrape is followed by a tight champagne cork pop with fizz |
 | Lime Juice Squeeze Splash.mp3 | 2.0 s | Lime wedge squeezed with bright wet juice spray and quick dripping tail |
 | Liquid Filling Glass Whoosh.mp3 | 3.5 s | A smooth watery swoosh like a drink filling a glass with bright shimmer |

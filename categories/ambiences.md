@@ -1,6 +1,6 @@
 # Ambiences
 
-652 sounds.
+653 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -138,6 +138,7 @@
 | Right Ear Layered Whispers.mp3 | 10.0 s | Layered breathy unintelligible voices whispering softly at the right ear |
 | Screen Glow Shimmer.mp3 | 10.0 s | Soft airy electronic shimmer with a faint low hum and slow swell |
 | Screen Powering Down Drone.mp3 | 10.0 s | Smooth slow fading drone with warm low-mid body and wide room character |
+| Soft Leather Drum Drone.mp3 | 10.0 s | A gently pressed stretched leather drum head producing a slow, sustained low swell |
 | Soft Warm Drone Bed.mp3 | 10.0 s | A soft atmospheric drone hums warmly with steady, wide, resonant energy |
 | Steel Cable Dark Drone.mp3 | 10.0 s | A heavy steel cable is slowly tensioned against a wooden frame, humming darkly |
 | Thick Smoke Air Bed.mp3 | 6.0 s | Soft air movement with faint ember crackle and steady low-mid haze body |

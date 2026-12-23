@@ -1,6 +1,6 @@
 # Tools & Machines
 
-450 sounds.
+454 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -107,6 +107,7 @@
 | Hoe Scrape Gravel.mp3 | 3.0 s | Steel hoe blade dragged slowly across loose dry soil and small gravel |
 | Hoe Strikes Dry Soil.mp3 | 3.0 s | Steel garden hoe blade striking packed dry soil with a short metallic clank |
 | Metal Panel Hammer Taps.mp3 | 3.0 s | Crisp hammer taps striking car metal with bright ringing tails |
+| Metal Rod Tap Ring.mp3 | 3.0 s | A metal rod taps a solar panel frame outdoors, leaving a short metallic ring |
 | Metal Tool Snap.mp3 | 1.2 s | A single metal tool snaps with a thin ring and a compact thock |
 | Metal Tool Stone Tap.mp3 | 2.0 s | Small metal tool tapping twice on a stone block with a crisp wooden-sounding click |
 | Metal Wrench Workbench Clank.mp3 | 2.0 s | A metal wrench clanks against a steel workbench with a sharp forged ring |
@@ -192,6 +193,7 @@
 | Coolant Jet Spray Hiss.mp3 | 3.0 s | Pressurised coolant hisses from a steel nozzle onto metal, with a fine wet spray |
 | Crane Chain Clinking Swing.mp3 | 4.0 s | Hoist chain tightening and a steel hook swinging, with clinking links and whine |
 | Creaking Boxing Ring Rope.mp3 | 3.0 s | A taut braided rope creaks slowly as it presses against a steel post |
+| Creaking Swing Chains.mp3 | 3.0 s | Metal swing chains creak and rub under a seated load outdoors |
 | Crisp Plate Clank Click.mp3 | 2.5 s | Close steel weight plate sliding on a guide rod with a crisp metallic click |
 | Deep Iron Bar Groan.mp3 | 4.0 s | Heavy barbell groans under tension, then faint plate clinks and a settling thud |
 | Dented Steel Panel Clank.mp3 | 2.0 s | Dented steel panel struck once, dull resonant ring with quick attack |
@@ -310,6 +312,7 @@
 | Weight Plate Thud.mp3 | 1.5 s | Heavy metal weight plate set down on rubber with a short thud and clatter |
 | Weight Stack Soft Clank.mp3 | 2.0 s | Weight stack plates clanking softly with controlled steel contact and a brief tail |
 | Wire Binding Rebar Scrape.mp3 | 2.0 s | Wire is twisted around steel rebar, producing a precise metallic scrape and tight cinch |
+| Wire Hanger Metal Rack Slide.mp3 | 2.0 s | A wire coat hanger slides along a metal rack and settles with a faint ring |
 | Wooden Log Knock.mp3 | 2.0 s | A solid log knocks against a steel machine frame with a faint metal ring |
 | Wooden Printing Press Clunk.mp3 | 3.0 s | Heavy cast-iron lever clunking down as damp paper is pressed with a soft thud |
 
@@ -385,6 +388,7 @@
 | Boxing Ring Rope Creak.mp3 | 2.5 s | A taut woven boxing ring rope creaks under sudden load with a soft wooden tick |
 | Brass Telescope Extend Slide.mp3 | 3.0 s | Wooden tube sliding out with small metal ring clicks and a hand settling it |
 | Brick Spray Paint Pass.mp3 | 2.0 s | Quick aerosol hiss with wet paint sizzle sprayed across brick wall |
+| Brush Bristles Tap Wood.mp3 | 1.5 s | Stiff brush bristles tap twice against the rim of a wooden palette |
 | Chalky Wall Brush Scrape.mp3 | 2.5 s | Stiff brush dragged across a chalky dry wall with a rough bristle scrape |
 | Close Spray Sizzle.mp3 | 3.5 s | Tight compressed air spray hiss with fine atomizer sizzle close to a surface |
 | Damped Spring Suspension Click.mp3 | 3.0 s | A damped spring compresses and releases with a metallic click and rubbery thump |
