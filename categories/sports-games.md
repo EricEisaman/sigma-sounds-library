@@ -1,6 +1,6 @@
 # Sports & Games
 
-123 sounds.
+126 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -35,6 +35,7 @@
 | Boot Football Thump.mp3 | 2.0 s | Boot kicking a leather football with a tight grassy thump and quick decay |
 | Boot Kick Ball Sand.mp3 | 1.5 s | A boot kicks a ball with a crisp thump and faint sandy scuff |
 | Bowling Ball Lane Roll.mp3 | 4.0 s | Polyurethane bowling ball rolling along a smooth lane, fading into distance |
+| Crisp Leather Glove Catch.mp3 | 2.0 s | A hard cricket ball snaps cleanly into a stiff leather glove with a short damped tail |
 | Dusty Floor Rubber Thud.mp3 | 3.0 s | Soft dull rubber ball thud on dusty floor with short tail |
 | Falling Basketball Swish.mp3 | 3.0 s | Basketball falls through empty air with an airy descending swish |
 | Firm Sneaker Ball Crack.mp3 | 1.5 s | Leather futsal ball struck firmly by a sneaker, followed by faint squeak |
@@ -83,6 +84,7 @@
 | Cricket Bat Crack.mp3 | 3.0 s | Willow bat cracks a leather ball with a short springy turf tail |
 | Fast Racket Air Whoosh.mp3 | 3.0 s | A carbon padel racket swings overhead with a fast air whoosh and sharp peak |
 | Glass Fiber Racket Strike.mp3 | 2.0 s | Padel racket face hits a ball with crisp hollow impact and faint court echo |
+| Golf Club Ball Strike.mp3 | 2.5 s | A wooden golf club cleanly strikes a ball on grass, crisp and woody |
 | Padel Racket Spin Catch.mp3 | 2.0 s | Textured racket face brushed, spun and caught with firm grip slap |
 | Ping Pong Paddle Tock.mp3 | 2.5 s | Ping pong ball hits paddle rubber with a hollow tock echoing |
 | Racket Feather Shuttle Snap.mp3 | 3.0 s | A racket strikes a feather shuttle on an outdoor court with a bright woody crack |
@@ -151,3 +153,4 @@
 | Plastic Wheels Rubber Mat.mp3 | 5.0 s | Small plastic wheels roll steadily over a stiff rubber mat with light ticks |
 | Player Collision Turf Scuff.mp3 | 3.0 s | Two bodies bump with fabric rustle and a quick grass tear across turf |
 | Stone Block Thock Placement.mp3 | 1.5 s | Single soft stone thock with gritty texture when placed down |
+| Wooden Tee Turf Click.mp3 | 1.5 s | A wooden golf tee is pushed firmly into damp soft turf with a small click |

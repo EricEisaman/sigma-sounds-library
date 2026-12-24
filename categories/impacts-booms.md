@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-479 sounds.
+488 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -153,6 +153,7 @@
 | Bright Metallic Ring Stinger.mp3 | 2.5 s | A bright metallic ring with short sustain and punchy, crisp attack |
 | Brushed Gold Deep Impact.mp3 | 5.0 s | A deep metal hit rings with heavy low weight and a long tail |
 | Brushed Metal Reveal Impact.mp3 | 2.5 s | A restrained metallic impact with a sharp onset and short warm tail |
+| Butcher Scale Knock.mp3 | 3.0 s | A butcher scale platform settles under beef with a metal plate knock |
 | Cast Iron Cinematic Hit.mp3 | 3.5 s | A struck cast-iron block gives a sharp metallic hit with echo |
 | Cast Iron Pot Stinger.mp3 | 4.0 s | A struck cast-iron pot and deep taut bass drum create a single dark ominous stinger in open air |
 | Chain Link Metal Hit.mp3 | 3.0 s | A soft chain-link jingle resolves into one restrained metallic hit in a warehouse |
@@ -188,6 +189,7 @@
 | Hard Case Railing Hit.mp3 | 3.0 s | Plastic case lands on a metal railing with a short metallic ring |
 | Heavy Forged Steel Slam.mp3 | 4.5 s | A decisive forged steel slam with thick low-mid punch and tight tail |
 | Heavy Steel Beam Drop.mp3 | 4.0 s | Heavy steel beam dropped onto concrete, a sharp metallic impact and hollow tail |
+| Heavy Steel Concrete Impact.mp3 | 3.5 s | A heavy steel bumper slams hard against a concrete garage wall |
 | Industrial Copper Steel Slam.mp3 | 4.0 s | A heavy copper and steel slam hits with a bright metallic attack and deep warehouse tail |
 | Iron Bell Crate Slam.mp3 | 4.0 s | A heavy iron bell and a timber crate strike together in a deep, sharp cinematic impact |
 | Iron Cage Clang Impact.mp3 | 3.0 s | A single hollow iron clang rings out with a thin rattling tail in a narrow room |
@@ -200,6 +202,7 @@
 | Massive Anvil Title Slam.mp3 | 7.0 s | Huge metal anvil boom with tight attack, deep sub weight and long tail |
 | Metal Car Ramp Hit.mp3 | 3.0 s | A large metal car ramp lowered onto asphalt with a sharp steel hit |
 | Metal Glass Impact Hit.mp3 | 3.0 s | A polished metal and glass impact with a resonant, warm, compact sustain |
+| Metal Gong Stinger Strike.mp3 | 5.0 s | A deep metal gong is struck once, ringing with a long decay |
 | Metal Hatch Steel Clunk.mp3 | 3.5 s | Heavy metal hatch sealing shut with a dense steel clunk |
 | Metal Plate Wood Tap.mp3 | 3.0 s | A soft metal plate taps once on a dark wooden block in a small room |
 | Metallic Block Thud.mp3 | 3.5 s | Heavy mechanical block knocks with a dense metallic thud and short resonant tail |
@@ -232,6 +235,7 @@
 | Stone Drop Steel Plate.mp3 | 3.0 s | A heavy stone drops onto a steel plate with a metallic strike |
 | Struck Steel Plate Stinger.mp3 | 4.0 s | A heavy steel plate is struck with a sharp, forged metallic impact |
 | Tiled Hallway Metal Shift.mp3 | 4.0 s | Single soft dull metal shift in a tiled hallway with hollow tail |
+| Tin Sheet Sharp Stinger.mp3 | 3.0 s | A single struck tin sheet gives a sharp metallic hit with a brief tail |
 | Vacuum Seal Clank.mp3 | 4.0 s | A heavy metal container clanks shut with a sharp mechanical impact and dry tail |
 | Violent Steel Jaw Slam.mp3 | 3.0 s | Heavy steel bear trap jaws slamming shut with a rattling chain tail |
 | Warm Forged Metal Impact.mp3 | 2.8 s | Warm forged metal impact with softened edges and a short polished ring |
@@ -327,6 +331,7 @@
 | Cloth Muffled Thump.mp3 | 2.5 s | Padded cloth-muffled thump with a soft rounded attack and short tail |
 | Cold Concrete Sub Boom.mp3 | 4.0 s | A sharp concrete slam with a deep cavernous boom and wide tail |
 | Comic Brass Wood Hit.mp3 | 3.2 s | Bright brass-edged wooden hit with rounded body and a short dry tail |
+| Compact Hardwood Block Strike.mp3 | 2.5 s | A compact hardwood block is struck once, producing a crisp, firm, quickly decaying knock |
 | Concrete Block Dirt Drop.mp3 | 2.5 s | A heavy concrete block is set down onto dirt with a dull stone attack and grainy tail |
 | Concrete Slab Industrial Drop.mp3 | 5.0 s | Massive concrete slab dropped onto a steel plate with a long cavernous echo |
 | Cozy Cork Pop Impact.mp3 | 3.0 s | A soft cork pop blends with a rounded low pulse and a short cozy room tail |
@@ -355,6 +360,7 @@
 | Dismissive Wooden Thud.mp3 | 2.5 s | Low wooden knock with a slight mechanical rattle and a soft damped hit |
 | Dry Chalky Bone Knock.mp3 | 4.0 s | A dry chalky bone knocks with a dull thudded body and a brief dusty room tail |
 | Dry Fuse Hiss Thud.mp3 | 2.0 s | A dry compact fuse hiss followed by a short solid dirt thud |
+| Dry Wooden Block Impact.mp3 | 2.5 s | A dry wooden block strikes a thick hardwood board with a tight, dense knock |
 | Dull Padded Impact Thud.mp3 | 4.0 s | A heavy padded thud with soft debris settling and a short hollow tail |
 | Dull Stone Thump.mp3 | 3.0 s | A dull stone thump lands in a small enclosed room with a brief decay |
 | Elastic Stretch Body Impact.mp3 | 2.5 s | Taut elastic stretch hit with firm rounded attack and short dark tail |
@@ -389,6 +395,7 @@
 | Heavy Palm Desk Thud.mp3 | 3.0 s | Palm slapping a heavy wooden desk, a dampened single muffled thud |
 | Heavy Palm Press Globe.mp3 | 2.5 s | A heavy palm presses onto a globe, creating a deep thump with short decay |
 | Heavy Platform Wood Drop.mp3 | 2.5 s | A heavy metal platform dropped onto a wooden floor with a dense thud and spring rattle |
+| Heavy Stone Coaster Knock.mp3 | 2.5 s | A heavy stone coaster is set down firmly onto a marble counter |
 | Heavy Stone Door Boom.mp3 | 5.0 s | Deep low boom of a heavy stone door sealed shut with long concrete echo |
 | Heavy Stone Slab Drop.mp3 | 4.0 s | A large stone slab falls and strikes a wooden stage floor with a deep thud |
 | Heavy Wooden Block Thud.mp3 | 4.0 s | A padded wooden block strikes a thick oak floor with a dense, weighty tail |
@@ -419,6 +426,7 @@
 | Oak Block Mallet Strike 02.mp3 | 3.0 s | Single oak block hit by padded mallet, sharp wooden attack and solid body |
 | Oak Block Mallet Strike.mp3 | 3.0 s | Padded mallet strikes a dense oak block with a sharp wooden attack |
 | Oak Board Riser Sweep.mp3 | 4.0 s | Heavy oak board swept across concrete floor, accelerating into one sharp peak |
+| Oak Board Thud Canvas.mp3 | 3.0 s | A solid oak board strikes a thick canvas-covered wall with a dull, blunt thud |
 | Organic Membrane Thump.mp3 | 3.2 s | A muted organic membrane thump with a subtle glassy tonal edge and rounded body |
 | Packed Dirt Thud.mp3 | 3.0 s | Packed dirt thud with woody body and short dusty tail outdoors |
 | Packed Sand Thud.mp3 | 3.4 s | A dull thud hits packed sand with a short low rumble |
@@ -476,6 +484,7 @@
 | Steel Container Door Slam.mp3 | 4.5 s | A heavy steel container door slammed shut inside an empty industrial hangar |
 | Steel Mallet Oak Thud.mp3 | 3.5 s | Steel mallet strikes a thick oak plank, producing a dense, heavy thud |
 | Stone Block Concrete Thud.mp3 | 4.0 s | Large stone block set down on concrete with a deep resonant thud |
+| Stone Block Wooden Floor.mp3 | 4.0 s | A heavy stone block is set down firmly onto a wooden floor |
 | Stone Counter Tap.mp3 | 2.5 s | Soft tap on a stone counter with a faint humming light bloom |
 | Stone Metal Deep Impact.mp3 | 3.5 s | Crisp muted stone and metal attack with dense low mid body and deep sub |
 | Stone Metal Thump.mp3 | 3.5 s | A muted stone and metal thump with a warm, dense, compact resonance |

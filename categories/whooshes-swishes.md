@@ -1,6 +1,6 @@
 # Whooshes & Swishes
 
-566 sounds.
+575 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -48,6 +48,7 @@
 | Converging Fabric Whoosh.mp3 | 3.0 s | An airy fabric whoosh draws inward and gently decelerates to a small point |
 | Cotton Comedic Descending Swish.mp3 | 3.0 s | A playful descending swish with a soft cotton start and warm thump |
 | Cotton Fabric Airy Whoosh.mp3 | 4.0 s | Thin cotton fabric swept through open air, accelerating then fading at arrival |
+| Cotton Fabric Fast Whoosh.mp3 | 4.0 s | Thin cotton fabric is pulled rapidly across a wooden tabletop, arriving with a bright peak |
 | Curtain Air Whoosh.mp3 | 3.0 s | Fabric curtain swept through still air, rising then peaking sharply with a clean fade |
 | Dark Cloth Whoosh Pass.mp3 | 3.0 s | Low cinematic air whoosh with dark cloth texture sweeping across wide stereo |
 | Descending Canvas Sack Whoosh.mp3 | 3.5 s | A heavy canvas sack swings downward through dry air and slows |
@@ -56,6 +57,7 @@
 | Digital Ribbon Swish.mp3 | 4.0 s | Thin fabric ribbon drawn quickly across hard glass, swishing up to a peak |
 | Downward Cloth Swish Settle.mp3 | 3.0 s | Air and cloth swishing down and slowing smoothly into a soft low tail |
 | Downward Wooden Board Slide.mp3 | 4.0 s | A taut wooden board slides down a rough tabletop, pitch falling into silence |
+| Dry Sand Funnel Swish.mp3 | 5.0 s | Dry sand pours through a narrow brass funnel, slowing gradually into silence |
 | Fabric Air Forward Whoosh.mp3 | 3.0 s | Smooth air rushing over fabric, accelerating and resolving into quiet silence |
 | Fabric Air Swish Transition.mp3 | 3.0 s | Soft fabric and air swish past with gentle acceleration and a clean fade |
 | Fabric Air Whoosh.mp3 | 4.0 s | Soft fabric-wrapped air whooshing past a wooden frame, accelerating away sharply |
@@ -190,6 +192,7 @@
 | Air Pass Whoosh Accent.mp3 | 3.0 s | Subtle air pass-by whoosh with a brief focused accent and clean arrival |
 | Air Rush Steel Frame.mp3 | 4.5 s | Fast air rushing across a steel machine frame, peaking at arrival |
 | Air Swoosh Finger Snap.mp3 | 2.5 s | Short breathy air pass-by ending in a tight percussive finger snap |
+| Air Through Metal Pipe Whoosh.mp3 | 4.0 s | Air is forced through a large metal pipe, accelerating and peaking sharply at arrival |
 | Airy Fast Left Whoosh.mp3 | 3.5 s | A soft synthetic air rush passing sideways with a quick fade |
 | Airy Fast Pass Whoosh.mp3 | 3.0 s | Breathy air sweeping past with a soft body that accelerates and peaks at arrival |
 | Airy Fast Whoosh 02.mp3 | 3.0 s | Soft airy whoosh of a body-sized mass pushing air past, single peak |
@@ -207,8 +210,10 @@
 | Bright White Transition Whoosh.mp3 | 3.0 s | Bright high-energy whoosh with immediate attack and rapid decay to silence |
 | Brisk Plastic Lure Whoosh.mp3 | 3.0 s | A lightweight plastic lure drawn briskly through the air, quick and clean at arrival |
 | Broad Hand Wave Air.mp3 | 2.0 s | A hand waves through the air with a broad sweep and natural tail |
+| Brush Dish Swish.mp3 | 2.5 s | A brush bristle sweeps across a ceramic dish with a soft swish |
 | Brushed Air Quick Whoosh.mp3 | 3.0 s | A compact brushed air sweep with a warm tonal body and quick acceleration |
 | Cane Raised Fast Whoosh.mp3 | 2.5 s | A wooden cane swung upward with quick cloth swish and dry air whoosh |
+| Ceramic Plate Sweep.mp3 | 3.5 s | A ceramic plate sweeps across stone with a short rising breath of air |
 | Digital Text Swoosh Click.mp3 | 3.0 s | Fast air displacement ends in a crisp mechanical snap and sharp click |
 | Directional Pointing Whoosh.mp3 | 3.5 s | A pointing motion whooshes with directional panning and a crisp arrival |
 | Downward Vinyl Blur Sweep.mp3 | 3.0 s | A descending pitch glide with vinyl crackle and gritty high detail fades out |
@@ -216,6 +221,7 @@
 | Dual Direction Air Whoosh.mp3 | 3.0 s | A whoosh of air sweeping in two directions with a full mid body |
 | Electrical Air Snap Whoosh.mp3 | 3.0 s | Charged air snaps past with a sizzling high texture and a low surge |
 | Fading Swish Out.mp3 | 3.0 s | A swish fades away with decreasing volume and falling pitch |
+| Fast Airy Glass Whoosh.mp3 | 3.5 s | A thin metal card slides quickly across a smooth glass surface, producing a airy swish |
 | Fast Airy Whoosh.mp3 | 4.0 s | Large body passing close by on dry sand with an airy accelerating whoosh |
 | Fast Downward Air Swish.mp3 | 4.0 s | A fast breathy swish of air rushes downward and fades away |
 | Fast Filtered Air Whoosh.mp3 | 3.0 s | Silky filtered air whooshing past with warm body and quick decay |
@@ -287,10 +293,12 @@
 | Splashy Water Pass Whoosh.mp3 | 5.0 s | Fast water rushing past with wet granular body and light splashing tail |
 | Spring Tick Air Whoosh.mp3 | 3.0 s | A metal spring snaps against a hard wooden board, followed by a fast rushing air whoosh |
 | Swift Air Swish Right.mp3 | 3.0 s | A quick swish of air moves from right to left with a thin edge |
+| Thin Paddle Air Whoosh.mp3 | 3.5 s | A thin wooden paddle swinging downward fast through the air, arriving sharply |
 | Tight Futuristic Micro Whoosh.mp3 | 3.0 s | Clean synthetic micro-whoosh with tight spectral shape and minimal tail |
 | Tight Metallic Swish.mp3 | 3.0 s | A tight metallic swish passes quickly with a bright soft edge and airy tail |
 | Turn Around Whoosh.mp3 | 3.0 s | A wide stereo whoosh accelerates quickly and stops sharply |
 | Tyre Asphalt Whoosh.mp3 | 4.0 s | Bicycle tyres spin past on asphalt with filtered wind, accelerating toward arrival |
+| Water Pipe Surge Whoosh.mp3 | 5.0 s | Water surges through a hollow metal pipe, accelerating and peaking sharply at its arrival |
 | Watery Label Swish.mp3 | 3.0 s | A light liquid-like swish with fine watery sparkle and smooth flowing body |
 
 ## Metallic & Digital
@@ -390,6 +398,7 @@
 | Gravel Scatter Whoosh.mp3 | 4.5 s | Coarse gravel is scattered forward through open air, building to a clean arrival |
 | Heavy Concrete Slide Rumble.mp3 | 5.0 s | Heavy object dragging gritty and muffled across concrete with a low rumble |
 | Nostalgic Film Projector Whoosh.mp3 | 4.0 s | Analog film reel whirs and accelerates forward, then fades softly |
+| Pressurised Water Jet Whoosh.mp3 | 4.0 s | Pressurised water jets rush across a metal channel, accelerating to a wet arrival |
 
 ## Rising & Reverse
 

@@ -1,6 +1,6 @@
 # Clicks & UI
 
-512 sounds.
+522 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -142,6 +142,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Aluminium Key Glass Click.mp3 | 1.5 s | A small polished aluminium key taps a glass surface with a crisp, dry click |
 | Brisk Keyboard Typing.mp3 | 2.5 s | Brisk computer keyboard typing with crisp key clicks on a wooden desk |
 | Calculator Key Clicks.mp3 | 2.0 s | Three quick hollow plastic key taps with a clean short decay |
 | Crisp Keycap Tap.mp3 | 3.0 s | A single metal key tap rings through a solid wooden desk surface |
@@ -248,6 +249,8 @@
 | Inventory Menu Pop.mp3 | 1.5 s | Soft interface pop followed by a small wooden latch snapping shut cleanly |
 | Keypad Button Clicks Beep.mp3 | 3.0 s | Four plastic keypad clicks with a faint electronic beep and tight attack |
 | Kitchen Tap Lever Click.mp3 | 2.0 s | Metal kitchen tap lever turned and released with crisp mechanical click |
+| Kitchen Timer Click.mp3 | 1.5 s | A mechanical kitchen timer dial is turned and released with a sharp click |
+| Kitchen Timer Dial Ratchet.mp3 | 2.0 s | Mechanical plastic timer dial ratcheting through clicks as it is turned |
 | Laptop Lid Opening Hinge.mp3 | 2.0 s | Smooth plastic laptop hinge creaks open with a soft latch click |
 | Laptop Trackpad Click.mp3 | 1.5 s | A single firm mechanical press on a plastic and aluminium trackpad |
 | Latch Click Panel Tap.mp3 | 1.5 s | Light metal latch click and tap on a lacquered car door panel |
@@ -270,6 +273,12 @@
 | Metal Grille Soft Click.mp3 | 2.0 s | Fingers reposition on a metal grille with a soft click and faint resonance |
 | Metal Kitchen Scale Click.mp3 | 1.5 s | Metallic kitchen scale button pressed with a crisp mechanical snap |
 | Metal Latch Plastic Click.mp3 | 1.5 s | A tiny metal latch clicks shut on a hollow plastic case with a precise snap |
+| Metal Lever Desk Click 02.mp3 | 1.5 s | A small crisp plastic click of a metal lever on a lacquered wooden desk |
+| Metal Lever Desk Click 03.mp3 | 1.5 s | A small crisp plastic click of a metal lever on a lacquered wooden desk |
+| Metal Lever Desk Click 04.mp3 | 1.5 s | A small crisp plastic click of a metal lever on a lacquered wooden desk |
+| Metal Lever Desk Click 05.mp3 | 1.5 s | A small crisp plastic click of a metal lever on a lacquered wooden desk |
+| Metal Lever Desk Click 06.mp3 | 1.5 s | A small crisp plastic click of a metal lever on a lacquered wooden desk |
+| Metal Lever Desk Click.mp3 | 1.5 s | A small crisp plastic click of a metal lever on a lacquered wooden desk |
 | Metal Spring Toggle Click.mp3 | 1.4 s | A small metal mechanism clicks with a spring-loaded toggle snap |
 | Metal Watch Case Click.mp3 | 2.5 s | A small metal watch case snaps shut against a leather strap in a quiet room |
 | Metal Watch Lid Snap.mp3 | 1.5 s | A metal watch lid snaps shut on a wooden surface with a click |
@@ -320,6 +329,7 @@
 | Precise Tech Mechanical Click.mp3 | 2.5 s | Minimal tech click with a precise mechanical snap and no resonance |
 | Precise Watch Crown Click.mp3 | 2.5 s | A single precise watch crown click with a short warm steel ring |
 | Presenter Remote Click.mp3 | 1.5 s | Precise short plastic click from a remote control in a dry room |
+| Pressure Booster Switch Click.mp3 | 2.0 s | A compact metal pressure booster clicks through its switch with crisp plastic attack |
 | Quiet Plastic Latch.mp3 | 2.5 s | A plastic latch clicks shut with a restrained snap and brief rattle |
 | Radio Controller Clicks.mp3 | 1.5 s | Controller sticks rolled and a plastic button pressed, with tactile clicks and spring rattle |
 | Radio Dial Click.mp3 | 1.5 s | Plastic tuning knob on an analog radio clicks once with a crisp mechanical detent |

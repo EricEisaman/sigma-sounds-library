@@ -1,6 +1,6 @@
 # Risers & Tension
 
-212 sounds.
+220 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -37,6 +37,7 @@
 | Brushed Metal Riser Impact.mp3 | 5.0 s | A rising airy swell resolves into one restrained metallic impact |
 | Brushed Metal Rising Riser.mp3 | 5.0 s | A slowly accelerating brushed metal air swell rising to one peak |
 | Brushed Snare Riser.mp3 | 5.0 s | Soft brushed snare roll over a wooden body, accelerating into one peak |
+| Brushed Steel Riser.mp3 | 6.0 s | Brushed steel tray dragged across stone, rising in pitch to a peak |
 | Brushed Steel Shimmer Riser.mp3 | 4.0 s | Brushed steel friction accelerating upward into a thin airy metallic peak |
 | Brushed Wind Stone Riser.mp3 | 4.0 s | Brushed wind rising steadily over stone facade texture to one clean peak |
 | Canvas Board Riser.mp3 | 4.0 s | Cinematic riser made from soft canvas sliding over a wooden board, rising in pitch |
@@ -66,6 +67,7 @@
 | Game Show Wooden Swoop.mp3 | 4.0 s | A bouncy rising swoop climbs to one peak with a light wooden tone |
 | Glass Bottle Flute Riser.mp3 | 6.0 s | A breathy flute-like tone made by blowing across a glass bottle, rising slowly |
 | Glass Bowls Rising Swell.mp3 | 5.0 s | Struck tuned glass bowls build a rising tonal swell that brightens toward one peak |
+| Glass Rim Riser.mp3 | 6.0 s | A glass bowl rim rubbed with a wet finger rises to one peak |
 | Glassy Digital Swipe Rise 02.mp3 | 3.0 s | A glassy digital swipe accelerates upward to one clean airy peak with tight width |
 | Glassy Digital Swipe Rise 03.mp3 | 3.0 s | A glassy digital swipe accelerates upward to one clean airy peak with tight width |
 | Glassy Digital Swipe Rise.mp3 | 3.0 s | A glassy digital swipe accelerates upward to one clean airy peak with tight width |
@@ -79,6 +81,7 @@
 | Massive Low Star Riser.mp3 | 5.0 s | Deep grinding stone and metal texture accelerating to one heavy sub peak |
 | Mechanical Clicks Rising Riser.mp3 | 5.0 s | Four small metallic clicks tick upward over a gentle low swell to a soft peak |
 | Metal Drum Riser.mp3 | 8.0 s | Taut steel cable drawn across a metal drum, rising into a designed reveal peak |
+| Metal Spoon Riser.mp3 | 4.5 s | Metal spoon tapping a glass bowl in a rising accelerating sequence |
 | Metallic Shimmer Reverse Riser.mp3 | 4.0 s | A thin metallic shimmer accelerates upward to one sharp peak across a wide stereo spread |
 | Muted Hand Drum Swell.mp3 | 4.5 s | Muted hand drum resonance rising into an airy lift with fuller low mid body |
 | Nylon Fabric Synthetic Riser.mp3 | 6.0 s | Taut nylon fabric friction and rising synthetic tone build toward a single peak |
@@ -98,6 +101,7 @@
 | Rising Breath Air Swell.mp3 | 4.0 s | A soft filtered breath swells upward and peaks sharply before fading gently |
 | Rising Cello Tonal Riser.mp3 | 6.0 s | Accelerating rising riser of bowed cello string with soft brushed metal shimmer |
 | Rising Ceramic Transition Swell.mp3 | 3.5 s | Smoothly gathering rising tone with refined ceramic resonance building to one bright arrival peak |
+| Rising Cistern Pipe Tone.mp3 | 6.0 s | A metal pipe resonates in a concrete cistern, rising steadily to one sharp peak |
 | Rising Crystal Hum Swell.mp3 | 6.0 s | A dense crystal shard hums and gathers energy, climbing steadily to a single peak |
 | Rising Digital Data Sweep.mp3 | 5.0 s | Filtered electronic chirps rise and tighten over a cold metal server chassis |
 | Rising Fabric Swish Riser.mp3 | 4.0 s | Accelerating airy fabric swishes climbing into one soft wooden tap |
@@ -137,6 +141,7 @@
 | Warm Low Sub Swell.mp3 | 10.0 s | A slow warm low sub swell rising softly with felt tonal body and gentle resolve |
 | Warm Rising Power Swell.mp3 | 3.0 s | Rising tonal swell with warm saturation and a positive progression feel |
 | Warm Rising Riser.mp3 | 5.5 s | A warm swelling tone rises and accelerates into a bright arrival |
+| Warm Rising Wooden Swell.mp3 | 6.0 s | A warm tonal swell rises from a low wooden hum, peaking sharply |
 | Warm Wooden Rising Swell.mp3 | 4.0 s | A warm wooden resonance swelling steadily upward to one defined peak |
 | Wind Across Plastic Vent.mp3 | 3.5 s | Steady breath of wind across a plastic vent, gradually intensifying into a soft peak |
 | Wind Riser Mountain Arrival.mp3 | 6.8 s | Smooth airy wind layer rising steadily into a firm arrival with grounded tonal core |
@@ -148,6 +153,7 @@
 |---|---|---|
 | Canvas Sheet Tension Riser.mp3 | 5.0 s | A stretched canvas sheet is pulled tight across a wooden frame, rising to a hollow peak |
 | Chain Link Shimmer.mp3 | 3.0 s | Thin chain-link rattle swells gently and resolves into a subtle metallic shimmer |
+| Cloth Wrapped Pipe Riser.mp3 | 6.0 s | A cloth-wrapped metal pipe drags over rough surface, friction rising to a clean cut |
 | Cord Drum Rising Sweep.mp3 | 5.0 s | Taut cord drags over a hollow wooden drum in a rising sweep |
 | Creaking Metal Tension Riser.mp3 | 4.0 s | Sustained creaking metal tension slowly rises to one exact peak in a narrow space |
 | Drawer Rising Riser.mp3 | 6.0 s | Wooden drawer slides slowly over brushed metal rails, rising in pitch |
@@ -197,6 +203,7 @@
 | Cold Reverse Air Drone.mp3 | 6.0 s | Slow reverse swell of hollow room air rising toward one quiet dark peak |
 | Eerie Reverse Tone Rise.mp3 | 3.0 s | Eerie reverse tone with detuned warmth rises into a dead stop |
 | Faint Reverse Air Swell.mp3 | 4.0 s | A soft airy swell rising and fading out smoothly with light weight |
+| Felt Brush Reverse Swell.mp3 | 4.0 s | A soft felt brush is dragged backward across a taut snare drum skin, fading to silence |
 | Filtered Room Air Reverse.mp3 | 3.0 s | Filtered room air rises backward with soft cloth-like texture and clean cutoff |
 | Muted Reverse Riser Downer.mp3 | 4.0 s | A thin airy texture swells backward and stops softly with faint metallic shimmer |
 | Mystical Reverse Shimmer Chime.mp3 | 4.0 s | Glassy air swells backward into a soft resolved chime with airy warmth |
@@ -205,6 +212,7 @@
 | Reverse Air Swell Stop.mp3 | 3.4 s | Reversed air swell rises then settles into a soft padded stop with dark shimmer |
 | Reverse Air Swell.mp3 | 4.0 s | Dark air rushing inward and rising steadily in pitch, then cut cleanly |
 | Reverse Airy Tension Riser.mp3 | 4.0 s | An airy reverse swell rises steadily in pitch, then cuts into silence |
+| Reverse Cardboard Table Swell.mp3 | 5.0 s | A brushed cardboard sheet drags across a wooden table, swelling into a clean arrival |
 | Reverse Crowd Roar Riser.mp3 | 4.0 s | A distant crowd roar swells backward with rising air and one controlled peak |
 | Reverse Cymbal Crisp Stop.mp3 | 3.5 s | A bright metallic cymbal swell builds and ends on a crisp stop |
 | Reverse Cymbal Digital Glitch.mp3 | 3.5 s | Reverse cymbal swell rising into a sharp digital glitch with bright sparkle |

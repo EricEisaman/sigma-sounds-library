@@ -1,6 +1,6 @@
 # Food & Drinks
 
-347 sounds.
+374 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -66,11 +66,13 @@
 | Frying Basket Bubbling Sizzle.mp3 | 6.0 s | Vigorous bubbling oil sizzles with crackling pops and a metal basket |
 | Garlic Sizzle In Oil.mp3 | 6.0 s | Fine sharp bubbles and tiny crackles of garlic sizzling in hot oil |
 | Gas Burner Ignition Whoosh.mp3 | 3.0 s | Sharp igniter clicks followed by an airy gas flame catching with a warm rush |
+| Gas Burner Riser.mp3 | 8.0 s | A gas burner hiss rises softly under a simmering pot into one peak |
 | Gas Flame Pan Hiss.mp3 | 6.0 s | Gas flame hisses under a pan with faint smoky percussive crackle |
 | Griddle Meat Sizzle.mp3 | 5.0 s | Moist meat and cheese crackling on a hot griddle with oil spits |
 | Kitchen Pans Sizzle.mp3 | 3.0 s | Distant pans clattering with soft sizzle in a short warm kitchen room |
 | Ladle Pouring Into Hot Pan.mp3 | 5.0 s | Liquid pours from a ladle into a sizzling pan with one metal clatter |
 | Lid Rattle Boiling Pot.mp3 | 3.0 s | Metal pot lid rattling gently on a boiling pot of bubbling water |
+| Metal Probe Pull.mp3 | 2.0 s | A thin metal probe slides out of a roast with a soft wet sound |
 | Metal Spatula Mushroom Stir.mp3 | 3.0 s | Metal spatula stirring mushrooms in a steel pan with soft sizzle |
 | Mushroom Sizzle Burst Stinger.mp3 | 2.5 s | Soft oil sizzle burst in a steel pan with warm crackling body |
 | Onion Plop Sizzle Burst.mp3 | 3.0 s | Wet onion slices plop into a hot pan, followed by a sharp sizzle burst |
@@ -95,6 +97,7 @@
 | Stove Burner Gas Hiss.mp3 | 5.0 s | Steady gas hiss from a stove burner ring with a fine airy jet texture |
 | Stovetop Kettle Whistle.mp3 | 6.0 s | Bright steam whistle over a rolling metal body with natural pressure flutter |
 | Thick Red Sauce Blisters.mp3 | 6.0 s | Thick red sauce popping in wet blisters with glossy gulps and bursts |
+| Water Droplets Sizzle Tick.mp3 | 2.0 s | Water droplets hitting a hot metal tray with a short sizzling tick |
 | Wok Sizzle Upward Whoosh.mp3 | 3.0 s | Food lifts with a quick sizzling burst, a short airy whoosh and crackling oil |
 | Wok Toss Clatter Flip.mp3 | 3.0 s | Food flips with a metallic wok clatter, tumbling vegetable impacts and a sizzle flare |
 
@@ -144,10 +147,15 @@
 | Brushed Cloth Pot Lid.mp3 | 2.0 s | Soft brushed cloth touches a pot lid with a quiet, fast-decaying low thump |
 | Butter Pat Pan Squelch.mp3 | 2.0 s | Soft butter pat pressed into an empty steel pan with faint squelch |
 | Carbon Steel Knife Pickup.mp3 | 2.0 s | A kitchen knife is lifted from a wooden counter with a blade scrape |
+| Cast Iron Clank.mp3 | 3.0 s | A heavy cast iron pot clanks onto a steel burner with a metallic attack |
 | Cast Iron Lid Clunk.mp3 | 3.0 s | Heavy cast iron lid lowered onto stone pot with deep resonant clunk |
+| Cast Iron Lid Scrape.mp3 | 2.5 s | Cast-iron lid rolling sideways across steel, with a brief metallic scrape |
 | Cast Iron Pot Lid Clank.mp3 | 2.0 s | A heavy cast iron pot lid is lifted and set back on the pot with a clank |
+| Cast Iron Scrape.mp3 | 2.5 s | Cast iron tray scrapes across a metal rack, ending with a knock |
+| Cast Iron Tap.mp3 | 3.5 s | A heavy cast iron utensil taps once against a thick wooden board |
 | Ceramic Bowl Board Set.mp3 | 2.5 s | Ceramic bowl set down on a wooden board with a warm, short thud |
 | Ceramic Cup On Table.mp3 | 2.5 s | Porcelain coffee cup set gently onto a wooden table with a small liquid shift |
+| Ceramic Lid Bright Tick.mp3 | 2.0 s | Ceramic lid lifted and placed on steel, giving a bright metallic tick |
 | Ceramic Mug Clink Tap.mp3 | 1.8 s | Short dull ceramic tap with a soft liquid ripple in a warm wooden room |
 | Ceramic Plate Food Ambience.mp3 | 5.0 s | Delicate ceramic plate resonance with fine glaze texture in a close space |
 | Ceramic Spoon Glass Scrape 02.mp3 | 2.5 s | Small ceramic spoon gently scrapes inside a glass dessert bowl with soft creaminess |
@@ -178,11 +186,14 @@
 | Glass Bowl Fruit Stirring.mp3 | 3.0 s | Fresh fruit lightly stirs in a glass bowl with a crisp resonant ring |
 | Gloved Hand Fry Clicks.mp3 | 3.0 s | Gloved fingers arrange fries with light scraping and delicate clicks on ceramic |
 | Knife Placed Steel Counter.mp3 | 2.0 s | Chef's knife set down on stainless steel with bright metallic contact and quick decay |
+| Ladle Drip Splash.mp3 | 2.0 s | Metal ladle lifted from liquid, dripping and splashing back into the broth |
 | Ladle Plop Broth Bowl.mp3 | 2.0 s | Wooden ladle lowered into a deep ceramic bowl with a soft liquid plop |
 | Ladle Scooping Thick Sauce.mp3 | 3.0 s | Metal ladle scrapes and pulls thick sauce from a steel container |
 | Ladle Scraping Curry Sauce.mp3 | 4.0 s | A metal ladle slowly stirs and scrapes thick sauce inside a steel pan |
 | Ladle Stir Metal Pot.mp3 | 3.0 s | A ladle stirs once in a metal pot with warm stainless resonance |
 | Leaf Parcel Steamer Settle.mp3 | 6.0 s | A leaf-wrapped parcel rustles and clinks softly into a metal steamer |
+| Marrow Bone Knock.mp3 | 2.0 s | A marrow bone is placed on a wooden board with a soft wooden knock |
+| Metal Baking Tray Rattle.mp3 | 3.0 s | Metal tray sliding on steel runners, rattling to a firm metallic stop |
 | Metal Cup Tink.mp3 | 2.0 s | Thin metal cup tapped lightly against metal with a small sip of water |
 | Metal Fork Ceramic Drop.mp3 | 1.5 s | Metal fork dropped onto a thick ceramic plate, sharp tinny attack and ringing |
 | Metal Ladle Scooping Salsa.mp3 | 3.0 s | Steel ladle scooping wet salsa onto a tray with chip contact |
@@ -192,6 +203,7 @@
 | Metal Spoon Ceramic Ring.mp3 | 2.0 s | A light metal spoon taps once against a ceramic bowl with a bright resonant ring |
 | Metal Spoon Coffee Cup.mp3 | 2.5 s | Small metal spoon stirring slowly inside a ceramic coffee cup with light tinkling |
 | Metal Spoon Glass Scrape.mp3 | 2.0 s | A metal spoon scrapes slowly inside a glass jar with gritty friction |
+| Metal Spoon Pan Tap.mp3 | 2.5 s | A metal spoon taps a thick stainless pan rim with a bright ring |
 | Metal Spoon Rice Scoop.mp3 | 3.0 s | Metal spoon scooping rice from a steel bowl with a grainy scrape |
 | Metal Spoon Stirring Pan.mp3 | 6.0 s | A metal spoon stirs and scrapes a hot pan with gritty steel contact |
 | Metal Spoon Swish.mp3 | 3.4 s | A light metal spoon flicked quickly through open air with a shimmer |
@@ -210,6 +222,7 @@
 | Plastic Spoon Cup Scrape.mp3 | 1.5 s | Plastic spoon scraping inside a cardboard ice cream cup with a crunchy scrape |
 | Plastic Spoon Double Tap.mp3 | 2.0 s | Thin plastic spoon tapped twice on a cardboard tray at a table |
 | Porcelain Plate Set Down.mp3 | 2.0 s | Ceramic plate gently set on a wooden tray with a soft porcelain tap |
+| Porcelain Spoon Tick.mp3 | 1.5 s | A small porcelain spoon taps a glass jar rim with a bright ceramic tick |
 | Produce Items Settling Basket.mp3 | 2.0 s | Produce and eggs settle into a basket with muted papery thumps |
 | Quick Knife Blade Clicks.mp3 | 2.5 s | Four small steel blades lightly touch in quick succession with delicate clicks |
 | Raw Meat Tray Slap.mp3 | 2.0 s | Raw meat set onto a thin metal tray with a soft wet slap |
@@ -217,6 +230,7 @@
 | Sauce Coated Food Shifts.mp3 | 3.0 s | Sticky sauce-coated pieces smack and slide gently across a plate |
 | Sauce Pouring Into Steel.mp3 | 3.0 s | Thick sauce pours from a ladle, splashing wetly against steel |
 | Sausage Fries Paper Rustle.mp3 | 2.5 s | A crisp paper rustle and light ceramic touch as fries are set down |
+| Silicone Brush Stroke.mp3 | 3.0 s | A silicone brush drags across a stainless tray with a soft rubbery stroke |
 | Sleeved Hand Lifting Roll.mp3 | 2.0 s | A fabric sleeve brushing a bread tray as a roll is lifted |
 | Spatula Scrape Griddle.mp3 | 2.0 s | A soft spatula scrapes across a hot iron griddle with muted metal contact |
 | Spoon Clink Ceramic Plate.mp3 | 3.0 s | A spoon tapping a ceramic plate with bright metallic ping and short ring |
@@ -226,6 +240,7 @@
 | Spoon Scoop Ceramic Clink.mp3 | 2.0 s | A steel spoon scoops stir-fry onto ceramic with a bright clink and food rustle |
 | Spoon Scraping Fried Rice.mp3 | 3.0 s | Grainy rice scrapes across ceramic with a light steel drag and short tail |
 | Spoon Scraping Thick Paste.mp3 | 6.0 s | A spoon drags sticky thick paste with granular scrapes and metal contact |
+| Spoon Sinking Braise.mp3 | 2.0 s | A stainless spoon presses slowly into a bowl of braised meat juices |
 | Spoon Spreading Sauce.mp3 | 5.0 s | Metal spoon spreading sticky sauce across dough in circular rhythmic strokes |
 | Spoon Stirring Glass Water.mp3 | 4.0 s | Spoon stirring water in a glass with smooth swirls and soft glass ring |
 | Spoon Tap Glass Bowl Ring.mp3 | 1.5 s | A thin metal spoon gently tapping a glass bowl rim, leaving a bright clean ring |
@@ -234,11 +249,18 @@
 | Spoon Tapping Ceramic Mug.mp3 | 2.0 s | Small wooden spoon tapping twice on a ceramic mug with a glossy ring |
 | Spoon Tapping Ceramic Plate.mp3 | 2.0 s | Stainless spoon tapping a dark ceramic plate with a crisp bright ping |
 | Spoon Tapping Ceramic Ramekin.mp3 | 2.0 s | A metal spoon taps lightly on a ceramic ramekin, ringing with a short tick |
+| Spoon Thick Sauce.mp3 | 2.5 s | A stainless spoon presses into thick glossy sauce in a steel bowl |
 | Spoons Knives Clinking Board.mp3 | 2.0 s | Steel spoons and knives tick onto a board, then settle in a small rattle |
+| Stainless Lid Tap.mp3 | 2.0 s | Stainless lid placed gently onto a heavy pot with a soft tap |
+| Stainless Pot Lid Drop.mp3 | 2.5 s | Stainless steel pot lid lowered onto a rim with a bright ring |
 | Steel Cutlery Plate Drop.mp3 | 3.5 s | Heavy steel cutlery dropping onto a thick ceramic plate with a short dry ring |
 | Steel Ladle Counter Clink.mp3 | 2.0 s | A steel ladle taps a stainless counter with a gentle, short ring |
+| Steel Lid Clap.mp3 | 3.0 s | A large steel lid closes firmly onto a cooking pot with a metallic clap |
+| Steel Lid Snap.mp3 | 3.0 s | A heavy steel lid snaps shut on a metal pan with a forged sound |
 | Steel Pan Gas Clank.mp3 | 2.0 s | Empty stainless steel pan set on gas burner, double metallic clank |
 | Steel Pan Mallet Hit.mp3 | 2.8 s | A heavy steel serving pan struck once with a padded mallet |
+| Steel Pan Swell.mp3 | 6.0 s | A steel pan slides quickly across a hob, accelerating into a sharp arrival |
+| Steel Pot Lid.mp3 | 2.5 s | Steel pot lid set down on a stovetop with a light ring |
 | Steel Skewer Iron Tick.mp3 | 2.0 s | Thin steel skewer taps a cast iron rim, giving a bright metallic ring |
 | Steel Spatula Clay Scrape.mp3 | 3.0 s | Long steel spatula scrapes slowly across a rough clay wall, gritty and soft |
 | Steel Spoon Clink.mp3 | 2.0 s | A bright steel spoon clinks once and shifts stir-fry food lightly |
@@ -249,7 +271,9 @@
 | Wet Culinary Impact Thud.mp3 | 3.0 s | Dense wet thud of sauce landing with a short diffuse tail |
 | Wooden Bowl Spoon Clatter.mp3 | 3.0 s | A wooden bowl and spoon make dry organic clatter with a brief tail |
 | Wooden Skewer Lift Tick.mp3 | 2.5 s | Light wooden skewer lifts off a ceramic plate with a soft wood tick |
+| Wooden Spatula Swish.mp3 | 3.5 s | A thick wooden spatula swishes quickly through a metal bowl and slows |
 | Wooden Spoon Bowl Scrape.mp3 | 2.6 s | Wooden spoon scraped slowly across a ceramic bowl edge with grainy friction |
+| Wooden Spoon Bowl Tap.mp3 | 3.0 s | A wooden spoon taps once against a ceramic bowl in a dry kitchen |
 | Wooden Spoon Cauldron Taps.mp3 | 2.0 s | Wooden spoon tapping twice against an iron cauldron rim with a clear ring |
 | Wooden Spoon Ceramic Ring.mp3 | 2.5 s | Wooden spoon taps a ceramic jar lid once, ringing clearly with a short decay |
 | Wooden Spoon Ceramic Taps.mp3 | 2.0 s | A wooden spoon taps twice against a ceramic bowl with a short ring |
@@ -344,6 +368,7 @@
 | Hand In Olive Crate.mp3 | 1.8 s | A hand reaching into olives, with leafy rustling and firm fruit shifting together |
 | Handful Olives Gentle Shifting.mp3 | 2.0 s | Several green olives shift in a hand with fruit contact and faint leaf rustle |
 | Herb Sieve Rustle.mp3 | 2.5 s | Dried herbs rustle and tap against a shallow hand-shaken sieve mesh |
+| Ladle Sauce Stir.mp3 | 4.0 s | A metal ladle stirs slowly through thick simmering sauce with soft bubbling |
 | Moist Food Squish.mp3 | 2.5 s | Wet sticky food squishes softly while thin wrapping paper rustles |
 | Mortar Pepper Grinding.mp3 | 4.0 s | A stone mortar and pestle grind whole peppercorns slowly with a gritty texture |
 | Olives Pouring Hopper.mp3 | 3.0 s | Many green olives pour into a metal hopper with dense rolling fruit knocks |
@@ -379,9 +404,11 @@
 | Knife Unsheathing Leather Draw.mp3 | 2.5 s | Steel sliding smoothly out of leather, ending with a bright metallic release ring |
 | Mushroom Pick Up Squeak.mp3 | 2.0 s | Hand lifting a whole mushroom with soft spongy squeak and light friction |
 | Plastic Board Steel Slap.mp3 | 2.5 s | Heavy plastic board slapped onto stainless steel with a hard clack and metallic ring |
+| Rising Metallic Lid Riser.mp3 | 5.0 s | Smooth rising metallic hum ending in a lid seating on steel |
 | Sausage Slices Dense Thud.mp3 | 2.0 s | A soft dense thud with a subtle juicy squish as sausage slices land |
 | Soft Grape Cluster Shift.mp3 | 2.0 s | Soft, squishy grapes roll gently against each other in a cluster |
 | Sorting Dates Table.mp3 | 3.0 s | Careful hands sort sticky dates across a metal table with faint taps |
 | Tamper Press Metal Thud.mp3 | 2.5 s | Firm press onto coffee grounds with a solid dull thud and metal contact |
 | Tomatoes Settling Thud.mp3 | 2.0 s | Ripe tomatoes settle softly onto a wooden surface with a dense thud |
 | Wooden Cake Pop Tap.mp3 | 3.0 s | A small wooden stick tapping lightly against a display stand, crisp and resonant |
+| Wrapped Meat Rustle.mp3 | 2.5 s | Wrapped meat set on steel with a soft paper rustle |

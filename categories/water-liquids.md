@@ -1,6 +1,6 @@
 # Water & Liquids
 
-193 sounds.
+208 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -13,6 +13,7 @@
 | Deep Watery Suction Riser.mp3 | 6.0 s | A deep watery suction rises upward in pressure and accelerates into one peak |
 | Delicate Bubble Pop Blip.mp3 | 1.5 s | A single thin glassy bubble pops softly and leaves a tiny watery trail |
 | Dense Water Pressure Rumble.mp3 | 6.0 s | Steady dense low rumble of pressurized water without sudden transients |
+| Heavy Pump Water Submerge.mp3 | 5.0 s | A heavy metal pump lowers smoothly into water, a muffled whoosh slowing to submersion |
 | Murky Underwater Drift Stop.mp3 | 4.0 s | Murky water motion slows and settles into stillness with a gentle fade |
 | Narrow Underwater Cave Entry.mp3 | 5.0 s | A descending watery whoosh narrows inward into an enclosed reverberant stone space |
 | Playful Glass Bubble Pops.mp3 | 1.5 s | Three soft wet bubble pops tapping quickly against a glass surface in a playful cluster |
@@ -51,6 +52,7 @@
 | Droplets Cloth Plastic Bag.mp3 | 3.0 s | Gentle water droplets falling onto a damp cotton cloth and sealed plastic bag |
 | Dropper Cap Liquid Tick.mp3 | 1.5 s | A plastic dropper cap twists and releases one liquid drop into a small glass vial |
 | Faucet Turn Water Droplet.mp3 | 3.0 s | Chrome faucet handle turning, then one water drop landing in a ceramic basin |
+| Grate Drain Descending Sweep.mp3 | 5.0 s | Water slowly drains through a large metal grate, its falling sweep fading away |
 | Heavy Water Drip.mp3 | 2.0 s | Single heavy water drip falling from a wet surface onto a shallow pool |
 | Kettle Pour Over Coffee.mp3 | 5.0 s | Water poured slowly from a kettle onto ground coffee, gentle liquid trickle |
 | Liquid Trickle Metal Plates.mp3 | 3.0 s | Liquid trickles slowly through thin metal plates inside a closed metal housing |
@@ -77,6 +79,7 @@
 | Damp Soil Ceramic Bowl.mp3 | 2.5 s | Damp soil is scooped and pressed into a ceramic bowl with a dull crumbling texture |
 | Deep Drain Water Gurgle 02.mp3 | 3.0 s | Thick water gulps and bubbles through a stone pipe with a hollow rumbling body |
 | Deep Drain Water Gurgle.mp3 | 3.0 s | Thick water gulps and bubbles through a stone pipe with a hollow rumbling body |
+| Draining Liquid Downward Swoosh.mp3 | 4.0 s | Heavy liquid drains through a steel pipe, slowing down into a deep settled end |
 | Glossy Oil Pour Splash.mp3 | 4.0 s | Slow viscous oil pours over stone with a soft glossy splash |
 | Jellyfish Swarm Pass Left.mp3 | 5.0 s | Many soft gelatinous pulses rush past from one side, layered and wet |
 | Liquid Swirl Glass Jar.mp3 | 2.0 s | Smooth viscous liquid swirls inside a small glass jar with soft resonance |
@@ -103,6 +106,7 @@
 
 | File | Duration | Description |
 |---|---|---|
+| Pressurised Pipe Water Whoosh.mp3 | 5.0 s | Water rushes through a large pressurised pipe, a fast whoosh peaking sharply then fading |
 | Surfboard Sand Lowering.mp3 | 2.5 s | A wet fibreglass surfboard is lowered onto coarse dry sand with a rubber leash slap |
 
 ## Pours & Taps
@@ -112,6 +116,7 @@
 | Basin Tap Water Stream.mp3 | 3.0 s | Water runs briefly from ceramic tap into porcelain sink, then shuts off cleanly |
 | Bottle Water Pour Splashes.mp3 | 3.0 s | Clean water pours from a tap into a plastic bottle with bright splashes |
 | Brass Pot Water Pour.mp3 | 4.0 s | Water pours from a brass pot into a clay basin with a bubbly splash |
+| Brass Tap Sink Stream.mp3 | 4.0 s | A brass tap opens slowly, water streaming splashily into a stainless steel sink |
 | Ceramic Jug Pour.mp3 | 3.0 s | White ceramic jug tipped to pour a steady stream of water over cupped hands |
 | Chrome Faucet Turn Water.mp3 | 3.0 s | Chrome faucet handle squeaks as a clean water burst hits the sink |
 | Continuous Liquid Stream Glass.mp3 | 2.0 s | A steady liquid stream hits a glass bottom with resonant body and airy top |
@@ -123,12 +128,14 @@
 | Glass Sip Quiet.mp3 | 2.0 s | A quiet sip from a clear glass, with faint glass movement and liquid shifting |
 | Liquid Pour Bubbling Flow.mp3 | 2.0 s | Steady liquid pour with gentle bubbling and rising pitch as it fills |
 | Liquid Pouring Into Glass.mp3 | 2.0 s | Liquid pours smoothly into glass with bright fizzing bubbles and sparkle |
+| Metal Drain Valve Opening.mp3 | 4.0 s | A large metal valve opens as water rushes through steel pipe into concrete |
 | Metal Faucet Container Fill.mp3 | 3.0 s | Steady water pours from an outdoor metal tap, with small bright splashes |
 | Metal Tap Water Splashing.mp3 | 3.0 s | Water splashes from a metal tap into a hollow basin with a clear liquid patter |
 | Milk Stream Into Bucket.mp3 | 2.4 s | A gentle stream of milk hitting a metal bucket with soft liquid patter and hollow ring |
 | Milk Streaming Plastic Bucket.mp3 | 2.5 s | Milk streams into a plastic bucket with delicate wet patters and soft hollow resonance |
 | Outdoor Faucet Water Stream.mp3 | 5.0 s | Clear water runs from an outdoor metal tap, splashing softly into a basin |
 | Perfume Atomizer Mist.mp3 | 4.6 s | Fine perfume mist spray with hissy droplet puff and delicate glass click |
+| Rapid Pipe Drain Downward.mp3 | 5.0 s | Water drains rapidly down a wide pipe, a hollow whoosh accelerating and fading |
 | Rising Water Tap Riser.mp3 | 4.0 s | Bubbling water accelerates upward through a metal tap into a bright fizzing swell |
 | Running Faucet Hand Washing.mp3 | 4.0 s | Steady water stream splashing into a steel sink with a hollow basin echo |
 | Running Shower Water Stream.mp3 | 4.0 s | A steady shower stream splashes continuously inside a close wet room |
@@ -144,6 +151,7 @@
 | Water Pouring Into Basin.mp3 | 3.5 s | Clean stream of water poured from a ceramic pitcher into a metal basin |
 | Water Pouring Into Glass.mp3 | 3.0 s | Clear water pouring into a glass with a soft splash and gentle glugging |
 | Water Pouring Into Jug.mp3 | 3.5 s | Water glugging from a plastic container into a plastic jug, splashing liquid outdoors |
+| Water Pouring Into Metal Tank.mp3 | 4.0 s | Clear water poured steadily into an empty metal tank, splashing and echoing |
 | Water Pouring Plastic Tank.mp3 | 4.0 s | Water pouring heavily from a bucket into a plastic tank with splashing liquid |
 | Wet Concrete Pouring Slurry.mp3 | 3.0 s | Thick wet concrete pours from a mixer into a bucket with gritty slurry and small splashes |
 
@@ -162,9 +170,12 @@
 | Deep Water Slam Impact.mp3 | 5.0 s | Heavy water slam hitting wet concrete with a splashy tail echoing through a cavern |
 | Fishing Hook Water Plunk.mp3 | 3.0 s | A metal hook drops into water with a watery plop and small ripples |
 | Fishing Line Cast Plop.mp3 | 3.0 s | A reel whirs as fishing line whips through air and plops into water |
+| Garden Hose Spray Soil.mp3 | 3.0 s | A garden hose sprays water onto dry soil with a soft splattering attack |
 | Gentle Stream Swirl Splash.mp3 | 3.5 s | Gentle stream swirl and soft splash with rounded liquid attack in calm space |
 | Gentle Water Entry Plop.mp3 | 2.5 s | Rubbery plastic hull dipping into calm water with a small bubbly tail |
+| Glass Container Water Plop.mp3 | 2.5 s | Sealed glass container lowered into warm water with a soft plop and bubbling |
 | Heavy Damp Water Thud.mp3 | 4.0 s | Deep wet body thud into water with splashing droplets and a low tail |
+| Heavy Droplet Metal Basin.mp3 | 1.5 s | A single heavy water droplet falls into a shallow metal basin with a round splash and ring |
 | Heavy Water Impact Boom.mp3 | 4.5 s | Deep booming water impact with a sharp spray crack and long decaying tail |
 | Ice Swirl Glass Clink.mp3 | 2.5 s | Liquid swirls in a tall glass as ice cubes clink against it |
 | Jug Splash Hands.mp3 | 2.5 s | Water splashing from a white jug onto cupped hands and a basin |
@@ -188,10 +199,12 @@
 | Stick Dropped Glass Clink.mp3 | 2.0 s | Small stick dropped into a glass of liquid, bright glassy clink and watery plop |
 | Stone Fountain Water Splash.mp3 | 4.0 s | Liquid splashes onto weathered stone with bubbly trickles and dripping tails |
 | Street Flood Water Splash.mp3 | 2.5 s | Heavy water splashes and sloshes under a rubber boot step on a flooded street |
+| Submersible Pump Tank Splash.mp3 | 4.0 s | A submersible pump drops into deep water, splashing, bubbling, then clunking |
 | Surfboard Fin Slice.mp3 | 3.0 s | Surfboard fin slices through seawater, wet swish with bright splash crest |
 | Trough Drinking Animals.mp3 | 4.0 s | Water lapping from a long concrete trough as several animals drink with wet slurps |
 | Underwater Surface Emergence Whoosh.mp3 | 4.0 s | Dense water rushes upward past the listener and releases into a soft airy wash |
 | Upward Water Flick Splash.mp3 | 3.0 s | A refreshing water flick rises upward and lands in a light splash |
+| Vacuum Bag Water Splash.mp3 | 2.5 s | Sealed plastic bag lowered into cold water with a soft splash and wet settle |
 | Washing Machine Water Slosh.mp3 | 4.0 s | Water sloshing softly inside a front loading washing machine drum |
 | Water Bucket Pool Splash.mp3 | 3.0 s | A heavy bucket of water hits a hard pool deck with a sharp splash and bright spray |
 | Water Droplet Splash.mp3 | 3.0 s | Water droplet splashing with a clear liquid transient and short ripples |
@@ -210,6 +223,7 @@
 | File | Duration | Description |
 |---|---|---|
 | Aerial Ocean Wave Whoosh.mp3 | 5.0 s | Wide airy ocean wave rushes across and crests into a foamy swell |
+| Airy Sewer Channel Whoosh.mp3 | 3.0 s | Water surges softly through a large concrete sewer channel, swelling then fading |
 | Beach Wave Wash Fade.mp3 | 6.0 s | Gentle water washes over distant pebbles, swelling slowly and fading away |
 | Calm Lake Water Lap.mp3 | 4.0 s | Small soft ripples lapping gently against a wooden boat hull |
 | Deep Liquid Ripple Swell.mp3 | 4.5 s | Thick water swells rippling outward and washing into a soft tail |
@@ -230,4 +244,5 @@
 | Sea Wave Shore Lap.mp3 | 5.0 s | Gentle waves wash over stones with a rising and receding water rush |
 | Small Surf Wet Sand.mp3 | 4.0 s | Gentle small surf washes onto wet sand, thin foam fizz and receding drag |
 | Water Rushing Concrete Channel.mp3 | 5.0 s | Water flows past along a narrow concrete irrigation channel, accelerating then peaking |
+| Water Rushing Diversion Channel.mp3 | 3.0 s | Water rushes through a wide metal channel, splashing spray and gushing flow |
 | Wave Crash On Wet Sand.mp3 | 6.0 s | Foamy wave rushing over wet sand with a deep rolling body and long tail |

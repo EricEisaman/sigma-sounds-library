@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-592 sounds.
+600 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -29,6 +29,8 @@
 | Canvas Curtain Rail Rustle.mp3 | 2.0 s | Heavy canvas curtain drawn quickly along a metal rail with a soft fabric rustle |
 | Canvas Curtain Rail Swish.mp3 | 2.0 s | Soft canvas curtain whisking quickly across a metal rail with airy fabric movement |
 | Canvas Drag Wooden Floor.mp3 | 2.0 s | Thick canvas fabric is dragged quickly across a wooden floor with a swish |
+| Canvas Fire Hose Unroll.mp3 | 3.5 s | A heavy canvas fire hose unrolls across packed soil, leaves and gravel |
+| Canvas Hose Dragged Gravel.mp3 | 4.0 s | A coiled canvas hose is dragged slowly across loose outdoor gravel |
 | Canvas Jacket Steel Crouch.mp3 | 2.5 s | A thick canvas jacket rustles as someone crouches onto cold steel |
 | Canvas Sleeve Whisper.mp3 | 2.0 s | Stiff canvas jacket sleeve rubbing slowly against itself, soft fabric whisper |
 | Canvas Tent Fabric Scuffle.mp3 | 3.0 s | Nylon tent canvas scrapes against skin and ground in quick staggered scuffles |
@@ -270,6 +272,7 @@
 | Soft Fabric Swish Pass.mp3 | 4.0 s | A single smooth fabric swish with soft rustling texture and presence |
 | Soft Fabric Weight Shift.mp3 | 3.0 s | Fabric shifts as weight settles, with a gentle rustle and warm body |
 | Soft Hand Cushion Brush.mp3 | 2.0 s | A hand brushes slowly across a padded fabric cushion with muffled friction |
+| Soft Satin Cloth Rustle.mp3 | 1.5 s | A satin sleeve brushes once against a wooden chair back with a soft, dry rustle |
 | Spandex Snap Back.mp3 | 1.5 s | Stretchy spandex snaps back with a rubbery latex twang |
 | Starched Collar Pop.mp3 | 2.0 s | Stiff cotton collar snapped back with a crisp fabric pop and starch crackle |
 | Starched Cuff Rustle Click.mp3 | 2.0 s | Starched cotton cuff rustles, then a small plastic button clicks |
@@ -303,6 +306,7 @@
 | Velvet Curtain Descending Drag.mp3 | 5.0 s | Heavy dark velvet curtain dragged slowly across a wooden floor, decelerating |
 | Velvet Curtain Slide Foley.mp3 | 3.0 s | Heavy velvet curtain slowly pulled along its rail with plush fabric friction |
 | Violent Cloth Grab Struggle.mp3 | 4.0 s | Fabric tugging, a body shoved against a wall, and scuffling footsteps on creaky boards |
+| Wet Rag Drainage Pipe.mp3 | 3.0 s | A wet fabric rag is dragged slowly through a plastic pipe, squelching faintly |
 | White Blanket Unfolding.mp3 | 4.0 s | Large cotton blanket unfolding in open air with soft snap and fluttering folds |
 | Wing Spar Deep Groan.mp3 | 3.0 s | Stretched fabric and lines flexing with one deep resonant groan |
 | Woody Cloth Swish Impact.mp3 | 3.0 s | Bright riser swish flipping into a soft dry woody hit with airy cloth |
@@ -311,6 +315,8 @@
 | Wool Cloth Doorframe Swish.mp3 | 2.0 s | Heavy wool cloth is pulled across a wooden doorframe, ending with a brief wood knock |
 | Wool Cloth Folding.mp3 | 2.5 s | Heavy wool cloth gathered and folded slowly over a wooden table |
 | Wool Cloth Rim Slide.mp3 | 3.0 s | Woven wool cloth sliding slowly over a rough wooden rim, faint creak |
+| Wool Cloth Slide Chair 02.mp3 | 2.5 s | Dense wool cloth slowly shifted across the back of a wooden chair |
+| Wool Cloth Slide Chair.mp3 | 2.0 s | Dense wool cloth slowly shifted across the back of a wooden chair |
 | Wool Cloth Straw Settle.mp3 | 2.5 s | Coarse wool cloth rustling as it settles onto dry straw with soft friction |
 | Wool Coat Fabric Tension.mp3 | 1.5 s | Wool coat yanked taut between hands, seams creaking under sudden tension |
 | Wool Coat Table Swoosh.mp3 | 3.5 s | Heavy wool coat sweeps slowly over a wooden table and settles gently |
@@ -484,6 +490,7 @@
 | Rubber Grip Cable Squeeze.mp3 | 2.5 s | Hands shifting on rubber cable handles with a subtle squeeze and creak |
 | Rubber Grip Squeeze.mp3 | 2.0 s | Soft dense rubber creaking as a handlebar grip gets squeezed on a scooter |
 | Sharp Finger Snap Impact.mp3 | 2.5 s | A sharp finger snap with a crisp attack and minimal body |
+| Sharp Palm Clap Hit.mp3 | 1.8 s | Two palms clapping together sharply with a short woody body in a dry small gymnasium |
 | Sharp Plastic Hand Grab.mp3 | 1.2 s | A hand sharply grabs plastic with a distinct snap and quick decay |
 | Sharp Woody Finger Point.mp3 | 1.0 s | A crisp, precise finger point with a woody texture and quick definite attack |
 | Shell Gathering Sand Clicks.mp3 | 3.0 s | Hands collecting small shells from wet sand with gritty damp movement |
@@ -561,6 +568,7 @@
 | Office Chair Settling Fabric.mp3 | 1.5 s | An office chair creaking softly as clothing shifts during a quiet seated settle |
 | Padded Glove Swishing Air.mp3 | 3.0 s | Padded leather boxing gloves sweeping through the air in quick arcs with fabric friction |
 | Pillow Thump Leather Creak.mp3 | 2.0 s | Muted fabric pillow thumps softly onto a leather sofa with a low creak |
+| Reverse Leather Strap Swell.mp3 | 5.0 s | A soft leather strap drags slowly across wood, swelling into a crisp arrival |
 | Seated Man Shift.mp3 | 1.5 s | A seated man shifts slightly, clothing brushing and a chair creaking softly |
 | Soft Cloth Leather Rustle.mp3 | 2.0 s | Cloth rubs against leather with a dry natural friction and light rustle |
 | Suede Jacket Reverse Whoosh.mp3 | 3.0 s | Suede jacket is lifted through air in a reverse whoosh that slows to rest |

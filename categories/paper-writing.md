@@ -1,6 +1,6 @@
 # Paper & Writing
 
-464 sounds.
+473 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -60,6 +60,7 @@
 | Cigarette Pack Opening.mp3 | 3.0 s | Cardboard cigarette pack pulled open with crisp crackle and soft foil rustle |
 | Crinkling Plastic Mailer Slide.mp3 | 2.5 s | Flat paper pulled across thin glossy plastic pouches with a smooth crinkle |
 | Crinkling Plastic Packaging.mp3 | 2.0 s | Plastic packaging crinkles with a crisp snap and hollow body |
+| Crisp Cardboard Sachet Tear.mp3 | 2.0 s | A small cardboard sachet tears with a light paper crinkle on a hard tabletop |
 | Crisp Plastic Packaging Rustle.mp3 | 1.5 s | Crisp plastic packaging rustles with a soft body and quick decay |
 | Crushed Cardboard Box.mp3 | 2.0 s | A stiff cardboard box is crushed and crumpled by hand, with rustling paper layers |
 | Fingernail Cardboard Tap.mp3 | 2.0 s | A fingernail lightly taps a thin cardboard sheet, making a small dry click |
@@ -203,9 +204,11 @@
 | Hardcover Books Landing.mp3 | 3.0 s | Stack of hardcover books lands on a wooden table with a sharp slap |
 | Heavy Book Desk Slam.mp3 | 3.0 s | A dull book slams onto a desk, paper-heavy in a dusty room |
 | Heavy Book Drop Oak.mp3 | 2.5 s | A heavy hardcover book drops flat onto a solid wooden desk |
+| Heavy Book Marble Set Down.mp3 | 4.0 s | A heavy leather-bound book is set down onto a polished marble surface with a soft thud |
 | Heavy Book Page Turn.mp3 | 2.0 s | Soft double page turn of a heavy book with papery texture and crisp attack |
 | Heavy Leather Book Close.mp3 | 1.5 s | Thick leather book cover slamming shut with compressed pages and short tail |
 | Heavy Ledger Book Drop.mp3 | 3.0 s | Heavy ledger book dropped flat onto thick carpet with a muted dull thud |
+| Heavy Ledger Table Slam.mp3 | 3.0 s | A heavy steel ledger closes firmly onto a wooden table |
 | Heavy Money Stack Slap.mp3 | 2.0 s | A thick banknote pack slaps against wood with a papery crack and dense thump |
 | Heavy Paper Page Whoosh.mp3 | 3.0 s | Several heavy coated paper pages turning with an airy rising whoosh |
 | Keyboard Click Paper Slide.mp3 | 2.5 s | Soft keyboard return click followed by a single sheet of paper sliding |
@@ -233,6 +236,7 @@
 | Notebook Page Clapper Knock.mp3 | 3.0 s | A notebook page turns and a soft wooden knock sounds on a warm table |
 | Notebook Page Flip.mp3 | 1.6 s | Crisp papery page flips over with soft rustle and quick natural decay nearby |
 | Notebook Slapped On Glass.mp3 | 2.0 s | A leather-bound notebook closes firmly on a smooth glass table with a papery slap |
+| Padded Leather Book Thud.mp3 | 3.0 s | A thick leather-bound book snaps shut with a dense, dry thud in a small room |
 | Page Flutter Book Slap.mp3 | 3.5 s | Accelerating page flutter rises into one firm paper and cardboard book slap |
 | Paper Books Flutter Thud.mp3 | 2.0 s | Light paper books flap and tumble through the air, ending with a small thud |
 | Paper List Rustle Phone Tap.mp3 | 3.0 s | Gentle paper rustle followed by a soft tap on a phone |
@@ -295,6 +299,7 @@
 | Crisp Ballpoint Pen Click.mp3 | 1.5 s | Close ballpoint pen click with plastic snap and light metal spring texture |
 | Digital Grey Rectangle Draw.mp3 | 2.0 s | A grey rectangle is drawn on a digital canvas with a short dry pencil drag and pen click |
 | Digital Pen Graphite Scribble.mp3 | 4.0 s | A digital stylus scribbles fine graphite texture with a delicate, dry attack |
+| Dry Marker Whiteboard Squeak.mp3 | 2.0 s | A dry-erase marker squeaking across a glossy whiteboard in a small room |
 | Felt Marker Arrow Stroke.mp3 | 2.0 s | Felt marker draws a sharp arrow stroke on paper, ending in a tick |
 | Felt Marker Curved Line.mp3 | 3.0 s | Felt-tip marker glides in one long curved line with fibrous scratching |
 | Felt Marker Soft Stroke.mp3 | 2.0 s | Felt marker draws a line on notepad paper with a soft nib squeak |
@@ -302,6 +307,7 @@
 | Felt Tip Pen Click.mp3 | 1.4 s | Crisp felt-tip pen clicks on plastic clipboard with tiny wooden knock body |
 | Final Felt Marker Stroke.mp3 | 2.0 s | Felt marker draws a final line on paper, ending with a decisive squeak |
 | Fine Marker Line Tick.mp3 | 1.5 s | Fine marker drawn across glossy card, soft friction ending in a tiny tick |
+| Fingertip Marker Board Tap.mp3 | 1.5 s | A single fingertip taps a thin lacquered wooden board with a short dry decay |
 | Glass Whistle Marker Squeak.mp3 | 1.5 s | A thin focused whistle-like squeak on glass with a tiny reverb tail |
 | Graphite Pencil Dot Tap.mp3 | 3.0 s | A precise graphite pencil tap on paper resonates dryly over wood with quick decay |
 | Graphite Pencil Scratch.mp3 | 4.0 s | Pencil scratches smoothly across paper with fine gritty graphite texture |
@@ -467,6 +473,7 @@
 | Papery Wrap Crumple Hit.mp3 | 2.5 s | One decisive crumpling of gift wrapping paper with a papery attack and dry tail |
 | Photo Paper Slide.mp3 | 2.0 s | Thin glossy photo paper slid slowly across a wooden counter and gently settling |
 | Photo Prints Slide Drawer.mp3 | 2.5 s | A stack of thick photographic prints slides into a cardboard drawer on a soft wooden runner |
+| Plastic Film Peel Crinkle.mp3 | 2.5 s | Thin plastic film peeled slowly from glass with soft crinkles and faint crackle |
 | Plastic Film Unroll.mp3 | 4.0 s | Plastic film unrolls with taut tension, smooth sliding rustle and bright crinkles |
 | Plastic Mailer Crinkle Press.mp3 | 2.0 s | Plastic mailer pressed flat on wood, soft crinkle with gentle smoothing friction |
 | Plastic Sheet Drag Scrape.mp3 | 2.0 s | A rigid plastic sheet slides across concrete then settles with a hollow tonal thud |
@@ -486,6 +493,8 @@
 | Soft Vintage Paper Pop.mp3 | 3.0 s | A soft vintage paper pop with gentle snap and instant clean decay |
 | Taco Wrapper Paper Rustle.mp3 | 2.0 s | Dry crisp checkered paper friction with a tiny foil glint and short decay |
 | Thick Paper Folder Slap.mp3 | 3.0 s | A thick stack of papers slapping onto a counter with a dusty tail |
+| Thick Paper Sheet Lift 02.mp3 | 2.0 s | A single thick paper sheet lifted and set down on a hardwood desk |
+| Thick Paper Sheet Lift.mp3 | 2.5 s | A single thick paper sheet lifted and set down on a hardwood desk |
 | Thin Paper Desk Whoosh.mp3 | 4.0 s | Thin paper sliding fast across a polished wooden desk, accelerating to a clean arrival |
 | Thin Paper Glass Whoosh.mp3 | 3.5 s | Thin sheet of paper drawn quickly across a glass desk, accelerating to a peak |
 | Ticket Printer Tear Stub.mp3 | 3.0 s | Ticket printer buzzing briefly, then a crisp fibrous paper stub tearing off |

@@ -1,6 +1,6 @@
 # Dings & Notifications
 
-216 sounds.
+221 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -42,6 +42,7 @@
 | Anodized Hub Ring.mp3 | 3.0 s | Blue anodized hub tapped with a finger, ringing bright aluminum |
 | Brass Bell Celebration Ping.mp3 | 3.0 s | A small brass bell chimes warmly, ringing softly and fading gently away |
 | Brass Bell Chime Ping.mp3 | 1.8 s | A light metallic chime tapped on a polished brass bell edge, ringing briefly |
+| Brass Bell Falling Downer.mp3 | 5.0 s | A brass bell string is lowered slowly, pitch dropping into a soft fading tail |
 | Brass Bell Glitch Sweep.mp3 | 3.0 s | Steel cable snapped through a brass bell, pitch sliding down then cutting cleanly |
 | Brass Bell Name Tap.mp3 | 3.0 s | A small brushed brass bell rings with a warm clear tone and gentle decay |
 | Brass Bell Touch.mp3 | 2.5 s | Small brass bell touched once on a wooden table, ringing with a bright tone |
@@ -120,6 +121,7 @@
 | Heraldic Metallic Swell.mp3 | 4.0 s | Warm rising tonal bloom with a soft metallic chime and smooth sustain |
 | Hotel Service Bell Strike.mp3 | 4.0 s | A bright brass service bell strikes and rings clearly in a small lobby |
 | Level Up Chime Ping.mp3 | 1.5 s | Clear bright ping with a pleasant overtone and short decay, game cue |
+| Light Metal Bell Accent.mp3 | 1.2 s | A small metal bell is tapped and lightly filtered, with a bright, clean attack |
 | Light Wooden Chime Tick.mp3 | 1.5 s | Single small wooden chime tick with rounded attack and clean short decay |
 | Metal Disc Soft Ting.mp3 | 3.0 s | A small metal disc taps a wooden staff with a soft metallic ting |
 | Metallic Investigative Alert Ping.mp3 | 1.5 s | A metallic ping rings with a short resonant tail and authority |
@@ -127,6 +129,7 @@
 | Modest Wooden Chime Tap.mp3 | 1.5 s | Modest wooden chime tap, bell-like with rounded attack and clean short decay |
 | Muted Bell Tap.mp3 | 3.0 s | Soft muted bell tapped once with a thin metallic ring and small body |
 | Muted Church Bell Toll.mp3 | 4.0 s | A single muted bronze bell toll cut short with dark resonant decay |
+| Muted Synthetic Glass Chime.mp3 | 3.0 s | A muted synthetic glass chime sounds with a short, bright, tonal attack |
 | Outdoor Referee Whistle Blast.mp3 | 3.0 s | A sharp referee whistle tone with breathy air rings briefly across open outdoor space |
 | Piercing Aluminum Chime Stinger.mp3 | 3.0 s | A thin aluminum chime strikes with bright attack and a short shimmering tail |
 | Plate Tap Synthetic Ting.mp3 | 2.0 s | Metal plate tap with a glossy synthetic ting and short bell-like ring |
@@ -142,6 +145,7 @@
 | Single Distant Bell Toll.mp3 | 6.0 s | One warm bronze bell resonance echoes slowly across a quiet open village |
 | Single Wire Rack Clink.mp3 | 3.0 s | One light metal wire rack clink with a thin ringing steel resonance |
 | Small Bell Chain Links.mp3 | 2.0 s | Three soft brass chain links settle together with a crisp metallic attack |
+| Small Brass Bell Hit.mp3 | 2.5 s | A small brass bell is struck once on a wooden block with a sharp, solid attack |
 | Soft Digital Text Reveal 02.mp3 | 1.5 s | A clean synthetic chime with a gentle airy sweep and short decay |
 | Soft Digital Text Reveal.mp3 | 1.5 s | A clean synthetic chime with a gentle airy sweep and short decay |
 | Soft Glass Counting Tick.mp3 | 2.0 s | Soft glass and wood tick with gentle low-mid body and quick decay |
@@ -201,6 +205,7 @@
 | Crisp Cash Tick Snap.mp3 | 1.2 s | A subtle cash tick with crisp paper texture and a light snap |
 | Heavy Metallic Coin Drop.mp3 | 4.0 s | Single heavy metal coin impact with dense ringing tail and resonance |
 | Loose Coins Ceramic Dish.mp3 | 2.5 s | A handful of loose coins drops into a ceramic dish with bright metallic ringing |
+| Metal Coin Glass Set.mp3 | 2.0 s | A small metal coin is set down on a glass tabletop with a bright ringing tail |
 | Metal Coin Wooden Strike.mp3 | 3.0 s | A solid metal coin drops onto a thick wooden table with a bright metallic strike |
 | Metallic Coin Tick Cluster.mp3 | 3.0 s | Light steel and coin clicks cluster together with sharp attacks and a bright tail |
 | Muted Cash Register Thock.mp3 | 3.0 s | Muted register-style thock with rounded attack and a short warehouse-like decay |
