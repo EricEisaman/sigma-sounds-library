@@ -1,6 +1,6 @@
 # Food & Drinks
 
-374 sounds.
+376 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -233,6 +233,7 @@
 | Silicone Brush Stroke.mp3 | 3.0 s | A silicone brush drags across a stainless tray with a soft rubbery stroke |
 | Sleeved Hand Lifting Roll.mp3 | 2.0 s | A fabric sleeve brushing a bread tray as a roll is lifted |
 | Spatula Scrape Griddle.mp3 | 2.0 s | A soft spatula scrapes across a hot iron griddle with muted metal contact |
+| Spoon Bowl Tap.mp3 | 2.8 s | A metal spoon taps a ceramic bowl with a clean resonant ring |
 | Spoon Clink Ceramic Plate.mp3 | 3.0 s | A spoon tapping a ceramic plate with bright metallic ping and short ring |
 | Spoon Dessert Bowl Scrape.mp3 | 2.5 s | Small ceramic spoon gently scrapes inside a glass dessert bowl with soft creaminess |
 | Spoon Metal Pot Taps.mp3 | 1.8 s | A wooden spoon taps twice against a metal pot with a bright ringing tail |
@@ -319,6 +320,7 @@
 | Pills Rattling Into Palm.mp3 | 4.0 s | Pills rattle inside a glass bottle and then pour into a palm |
 | Plastic Bottle Gulp.mp3 | 2.0 s | Soft gulping water inside a plastic bottle with a wet mouth click |
 | Plastic Bottle Swallow Sip.mp3 | 2.0 s | Gentle water gulping through a plastic bottle, wet click and quick dry tail |
+| Plastic Cup Liquid Slosh.mp3 | 2.0 s | A plastic cup tilts as liquid swirls softly inside with a few ice rattles |
 | Plastic Water Bottle Handling.mp3 | 2.0 s | Plastic water bottle crinkling in hand with a small cap tap |
 | Single Bottle Tilt Sip.mp3 | 2.0 s | A plastic bottle tilts with a quiet liquid shift and a soft container creak |
 | Soda Can Tab Crack.mp3 | 2.0 s | A sharp carbonated soda can tab cracks open with a bright metallic snap and fizzy spray |

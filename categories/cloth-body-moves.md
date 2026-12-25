@@ -1,6 +1,6 @@
 # Cloth & Body Moves
 
-600 sounds.
+606 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -33,6 +33,7 @@
 | Canvas Hose Dragged Gravel.mp3 | 4.0 s | A coiled canvas hose is dragged slowly across loose outdoor gravel |
 | Canvas Jacket Steel Crouch.mp3 | 2.5 s | A thick canvas jacket rustles as someone crouches onto cold steel |
 | Canvas Sleeve Whisper.mp3 | 2.0 s | Stiff canvas jacket sleeve rubbing slowly against itself, soft fabric whisper |
+| Canvas Table Swish.mp3 | 2.5 s | A heavy canvas sheet is dragged quickly across a wooden table surface |
 | Canvas Tent Fabric Scuffle.mp3 | 3.0 s | Nylon tent canvas scrapes against skin and ground in quick staggered scuffles |
 | Canvas Tote Bag Rustle.mp3 | 3.0 s | Woven canvas tote bag rubbing with dry fiber friction and short tail |
 | Cap Adjusting Cloth Rustle.mp3 | 1.8 s | Light cloth rustle as a cap is adjusted with a soft headband creak |
@@ -94,6 +95,7 @@
 | Cotton Sheet Rustle Sit.mp3 | 3.0 s | Soft cotton bed sheet rustling with light body movement in a small bedroom |
 | Cotton Shirt Chair Rustle.mp3 | 2.5 s | Soft cotton fabric shifts against a padded chair backrest with a muted wooden creak |
 | Cotton Shirt Grip Scuffle.mp3 | 2.0 s | Dry cloth friction from hands gripping cotton and sturdy jumpsuit fabric |
+| Cotton Shirt Settling Down.mp3 | 2.0 s | Soft cotton fabric shifts and rustles as a person sits down onto dry packed earth |
 | Cotton Shirt Snap.mp3 | 2.0 s | A single soft cotton shirt snaps taut, releasing with a muted low thump |
 | Cotton Sleeve Brushing Plaster.mp3 | 2.5 s | Cotton fabric brushes slowly across a rough plaster wall with soft friction |
 | Cotton Sleeves Brushed.mp3 | 1.8 s | Two cotton sleeves brushed together in front of a wooden desk with soft friction |
@@ -168,6 +170,7 @@
 | Heavy Cloth Settling Descent.mp3 | 3.0 s | Heavy cloth settles softly with a slow descent and short dry tail |
 | Heavy Cloth Skin Friction Pass.mp3 | 3.0 s | Dense cloth and skin friction slides over a heavy animal, peaking softly |
 | Heavy Curtain Pulled Closed.mp3 | 4.0 s | Thick cloth curtain slides slowly closed along a metal rail, softly fading |
+| Heavy Jacket Sleeve Rub.mp3 | 2.0 s | A heavy cotton jacket sleeve rubs quietly as someone shifts on dry earth with small gravel movement |
 | Heavy Robe Cloth Rustle.mp3 | 3.0 s | Layered heavy fabric rubbing softly as robes shift together in a close dry space |
 | Heavy Rug Thump Settle.mp3 | 3.0 s | Woven rug dropping flat onto asphalt with one soft, decisive fabric thump |
 | Heavy Wool Coat Rustle.mp3 | 2.0 s | Heavy wool coat rustles with deep bass and crisp fabric surface noise |
@@ -196,6 +199,7 @@
 | Linen Tablecloth Smooth Rustle.mp3 | 2.0 s | Linen tablecloth smoothed flat over a round table, with soft fabric rustle |
 | Linen Wrapped Wooden Bowl.mp3 | 3.0 s | Coarse linen cloth wrapped slowly around a small wooden bowl, soft fibre texture |
 | Loose Linen Air Swish.mp3 | 3.0 s | Loose linen cloth sweeping quickly through still air, sharp arrival |
+| Loose Shirt Fabric Rub.mp3 | 2.0 s | Loose shirt fabric rubs softly as a person shifts weight, with light gravel crunching underneath |
 | Metal Pin Through Cloth.mp3 | 2.0 s | A straight metal pin pushed slowly through tight woven cloth with a tiny tick |
 | Microfiber Wipe Stainless Steel.mp3 | 3.0 s | A cloth squeaks in repeated friction strokes across brushed metal with a ring |
 | Muffled Canvas Wall Slap.mp3 | 2.5 s | A thick canvas jacket slaps against a padded wall with a soft muffled thud |
@@ -265,6 +269,7 @@
 | Soft Clothing Embrace Rustle.mp3 | 2.2 s | Gentle clothing rustle and fabric friction as two bodies embrace briefly |
 | Soft Cotton Curtain Swish.mp3 | 4.0 s | Cotton curtain drawn slowly along a wooden rail with a soft airy swish |
 | Soft Exhale With Fabric.mp3 | 2.5 s | A soft exhale of air mixed with a tiny fabric shift and gentle fade |
+| Soft Fabric Bag Rustle.mp3 | 2.0 s | A small cloth shopping bag shifts and rustles softly against fabric |
 | Soft Fabric Lap Settle.mp3 | 1.4 s | Hands settle into lap with soft fabric compression and a quick, rounded low thud |
 | Soft Fabric Movement Rustle.mp3 | 1.2 s | Fabric moves with a soft rustle and gentle natural decay |
 | Soft Fabric Shift Swish.mp3 | 1.2 s | A muted textile swish as someone shifts, with a natural room echo |
@@ -515,6 +520,7 @@
 | Tablet Finger Handling.mp3 | 2.5 s | Fingers grip a glass and aluminum tablet with soft clicks and cloth friction |
 | Thin Cane Flex Creak.mp3 | 2.0 s | Hands gripping a thin wooden cane with light wood flex and skin friction |
 | Thin Metallic Shiver Tone.mp3 | 3.0 s | A thin metallic tone with a single dry skin crawl texture |
+| Three Knuckle Oak Knocks.mp3 | 2.0 s | Three firm knuckle knocks on a solid wooden tabletop with short woody ring |
 | Tight Plastic Grip Snap.mp3 | 1.2 s | Plastic gripped tightly, producing a crisp snap followed by rustling texture |
 | Tongue Click Finger Snap.mp3 | 2.5 s | A tight repeated pattern of tongue clicks and finger snaps sounds dry and close in a small room |
 | Tools Clink Cloth Grab.mp3 | 2.0 s | Light metallic tools clink together, then a soft cloth is grabbed up |

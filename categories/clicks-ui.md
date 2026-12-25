@@ -1,6 +1,6 @@
 # Clicks & UI
 
-522 sounds.
+527 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -171,6 +171,7 @@
 | Multiple Keyboards Typing.mp3 | 3.5 s | Several keyboards clack together with varied key clicks on a long wooden desk |
 | Office Keyboard Clicks.mp3 | 2.5 s | Short run of crisp plastic keyboard clicks on a warm office desk |
 | Office Keyboard Short Run.mp3 | 2.5 s | Short run of crisp plastic keyboard clicks at a wooden office desk |
+| Plastic Key Pop.mp3 | 3.5 s | A bright plastic key taps once with a soft glassy pop |
 | Plastic Keyboard Thump.mp3 | 3.0 s | A plastic keyboard key bottoms out with a firm, short low thump |
 | Quick Typewriter Keystrokes.mp3 | 2.5 s | Three rhythmic metal typebar clacks with small springy wooden tails |
 | Rapid Typewriter Key Clatter.mp3 | 4.0 s | Busy snappy plastic typewriter key clicks over a light wooden body, quick and quirky |
@@ -434,6 +435,7 @@
 | Glass And Brass Tick.mp3 | 2.0 s | A single soft glass and brass tick with rounded attack and brief warm body |
 | Glass Bead Pop.mp3 | 2.0 s | Small glass bead dropped onto a polished steel plate with a bright tonal ping |
 | Glass Bead Wood Pop.mp3 | 2.5 s | A small glass bead taps against a wooden block with a clean bright attack |
+| Glass Bulb Tap.mp3 | 1.5 s | A metal stylus taps a small glass light bulb icon with a bright tick |
 | Glass Lens Metal Tick.mp3 | 2.0 s | A small glass lens clicks into a metal ring holder with a bright tick |
 | Glass Marble Wood Tap.mp3 | 2.5 s | A small glass marble taps polished wood with a bright clean attack |
 | Glass Notification Tap.mp3 | 1.5 s | Small wooden tap on tempered glass with a bright, short, clean ring |
@@ -454,10 +456,12 @@
 | Matte Plastic Blip Pop.mp3 | 3.0 s | Matte plastic click with a soft electronic blip and a small dry tail |
 | Matte Polymer Tick.mp3 | 1.0 s | Dry matte polymer tick with a crisp softened edge and tiny rounded body |
 | Metal Clip Cardboard Snap.mp3 | 1.5 s | Small metal clip snapped onto a cardboard tube with a crisp, hollow ring |
+| Metal Clip Snap.mp3 | 1.5 s | A metal microphone clip snaps onto the edge of a wooden lectern |
 | Metal Mesh Soft Click.mp3 | 2.0 s | Fingertips close on metal mesh with a soft mechanical click and low resonance |
 | Metal Mic Clip Snap.mp3 | 1.5 s | A tiny metal microphone clip snaps onto a steel stand with a bright click |
 | Metal Pendant Glass Ring.mp3 | 2.0 s | Metal pendant cap taps a thin glass shade, small bright ring with soft decay |
 | Metal Plate Slide Tick.mp3 | 2.0 s | Small thin metal plate sliding across an aluminium tray and seating crisply |
+| Metal Stylus Tick 02.mp3 | 1.5 s | A metal stylus point taps lightly against a glass tablet surface |
 | Metal Stylus Tick.mp3 | 2.5 s | A thin metal stylus touching a glass plate with a bright tick |
 | Metal Watch Strap Tap.mp3 | 1.5 s | A thin metal strap lightly tapping a wooden frame, brief crisp click |
 | Mic Mount Plastic Snap.mp3 | 1.5 s | A small microphone mount clicks into a metal stand with a crisp plastic snap |
@@ -535,6 +539,7 @@
 | Tense Metal Trap Snap.mp3 | 1.0 s | A sharp metallic snap rings with a lingering suspenseful after-ring |
 | Three Plastic Warning Ticks.mp3 | 2.5 s | Three sharp dry plastic clicks ring out with minimal tail |
 | Three Wooden Finger Taps.mp3 | 2.0 s | Three soft fingertip taps on a wooden desk in quick succession, warm and hollow |
+| Thumbnail Card Tick.mp3 | 1.0 s | A thumbnail taps a hard matte plastic card with a soft dry tick |
 | Tile Click Snap.mp3 | 1.5 s | Light tile click with crisp plastic contact and a short snap |
 | Tiny Glass Crack Tick.mp3 | 2.0 s | A tiny crack ticks across a thin glass phone screen, dry and crisp |
 | Tiny Hollow Tick.mp3 | 2.5 s | A tiny hollow plastic tick with a sharp transient and dry sound |

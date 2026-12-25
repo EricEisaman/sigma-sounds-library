@@ -1,6 +1,6 @@
 # Sports & Games
 
-126 sounds.
+127 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -118,6 +118,7 @@
 | Metal Token Wood Click.mp3 | 2.0 s | A small metal token clicks onto a wooden board |
 | Plastic Card Glass Tap.mp3 | 2.5 s | A small matte plastic card is set down with a crisp, dry tick on glass |
 | Plastic Card Light Tap.mp3 | 1.2 s | Plastic card tapped lightly onto a glossy table, with faint wooden resonance |
+| Plastic Card Slide.mp3 | 1.5 s | A stiff plastic card slides quickly across a polished glass surface |
 | Plastic Token Stutter.mp3 | 1.5 s | Small plastic token catches and releases across a smooth tabletop |
 | Playing Card Shuffle.mp3 | 4.0 s | Plastic-coated playing cards riffled together with quick flicking details |
 | Polished Token Slide Stop.mp3 | 3.2 s | A polished wooden token sliding quickly across a smooth game table and stopping cleanly |

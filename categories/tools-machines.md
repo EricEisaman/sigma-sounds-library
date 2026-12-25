@@ -1,6 +1,6 @@
 # Tools & Machines
 
-466 sounds.
+467 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -180,6 +180,7 @@
 | Brass Chain Post Clink.mp3 | 2.0 s | Brass chain swinging and tapping a metal post with a soft rope slap |
 | Brass Lever Pull Click.mp3 | 4.0 s | Brass plated mechanical lever pulled, accelerating into a metallic click |
 | Brass Telegraph Lever Clunk.mp3 | 3.5 s | A heavy brass lever clunks with a metallic clack and mechanical return in a cabin |
+| Brass Valve Nozzle Click.mp3 | 2.5 s | A heavy metal sprayer nozzle clicks open on a brass valve |
 | Brass Valve Pipe Knock.mp3 | 2.5 s | A brass valve handle taps once against hollow steel pipe with a ringing tail |
 | Bronze Pasta Die Grain.mp3 | 4.0 s | Dry grain trickling through bronze slots with granular metallic texture |
 | Cable Drop Plate Clank.mp3 | 2.0 s | Weight stack plates clanking as a cable drops, tight steel-on-steel attack, short ringing tail |

@@ -1,6 +1,6 @@
 # Nature & Weather
 
-159 sounds.
+160 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -168,6 +168,7 @@
 | Stone Egg Cracking Open.mp3 | 3.5 s | Large stone egg cracking open, spilling heavy granular debris onto the ground |
 | Stone Slabs Dragged Aside.mp3 | 3.0 s | Heavy stone slabs scrape across gritty rubble in an open dusty space |
 | Wet Heavy Mud Shift.mp3 | 2.0 s | Heavy wet mud and earth sliding and settling with a low organic rumble |
+| Wooden Stick Dragging Soil.mp3 | 3.0 s | A rigid wooden stick drags across dry packed soil with grit rustling and small stones settling |
 
 ## Snow & Ice
 

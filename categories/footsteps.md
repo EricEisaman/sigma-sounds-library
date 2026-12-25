@@ -1,6 +1,6 @@
 # Footsteps
 
-343 sounds.
+344 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -123,6 +123,7 @@
 | Crowd Footsteps Shuffling Outdoors.mp3 | 5.0 s | Loose crowd footsteps shuffle softly outdoors near a festival stage |
 | Dancing Footsteps Hard Ground.mp3 | 5.0 s | Several pairs of feet dance to a groove with natural scuffs |
 | Faint Rubber Sole Release.mp3 | 1.0 s | A faint rubber sole lifts from a floor with a soft dry contact |
+| Fast Sneaker Squeak Whoosh.mp3 | 3.5 s | A rubber sneaker sole sliding quickly across a polished gymnasium floor |
 | Gym Floor Footsteps.mp3 | 2.0 s | Two light soft footsteps on rubber gym flooring with a muted thud |
 | High Heel Footsteps Carpet.mp3 | 4.0 s | Heels stepping on firm carpet with crisp attacks and steady walking rhythm |
 | High Heel Walking Steps.mp3 | 4.0 s | Heels stepping on firm carpet with crisp attacks and steady walking rhythm |

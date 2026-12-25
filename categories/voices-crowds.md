@@ -1,6 +1,6 @@
 # Voices & Crowds
 
-109 sounds.
+110 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -14,6 +14,7 @@
 | Conference Hall Applause Wave.mp3 | 5.0 s | Hundreds of hands clapping in a large hall with a gentle swell |
 | Crowd Applause With Cheers.mp3 | 3.0 s | Gentle celebratory applause and faint cheers swell briefly across a large hall |
 | Crowd Celebration Clapping Cheers.mp3 | 4.0 s | Group of people clapping hands together with joyful short shouts and lively energy |
+| Crowd Cheer Glass Stinger.mp3 | 4.0 s | A crowd of raised voices bursts into a cheer with a bright glass clink |
 | Crowd Cheer Pop Impact.mp3 | 4.0 s | A few hundred cheering voices in one short unified burst with claps |
 | Crowd Cheering Swell.mp3 | 4.0 s | Crowd of raised cheering voices swells and eases with phones held up |
 | Crowd Murmur Applause.mp3 | 5.0 s | Warm crowd murmur with distant polite claps swelling over a soft room |

@@ -1,6 +1,6 @@
 # Water & Liquids
 
-208 sounds.
+209 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -55,6 +55,7 @@
 | Grate Drain Descending Sweep.mp3 | 5.0 s | Water slowly drains through a large metal grate, its falling sweep fading away |
 | Heavy Water Drip.mp3 | 2.0 s | Single heavy water drip falling from a wet surface onto a shallow pool |
 | Kettle Pour Over Coffee.mp3 | 5.0 s | Water poured slowly from a kettle onto ground coffee, gentle liquid trickle |
+| Light Rain On Paper.mp3 | 3.0 s | Light raindrops tapping a thin paper sheet resting on a wooden table surface |
 | Liquid Trickle Metal Plates.mp3 | 3.0 s | Liquid trickles slowly through thin metal plates inside a closed metal housing |
 | Sand Hourglass Trickle.mp3 | 3.0 s | Fine sand slowly running through a narrow glass hourglass with a gentle granular trickle |
 | Single Kitchen Sink Drip.mp3 | 4.0 s | Single water drip from a kitchen sink, hollow metallic ring |

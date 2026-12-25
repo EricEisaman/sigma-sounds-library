@@ -1,6 +1,6 @@
 # Impacts & Booms
 
-488 sounds.
+490 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -33,6 +33,7 @@
 | Deep Punchy Cinematic Impact.mp3 | 4.0 s | A deep punchy cinematic impact with a short clean fading tail |
 | Deep Resonant Boom.mp3 | 4.0 s | A deep boom with a sharp attack and long decay in a large hall |
 | Deep Resonant Impact.mp3 | 3.5 s | Deep resonant hit with a heavy low body and a lingering stone room tail |
+| Deep Speaker Box Thump.mp3 | 3.0 s | A compact speaker cabinet gives a deep, short, damped low thump outdoors |
 | Deep Sub Boom Impact.mp3 | 4.0 s | A cinematic low impact with deep sub boom and a wide hall tail |
 | Deep Sub Boom.mp3 | 3.5 s | A tight rubber and metal impact with a booming low body and outdoor tail |
 | Deep Sub Cinematic Drop.mp3 | 3.5 s | Heavy low sinking boom with a soft rounded attack and long dark tail |
@@ -410,6 +411,7 @@
 | Macabre Crypt Stone Slam.mp3 | 5.0 s | A deep stone slam rumbles through a vast underground vault |
 | Mic Stand Padded Thump.mp3 | 3.0 s | Microphone stand thumping onto a padded floor with a dense short tail |
 | Muffled Chest Impact Thud.mp3 | 3.0 s | A dense muffled body thud lands with a damped tail in a small wooden cabin |
+| Muffled Foam Block Thud.mp3 | 3.0 s | A padded foam block lands with a dense, muffled thud on wood |
 | Muscle Flex Thud.mp3 | 2.5 s | Muted deep body thud, a single soft impact with a fast tight decay |
 | Muted Brass Wood Strike.mp3 | 3.0 s | Muted brass-and-wood strike with a clear soft attack and rounded low-mid body |
 | Muted Brass Wood Thump.mp3 | 3.0 s | A neat muted brass and wooden thump lands with a crisp attack and short tidy tail |

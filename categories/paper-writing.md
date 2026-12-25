@@ -1,6 +1,6 @@
 # Paper & Writing
 
-473 sounds.
+479 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -53,6 +53,7 @@
 | Cardboard Sheet Swish.mp3 | 3.0 s | Thin cardboard sheet wiped rapidly through air, accelerating into a tight crisp pass |
 | Cardboard Sheet Tabletop Slide.mp3 | 1.8 s | A stiff cardboard sheet slides across a smooth tabletop and lands with a soft paper tap |
 | Cardboard Sign Rustle.mp3 | 4.0 s | Cardboard signs and cloth rustling softly as several people shift nearby |
+| Cardboard Strip Glide.mp3 | 2.0 s | A rigid cardboard strip glides quickly along a smooth laminate surface |
 | Cardboard Tags Swish.mp3 | 3.5 s | Three light cardboard tags swishing through the air and tapping together |
 | Cardboard Tray Tick.mp3 | 2.0 s | Small cardboard tray set on a paper-covered metal counter with soft rustle |
 | Cardboard Tube Knock.mp3 | 1.2 s | Soft cardboard tube tapped on a wooden surface with a light hollow knock |
@@ -124,6 +125,8 @@
 | Plastic Lid Peel Pop.mp3 | 3.0 s | Sticky plastic lid peels back slowly, ending in a soft pop and gentle release |
 | Price Sticker Peel.mp3 | 2.5 s | Adhesive sticker tearing slowly with a soft paper flick at the end |
 | Price Tag Click.mp3 | 3.0 s | Small price tag swinging and clicking against a clothing rack in a shop |
+| Rubber Stamp Click.mp3 | 2.0 s | A rubber stamp presses firmly onto a thick paper pad with a crisp click |
+| Rubber Stamp Deep Thud.mp3 | 3.0 s | A rubber office stamp pressed firmly onto a wooden desk, short controlled thud |
 | Rubber Stamp Desk Thump.mp3 | 2.5 s | Heavy rubber stamps paper with a wooden desk thump beneath in a dry room |
 | Rubber Stamp Impact.mp3 | 2.5 s | Rubber stamp pressed down with a soft thump and papery edge |
 | Rubber Stamp Press.mp3 | 2.0 s | A firm rubber stamp pressed onto paper, punchy thock with papery residue |
@@ -133,6 +136,7 @@
 | Soft Desk Tap Flick.mp3 | 2.5 s | Soft wooden desk tap followed by a muted paper card flick |
 | Soft Paper Card Slide.mp3 | 1.8 s | A soft paper card slides across a surface, followed by a light glass tick |
 | Soft Paper Card Tap.mp3 | 2.0 s | A thin paper card is set down lightly onto a smooth wooden table |
+| Springy Plastic Banknote Snap.mp3 | 2.0 s | A stiff plastic banknote bent sharply and released with a faint springy snap |
 | Stacked Cards Papery Shuffle.mp3 | 1.5 s | Cardstock cards settle onto a wooden surface with a faint papery shuffle |
 | Sticker Peel Suitcase Press.mp3 | 2.0 s | Paper sticker peeled and pressed onto a hard plastic suitcase shell |
 | Sticky Note Peel.mp3 | 2.5 s | Paper adhesive stretches and releases softly with a quiet organic texture |
@@ -465,6 +469,7 @@
 | Paper Sleeve Slide.mp3 | 2.0 s | Paper sleeve sliding out of an empty box with dry rustling friction |
 | Paper Slide Brush.mp3 | 2.0 s | Light paper slides across a surface with a soft brushing decay |
 | Paper Stack Desk Drop.mp3 | 2.0 s | Paper stack dropped onto a wooden desk, sheets fanning out with crisp contact |
+| Paper Strips Settling.mp3 | 2.0 s | Light paper strips settle softly onto a wooden floor with a faint swish |
 | Paper Towel Roll Pull.mp3 | 3.0 s | Paper towel pulled off a metal rack with dry rustle and springy bounce |
 | Papers Slapped Onto Desk.mp3 | 2.0 s | Three dry paper sheets slapped down one after another onto a wooden desk |
 | Papery Grid Shimmer Tick.mp3 | 1.0 s | A faint papery tick with a soft glassy shimmer as a blank background appears |
@@ -483,6 +488,7 @@
 | Receipt Roll Counter Drop.mp3 | 2.0 s | Thermal receipt roll dropped onto plastic counter, followed by spool rattle |
 | Receipts Paper Sorting.mp3 | 4.0 s | Paper receipts sorted and lightly crinkled with dry papery crackles up close |
 | Scissors Cut Through Paper.mp3 | 2.0 s | Scissors make one clean snappy cut through a sheet of paper |
+| Slow Polymer Banknote Fold.mp3 | 2.5 s | A thin plastic banknote folded slowly, producing a gentle crinkle and crease |
 | Soft Airy Fan Whoosh.mp3 | 4.0 s | A folded paper fan closes slowly through open air, fading with a gentle airy tail |
 | Soft Paper Fabric Rustle.mp3 | 2.5 s | Gentle paper rustling mixed with light cloth movement and organic texture |
 | Soft Paper Friction Swipe.mp3 | 2.5 s | Soft paper swipe with light friction and an airy tail |

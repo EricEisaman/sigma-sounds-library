@@ -1,6 +1,6 @@
 # Glitches & Tech
 
-122 sounds.
+123 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -148,6 +148,7 @@
 | Screen Flicker Static Swoosh.mp3 | 3.0 s | Gentle static crackle with a smooth swoosh and low-level texture |
 | Short Radio Static Blip.mp3 | 2.0 s | Brief band-limited crackle of radio static with a soft low body |
 | Soft Film Grain Texture.mp3 | 5.0 s | Soft granular flutter fades in and out with a dusty mid character |
+| Soft Static Plastic Crackle.mp3 | 2.0 s | A faint dry crackle of thin plastic sheet rubbed and released, quick decay |
 | Static Interference White Crackle.mp3 | 2.0 s | Random white noise bursts crackle in a dry acoustic space |
 | Tape Stop Warp.mp3 | 3.0 s | A warped synth-like smear collapses in pitch with crunchy muddy decay |
 | VHS Glitch Sweep.mp3 | 4.0 s | Degraded tape warble rushes across with warping midtones and a dirty fade |

@@ -1,6 +1,6 @@
 # Risers & Tension
 
-220 sounds.
+221 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -126,6 +126,7 @@
 | Smooth Synthetic Tension Riser.mp3 | 4.0 s | A smooth synthetic tonal swell rising steadily over about one second |
 | Soft Air Riser.mp3 | 5.0 s | A gentle air and felt friction swell rising to one peak, then fading cleanly |
 | Soft Airy Rising Swell.mp3 | 4.0 s | Soft breathy air and faint hushed vocal-like texture swelling to one gentle peak |
+| Soft Brushed Cymbal Swell.mp3 | 3.5 s | A gentle brushed brass cymbal swell rising slowly in a small close room |
 | Street Ambience Rising Swell.mp3 | 3.0 s | Ambient street noise rising in a gentle swell with smooth balanced spectrum |
 | Synth Riser Build Up.mp3 | 3.0 s | Ascending synthesizer sweep rising in tension and cutting off abruptly |
 | Tape Riser Filtered Air.mp3 | 5.0 s | Filtered air and faint tonal shimmer rising over several seconds to a peak |

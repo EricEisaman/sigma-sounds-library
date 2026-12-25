@@ -1,6 +1,6 @@
 # Whooshes & Swishes
 
-575 sounds.
+577 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -19,6 +19,7 @@
 | Airy Fast Whoosh.mp3 | 3.0 s | Brushed fabric swishing quickly through the air, soft and intimate |
 | Airy Grain Swish Pass.mp3 | 3.0 s | Grains shifting in a soft airy papery swish, accelerating into a pass |
 | Airy Reverse Fabric Swish.mp3 | 3.0 s | Reverse swish building backward into a gentle arrival with airy fabric texture |
+| Airy Rising Cardboard Swish.mp3 | 4.0 s | Air pulled through a thin cardboard tube, accelerating to a gentle airy peak |
 | Airy Rising Swish Knock.mp3 | 3.0 s | Quick airy rising swish ending in a light wooden knock, soft body |
 | Airy Silk Pass Whoosh.mp3 | 4.5 s | Fast air rushes past a taut silk ribbon, peaking sharply at arrival |
 | Broad Airy Sleeve Whoosh.mp3 | 3.0 s | Broad airy fabric whoosh rises smoothly to a soft peak |
@@ -240,6 +241,7 @@
 | Forward Digital Whoosh.mp3 | 3.0 s | A subtle digital swish accelerating with airy high texture and clean stop |
 | Futuristic Micro Whoosh.mp3 | 3.0 s | Clean airy synthetic micro-whoosh rising in pitch and ending abruptly |
 | Garage Downer Swish.mp3 | 4.0 s | Air swooshing down through an empty concrete garage, fading into a dull echo |
+| Glass Bottle Airy Whoosh.mp3 | 3.0 s | A glass bottle flies through open night air, passing with a light airy swish and fading tail |
 | Glossy Shoe Arc Whoosh.mp3 | 3.0 s | Glossy shoe swings quickly through the air, accelerating to a soft airy tail |
 | Hanger Metal Rail Swish.mp3 | 3.0 s | Hanger sliding along a metal rail in a quick accelerating swish |
 | Hatchet Swing Air Whoosh.mp3 | 3.0 s | A short hatchet swing cuts air with a light wooden handle and warm body |

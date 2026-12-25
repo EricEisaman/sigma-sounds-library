@@ -1,6 +1,6 @@
 # Magic & Sparkles
 
-62 sounds.
+63 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -50,6 +50,7 @@
 | Glass Chime Sparkle.mp3 | 2.0 s | A small bell-like glass chime with a tiny glittering shimmering tail |
 | Glass Metal Shimmer Reverse.mp3 | 4.0 s | A bright reverse swell of thin metallic particles accelerates into one sharp peak |
 | Glass Metal Sparkle Whoosh.mp3 | 3.0 s | A soft bright whoosh rises into a light glass and metal sparkle with an airy tail |
+| Glass Rod Rising Shimmer.mp3 | 4.0 s | A fine glass rod drawn slowly across a thin glass pane, rising airy shimmer |
 | Glass Sparkle Magic Riser.mp3 | 3.0 s | A delicate glass shimmer with soft wooden body rises gently into a small peak |
 | Glass Static Sparkle Burst.mp3 | 3.0 s | Tiny bright grains pop like static over glass, then a quick shimmer fades |
 | Glass Tap Sparkle.mp3 | 3.0 s | A delicate glass taps once with a bright, sparkling high tone |

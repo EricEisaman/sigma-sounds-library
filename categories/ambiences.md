@@ -1,6 +1,6 @@
 # Ambiences
 
-656 sounds.
+657 sounds.
 
 > Search, preview and place these sounds in one click with the free plugin: [Premiere Pro](https://www.premierecopilot.com/download?utm_source=sound-pack&utm_medium=folder) · [DaVinci Resolve](https://www.davinciclaude.com/download?utm_source=sound-pack&utm_medium=folder).
 
@@ -101,6 +101,7 @@
 | Dark Cathedral Ambience.mp3 | 4.5 s | Dark distant air movement with stone reverb haze and low steady energy |
 | Dark Cello Drone.mp3 | 10.0 s | Slow eerie drone from a bowed cello, steady and seamlessly looping |
 | Dark Hall Breathy Laugh.mp3 | 8.0 s | A low breathy malevolent laugh echoes faintly through a large dark hall |
+| Dark Hall Drone Loop.mp3 | 10.0 s | A low continuous resonant drone rising from a large empty wooden hall |
 | Dark Ritual Drone Bed.mp3 | 10.0 s | Low steady drone with faint crackling fire texture and seamless wide body |
 | Dark Room Sub Hum.mp3 | 10.0 s | Low sub hum with a distant muffled pulse in an empty dark house |
 | Dark Urban Night Ambience.mp3 | 6.0 s | Muffled distant party murmur and low rumble heard behind a concrete wall |
